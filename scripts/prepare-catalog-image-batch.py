@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Append one explicitly authorized photo batch; never runs in builds/startup."""
+from catalog_files import read_catalog
 import argparse,concurrent.futures,datetime,hashlib,io,json,threading,os,tempfile
 import requests,re
 from pathlib import Path
@@ -12,7 +13,7 @@ manifest=root/'catalog/input/catalog-image-batch.json';original=manifest.read_by
 batches=published.get('batches',[{k:published[k]for k in ['id','limit','releaseIds']}])
 if any(b['id']==args.batch_id for b in batches):parser.error('Batch is already active; no changes made')
 if len(set(published['releaseIds']))!=len(published['releaseIds']):raise ValueError('Published batch has duplicate release IDs')
-data=json.loads((root/'catalog/catalog.json').read_text());queue=json.loads((root/'catalog/input/catalog-images.json').read_text())['images']
+data=read_catalog();queue=json.loads((root/'catalog/input/catalog-images.json').read_text())['images']
 overrides_path=root/'catalog/input/catalog-image-overrides.json';overrides=json.loads(overrides_path.read_text())if overrides_path.exists()else {'schema':1,'images':{}}
 for rid,patch in overrides['images'].items():queue[rid]={**queue[rid],**patch}
 supplemental=json.loads((root/'catalog/input/matchbox-2026-images.json').read_text())

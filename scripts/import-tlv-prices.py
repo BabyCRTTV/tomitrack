@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Manual evidence import; never fetches during startup, tests or release builds."""
+from catalog_files import read_catalog
 import json,re,html,hashlib,unicodedata,xml.etree.ElementTree as ET
 from pathlib import Path
 from datetime import datetime,timezone
 root=Path(__file__).resolve().parents[1];cache=root/'.cache/pricing'
-rows=json.loads((root/'catalog/catalog.json').read_text())['releases'];by_url={ref['url']:r for r in rows if r['brandId']=='tomica-limited-vintage' for ref in r['sourceRefs']}
+rows=read_catalog()['releases'];by_url={ref['url']:r for r in rows if r['brandId']=='tomica-limited-vintage' for ref in r['sourceRefs']}
 body=(cache/'tomytec.json').read_bytes();markup=json.loads(body)['dblineup_src'];now=datetime.now(timezone.utc).isoformat(timespec='seconds');msrp={};excluded=[]
 normalize=lambda s:re.sub(r'\s+','',unicodedata.normalize('NFKC',s))
 for block in re.findall(r'<li\b[^>]*>.*?</li>',markup,re.S):

@@ -1,10 +1,11 @@
+import {readCatalog} from './catalog-files.mjs';
 import {mattel,checkMattelPhoto} from './mattel-refresh.mjs';
 import{miniGT}from'./build-mini-gt.mjs';
 import{releaseRefresh,decemberRefresh}from'./release-refresh.mjs';
 import {readFileSync,writeFileSync} from 'node:fs';
 import {allowedCatalogImage} from '../web/app/catalog-image-policy.js';
 const read=p=>JSON.parse(readFileSync(p,'utf8'));
-const catalog=read('catalog/catalog.json'),english=read('catalog/input/tomica-english.json'),media=read('catalog/input/catalog-images.json');
+const catalog=readCatalog(),english=read('catalog/input/tomica-english.json'),media=read('catalog/input/catalog-images.json');
 const overrides=read('catalog/input/catalog-image-overrides.json');for(const[id,patch]of Object.entries(overrides.images)){if(!media.images[id])throw new Error('Unknown photo override '+id);media.images[id]={...media.images[id],...patch};}
 const supplemental=read('catalog/input/matchbox-2026-images.json');
 for(const[id,image]of Object.entries(supplemental.images)){if(media.images[id])throw new Error('Supplemental photo replaces queued source '+id);media.images[id]=image;}

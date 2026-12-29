@@ -3,6 +3,7 @@
 Known manufacturer records only: unchanged Tomica evidence hashes, exact TLV
 source/title/price matches. Changed/ambiguous pages await review. Only reviewed exact listing identities can refresh asking prices.
 """
+from catalog_files import read_catalog
 from pathlib import Path
 from datetime import datetime,timezone
 import json,re,html,hashlib,unicodedata,urllib.request,urllib.parse,concurrent.futures,xml.etree.ElementTree as ET,os
@@ -115,7 +116,7 @@ def refresh_watches(watches,listings,now,fetcher=fetch):
  return report
 
 def main():
- now=datetime.now(timezone.utc).isoformat(timespec='seconds');rows=read('catalog/catalog.json')['releases'];tlv=read('catalog/input/tlv-prices.json');tomica=read('catalog/input/tomica-prices.json')
+ now=datetime.now(timezone.utc).isoformat(timespec='seconds');rows=read_catalog()['releases'];tlv=read('catalog/input/tlv-prices.json');tomica=read('catalog/input/tomica-prices.json')
  listing_input=read('catalog/input/price-listings.json')
  previous=read('catalog/input/price-refresh.json') if (ROOT/'catalog/input/price-refresh.json').exists() else {};updates=dict(previous.get('msrp',{}));report=[]
  # FX is required: a failed/stale feed never republishes a stale snapshot as fresh.

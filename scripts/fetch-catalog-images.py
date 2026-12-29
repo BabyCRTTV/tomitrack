@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Manual, resumable source-image discovery. Does not run in builds or app startup."""
+from catalog_files import read_catalog
 import concurrent.futures,hashlib,json,re,urllib.request,urllib.parse,time
 from pathlib import Path
 from bs4 import BeautifulSoup
 ROOT=Path(__file__).resolve().parents[1]
-data=json.loads((ROOT/'catalog/catalog.json').read_text());cache=ROOT/'.cache/media/pages';cache.mkdir(parents=True,exist_ok=True)
+data=read_catalog();cache=ROOT/'.cache/media/pages';cache.mkdir(parents=True,exist_ok=True)
 urls=set()
 for r in data['releases']:
  for ref in r['sourceRefs']:

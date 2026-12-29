@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Build the portable public catalog from its validated, normalized JSON projection."""
+from catalog_files import read_catalog
 import argparse,json,sqlite3,tempfile,os
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser();parser.add_argument('--output',default=str(root/'artifacts/TomiTrack-catalog.sqlite'));args=parser.parse_args()
-data=json.loads((root/'catalog/catalog.json').read_text());english=json.loads((root/'catalog/input/tomica-english.json').read_text())['translations'];media=json.loads((root/'catalog/input/catalog-images.json').read_text())['images'];dest=Path(args.output);dest.parent.mkdir(parents=True,exist_ok=True)
+data=read_catalog();english=json.loads((root/'catalog/input/tomica-english.json').read_text())['translations'];media=json.loads((root/'catalog/input/catalog-images.json').read_text())['images'];dest=Path(args.output);dest.parent.mkdir(parents=True,exist_ok=True)
 overrides=json.loads((root/'catalog/input/catalog-image-overrides.json').read_text())['images']
 for rid,patch in overrides.items():media[rid]={**media[rid],**patch}
 supplemental=json.loads((root/'catalog/input/matchbox-2026-images.json').read_text())

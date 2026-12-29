@@ -4,10 +4,11 @@ Never rewrites source facts or IDs. Unknown terms are retained phonetically and 
 for terminology review, rather than filled with unverified machine-model guesses.
 Run manually with pykakasi 2.3.0, then review catalog/input/tomica-english.json.
 """
+from catalog_files import read_catalog
 import json,re,unicodedata,collections
 from pathlib import Path
 from pykakasi import kakasi
-ROOT=Path(__file__).resolve().parents[1];data=json.loads((ROOT/'catalog/catalog.json').read_text())
+ROOT=Path(__file__).resolve().parents[1];data=read_catalog()
 terms=dict(json.loads((ROOT/'catalog/input/tomica-english-glossary.json').read_text())['terms'])
 pattern=re.compile('|'.join(re.escape(k)for k in sorted(terms,key=len,reverse=True)))
 jp=re.compile('[\u3040-\u30ff\u3400-\u9fffー]+');romanizer=kakasi();review=collections.Counter()

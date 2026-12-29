@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Manual fetch of already-cited Tomica monthly pages, never startup or CI."""
+from catalog_files import read_catalog
 from pathlib import Path
 import json,urllib.request,hashlib,concurrent.futures
 from datetime import datetime,timezone
 root=Path(__file__).resolve().parents[1];folder=root/'.cache/tomica-prices';folder.mkdir(parents=True,exist_ok=True)
-rows=json.loads((root/'catalog/catalog.json').read_text())['releases'];urls=sorted({s['url']for r in rows if r['brandId']=='tomica'for s in r['sourceRefs']if s['sourceId']=='takara-tomica-new'})
+rows=read_catalog()['releases'];urls=sorted({s['url']for r in rows if r['brandId']=='tomica'for s in r['sourceRefs']if s['sourceId']=='takara-tomica-new'})
 def get(url):
  path=folder/url.rsplit('/',1)[1]
  try:

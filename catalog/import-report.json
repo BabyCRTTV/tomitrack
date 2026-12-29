@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.29.2",
-  "total": 18178,
-  "castings": 7000,
-  "series": 2328,
-  "duplicatesMerged": 2110,
+  "version": "2026.12.29.3",
+  "total": 45268,
+  "castings": 11220,
+  "series": 4863,
+  "duplicatesMerged": 2199,
   "tomicaReferencesMerged": 130,
   "rejected": [
     {
@@ -68,192 +68,968 @@
   "coverage": [
     {
       "brandId": "hot-wheels",
-      "year": 2009,
-      "releases": 392,
-      "seriesNumbers": 342,
+      "year": 1968,
+      "releases": 16,
+      "seriesNumbers": 0,
       "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1969,
+      "releases": 24,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1970,
+      "releases": 37,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1971,
+      "releases": 35,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1972,
+      "releases": 7,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1973,
+      "releases": 34,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1974,
+      "releases": 25,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1975,
+      "releases": 31,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1976,
+      "releases": 40,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1977,
+      "releases": 75,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1978,
+      "releases": 53,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1979,
+      "releases": 39,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1980,
+      "releases": 46,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1981,
+      "releases": 24,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1982,
+      "releases": 81,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1983,
+      "releases": 61,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1984,
+      "releases": 29,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1985,
+      "releases": 35,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1986,
+      "releases": 22,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1987,
+      "releases": 21,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1988,
+      "releases": 25,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1989,
+      "releases": 76,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1990,
+      "releases": 74,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1991,
+      "releases": 58,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1992,
+      "releases": 24,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1993,
+      "releases": 70,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1994,
+      "releases": 13,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1995,
+      "releases": 97,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1996,
+      "releases": 139,
+      "seriesNumbers": 0,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1997,
+      "releases": 148,
+      "seriesNumbers": 101,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1998,
+      "releases": 188,
+      "seriesNumbers": 170,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 1999,
+      "releases": 212,
+      "seriesNumbers": 206,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 2000,
+      "releases": 254,
+      "seriesNumbers": 98,
+      "colorKnown": 5,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 2001,
+      "releases": 262,
+      "seriesNumbers": 241,
+      "colorKnown": 6,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 2002,
+      "releases": 280,
+      "seriesNumbers": 134,
+      "colorKnown": 37,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 2003,
+      "releases": 259,
+      "seriesNumbers": 213,
+      "colorKnown": 37,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 2004,
+      "releases": 303,
+      "seriesNumbers": 279,
+      "colorKnown": 35,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 2005,
+      "releases": 331,
+      "seriesNumbers": 310,
+      "colorKnown": 43,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 2006,
+      "releases": 420,
+      "seriesNumbers": 250,
+      "colorKnown": 58,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 2007,
+      "releases": 368,
+      "seriesNumbers": 346,
+      "colorKnown": 53,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 2008,
+      "releases": 415,
+      "seriesNumbers": 388,
+      "colorKnown": 57,
+      "status": "partial"
+    },
+    {
+      "brandId": "hot-wheels",
+      "year": 2009,
+      "releases": 455,
+      "seriesNumbers": 380,
+      "colorKnown": 63,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2010,
-      "releases": 483,
-      "seriesNumbers": 423,
-      "colorKnown": 0,
+      "releases": 536,
+      "seriesNumbers": 456,
+      "colorKnown": 53,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2011,
-      "releases": 459,
-      "seriesNumbers": 427,
-      "colorKnown": 0,
+      "releases": 546,
+      "seriesNumbers": 455,
+      "colorKnown": 87,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2012,
-      "releases": 502,
-      "seriesNumbers": 386,
-      "colorKnown": 0,
+      "releases": 604,
+      "seriesNumbers": 412,
+      "colorKnown": 101,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2013,
-      "releases": 592,
-      "seriesNumbers": 0,
-      "colorKnown": 0,
+      "releases": 661,
+      "seriesNumbers": 26,
+      "colorKnown": 69,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2014,
-      "releases": 559,
-      "seriesNumbers": 430,
-      "colorKnown": 0,
+      "releases": 591,
+      "seriesNumbers": 449,
+      "colorKnown": 31,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2015,
-      "releases": 500,
-      "seriesNumbers": 0,
-      "colorKnown": 0,
+      "releases": 549,
+      "seriesNumbers": 36,
+      "colorKnown": 25,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2016,
-      "releases": 524,
-      "seriesNumbers": 441,
-      "colorKnown": 0,
+      "releases": 580,
+      "seriesNumbers": 475,
+      "colorKnown": 44,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2017,
-      "releases": 542,
-      "seriesNumbers": 450,
-      "colorKnown": 0,
+      "releases": 574,
+      "seriesNumbers": 459,
+      "colorKnown": 31,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2018,
-      "releases": 610,
-      "seriesNumbers": 469,
-      "colorKnown": 0,
+      "releases": 650,
+      "seriesNumbers": 477,
+      "colorKnown": 40,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2019,
-      "releases": 607,
-      "seriesNumbers": 449,
-      "colorKnown": 0,
+      "releases": 679,
+      "seriesNumbers": 456,
+      "colorKnown": 72,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2020,
-      "releases": 628,
-      "seriesNumbers": 455,
-      "colorKnown": 0,
+      "releases": 725,
+      "seriesNumbers": 462,
+      "colorKnown": 97,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2021,
-      "releases": 653,
-      "seriesNumbers": 455,
-      "colorKnown": 0,
+      "releases": 761,
+      "seriesNumbers": 463,
+      "colorKnown": 108,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2022,
-      "releases": 724,
-      "seriesNumbers": 447,
-      "colorKnown": 0,
+      "releases": 825,
+      "seriesNumbers": 456,
+      "colorKnown": 101,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2023,
-      "releases": 743,
-      "seriesNumbers": 125,
-      "colorKnown": 0,
+      "releases": 836,
+      "seriesNumbers": 139,
+      "colorKnown": 93,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2024,
-      "releases": 683,
-      "seriesNumbers": 0,
-      "colorKnown": 0,
+      "releases": 792,
+      "seriesNumbers": 13,
+      "colorKnown": 109,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2025,
-      "releases": 768,
-      "seriesNumbers": 0,
-      "colorKnown": 0,
+      "releases": 883,
+      "seriesNumbers": 16,
+      "colorKnown": 115,
       "status": "partial"
     },
     {
       "brandId": "hot-wheels",
       "year": 2026,
-      "releases": 792,
-      "seriesNumbers": 30,
-      "colorKnown": 57,
+      "releases": 946,
+      "seriesNumbers": 37,
+      "colorKnown": 191,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
-      "year": 2009,
-      "releases": 258,
+      "year": 1953,
+      "releases": 3,
       "seriesNumbers": 0,
-      "colorKnown": 256,
+      "colorKnown": 3,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
-      "year": 2010,
-      "releases": 234,
+      "year": 1954,
+      "releases": 7,
       "seriesNumbers": 0,
-      "colorKnown": 232,
+      "colorKnown": 7,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
-      "year": 2011,
-      "releases": 226,
+      "year": 1955,
+      "releases": 23,
       "seriesNumbers": 0,
-      "colorKnown": 224,
+      "colorKnown": 23,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
-      "year": 2012,
-      "releases": 210,
+      "year": 1956,
+      "releases": 47,
+      "seriesNumbers": 0,
+      "colorKnown": 47,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1957,
+      "releases": 66,
+      "seriesNumbers": 0,
+      "colorKnown": 66,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1958,
+      "releases": 108,
+      "seriesNumbers": 0,
+      "colorKnown": 108,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1959,
+      "releases": 118,
+      "seriesNumbers": 0,
+      "colorKnown": 118,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1960,
+      "releases": 131,
+      "seriesNumbers": 0,
+      "colorKnown": 131,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1961,
+      "releases": 130,
+      "seriesNumbers": 0,
+      "colorKnown": 130,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1962,
+      "releases": 136,
+      "seriesNumbers": 0,
+      "colorKnown": 135,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1963,
+      "releases": 141,
+      "seriesNumbers": 0,
+      "colorKnown": 140,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1964,
+      "releases": 145,
+      "seriesNumbers": 0,
+      "colorKnown": 144,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1965,
+      "releases": 134,
+      "seriesNumbers": 0,
+      "colorKnown": 132,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1966,
+      "releases": 136,
+      "seriesNumbers": 0,
+      "colorKnown": 135,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1967,
+      "releases": 132,
+      "seriesNumbers": 0,
+      "colorKnown": 131,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1968,
+      "releases": 132,
+      "seriesNumbers": 0,
+      "colorKnown": 130,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1969,
+      "releases": 162,
+      "seriesNumbers": 0,
+      "colorKnown": 161,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1970,
+      "releases": 208,
       "seriesNumbers": 0,
       "colorKnown": 205,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
-      "year": 2013,
-      "releases": 131,
+      "year": 1971,
+      "releases": 159,
       "seriesNumbers": 0,
-      "colorKnown": 129,
+      "colorKnown": 156,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1972,
+      "releases": 181,
+      "seriesNumbers": 0,
+      "colorKnown": 178,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1973,
+      "releases": 190,
+      "seriesNumbers": 0,
+      "colorKnown": 189,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1974,
+      "releases": 160,
+      "seriesNumbers": 0,
+      "colorKnown": 159,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1975,
+      "releases": 173,
+      "seriesNumbers": 0,
+      "colorKnown": 173,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1976,
+      "releases": 173,
+      "seriesNumbers": 0,
+      "colorKnown": 173,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1977,
+      "releases": 180,
+      "seriesNumbers": 0,
+      "colorKnown": 180,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1978,
+      "releases": 197,
+      "seriesNumbers": 0,
+      "colorKnown": 196,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1979,
+      "releases": 353,
+      "seriesNumbers": 0,
+      "colorKnown": 340,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1980,
+      "releases": 350,
+      "seriesNumbers": 0,
+      "colorKnown": 346,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1981,
+      "releases": 365,
+      "seriesNumbers": 0,
+      "colorKnown": 360,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1982,
+      "releases": 447,
+      "seriesNumbers": 0,
+      "colorKnown": 420,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1983,
+      "releases": 358,
+      "seriesNumbers": 0,
+      "colorKnown": 339,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1984,
+      "releases": 355,
+      "seriesNumbers": 0,
+      "colorKnown": 324,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1985,
+      "releases": 376,
+      "seriesNumbers": 0,
+      "colorKnown": 311,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1986,
+      "releases": 638,
+      "seriesNumbers": 0,
+      "colorKnown": 578,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1987,
+      "releases": 379,
+      "seriesNumbers": 0,
+      "colorKnown": 310,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1988,
+      "releases": 386,
+      "seriesNumbers": 0,
+      "colorKnown": 303,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1989,
+      "releases": 382,
+      "seriesNumbers": 0,
+      "colorKnown": 311,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1990,
+      "releases": 422,
+      "seriesNumbers": 0,
+      "colorKnown": 323,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1991,
+      "releases": 403,
+      "seriesNumbers": 0,
+      "colorKnown": 356,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1992,
+      "releases": 447,
+      "seriesNumbers": 0,
+      "colorKnown": 415,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1993,
+      "releases": 371,
+      "seriesNumbers": 0,
+      "colorKnown": 306,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1994,
+      "releases": 283,
+      "seriesNumbers": 0,
+      "colorKnown": 257,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1995,
+      "releases": 312,
+      "seriesNumbers": 0,
+      "colorKnown": 276,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1996,
+      "releases": 326,
+      "seriesNumbers": 0,
+      "colorKnown": 303,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1997,
+      "releases": 537,
+      "seriesNumbers": 0,
+      "colorKnown": 439,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1998,
+      "releases": 373,
+      "seriesNumbers": 0,
+      "colorKnown": 285,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 1999,
+      "releases": 376,
+      "seriesNumbers": 0,
+      "colorKnown": 336,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 2000,
+      "releases": 563,
+      "seriesNumbers": 0,
+      "colorKnown": 439,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 2001,
+      "releases": 300,
+      "seriesNumbers": 0,
+      "colorKnown": 243,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 2002,
+      "releases": 466,
+      "seriesNumbers": 0,
+      "colorKnown": 418,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 2003,
+      "releases": 524,
+      "seriesNumbers": 0,
+      "colorKnown": 470,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 2004,
+      "releases": 344,
+      "seriesNumbers": 0,
+      "colorKnown": 296,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 2005,
+      "releases": 313,
+      "seriesNumbers": 0,
+      "colorKnown": 261,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 2006,
+      "releases": 244,
+      "seriesNumbers": 0,
+      "colorKnown": 185,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 2007,
+      "releases": 283,
+      "seriesNumbers": 0,
+      "colorKnown": 168,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 2008,
+      "releases": 465,
+      "seriesNumbers": 0,
+      "colorKnown": 332,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 2009,
+      "releases": 474,
+      "seriesNumbers": 0,
+      "colorKnown": 341,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 2010,
+      "releases": 387,
+      "seriesNumbers": 0,
+      "colorKnown": 299,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 2011,
+      "releases": 352,
+      "seriesNumbers": 0,
+      "colorKnown": 295,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 2012,
+      "releases": 292,
+      "seriesNumbers": 0,
+      "colorKnown": 228,
+      "status": "partial"
+    },
+    {
+      "brandId": "matchbox",
+      "year": 2013,
+      "releases": 191,
+      "seriesNumbers": 0,
+      "colorKnown": 152,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
       "year": 2014,
-      "releases": 127,
+      "releases": 325,
       "seriesNumbers": 0,
       "colorKnown": 125,
       "status": "partial"
@@ -261,97 +1037,97 @@
     {
       "brandId": "matchbox",
       "year": 2015,
-      "releases": 125,
+      "releases": 257,
       "seriesNumbers": 0,
-      "colorKnown": 121,
+      "colorKnown": 173,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
       "year": 2016,
-      "releases": 126,
+      "releases": 252,
       "seriesNumbers": 0,
-      "colorKnown": 126,
+      "colorKnown": 155,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
       "year": 2017,
-      "releases": 135,
+      "releases": 267,
       "seriesNumbers": 0,
-      "colorKnown": 135,
+      "colorKnown": 167,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
       "year": 2018,
-      "releases": 130,
+      "releases": 362,
       "seriesNumbers": 0,
-      "colorKnown": 129,
+      "colorKnown": 209,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
       "year": 2019,
-      "releases": 110,
+      "releases": 395,
       "seriesNumbers": 0,
-      "colorKnown": 108,
+      "colorKnown": 201,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
       "year": 2020,
-      "releases": 125,
+      "releases": 423,
       "seriesNumbers": 0,
-      "colorKnown": 124,
+      "colorKnown": 179,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
       "year": 2021,
-      "releases": 157,
+      "releases": 544,
       "seriesNumbers": 0,
-      "colorKnown": 156,
+      "colorKnown": 269,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
       "year": 2022,
-      "releases": 185,
+      "releases": 668,
       "seriesNumbers": 0,
-      "colorKnown": 184,
+      "colorKnown": 318,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
       "year": 2023,
-      "releases": 188,
+      "releases": 582,
       "seriesNumbers": 0,
-      "colorKnown": 186,
+      "colorKnown": 268,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
       "year": 2024,
-      "releases": 186,
+      "releases": 624,
       "seriesNumbers": 0,
-      "colorKnown": 185,
+      "colorKnown": 287,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
       "year": 2025,
-      "releases": 208,
+      "releases": 592,
       "seriesNumbers": 0,
-      "colorKnown": 208,
+      "colorKnown": 320,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
       "year": 2026,
-      "releases": 129,
+      "releases": 526,
       "seriesNumbers": 0,
-      "colorKnown": 22,
+      "colorKnown": 177,
       "status": "partial"
     },
     {
@@ -541,6 +1317,30 @@
     {
       "brandId": "tomica",
       "year": 1993,
+      "releases": 13,
+      "seriesNumbers": 13,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "tomica",
+      "year": 1994,
+      "releases": 11,
+      "seriesNumbers": 11,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "tomica",
+      "year": 1995,
+      "releases": 11,
+      "seriesNumbers": 11,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "tomica",
+      "year": 1996,
       "releases": 7,
       "seriesNumbers": 7,
       "colorKnown": 0,
@@ -548,33 +1348,9 @@
     },
     {
       "brandId": "tomica",
-      "year": 1994,
-      "releases": 4,
-      "seriesNumbers": 4,
-      "colorKnown": 0,
-      "status": "partial"
-    },
-    {
-      "brandId": "tomica",
-      "year": 1995,
-      "releases": 8,
-      "seriesNumbers": 8,
-      "colorKnown": 0,
-      "status": "partial"
-    },
-    {
-      "brandId": "tomica",
-      "year": 1996,
-      "releases": 6,
-      "seriesNumbers": 6,
-      "colorKnown": 0,
-      "status": "partial"
-    },
-    {
-      "brandId": "tomica",
       "year": 1997,
-      "releases": 8,
-      "seriesNumbers": 8,
+      "releases": 14,
+      "seriesNumbers": 14,
       "colorKnown": 0,
       "status": "partial"
     },
@@ -605,102 +1381,78 @@
     {
       "brandId": "tomica",
       "year": 2001,
-      "releases": 17,
-      "seriesNumbers": 17,
+      "releases": 29,
+      "seriesNumbers": 29,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2002,
-      "releases": 18,
-      "seriesNumbers": 18,
+      "releases": 30,
+      "seriesNumbers": 30,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2003,
-      "releases": 13,
-      "seriesNumbers": 13,
+      "releases": 25,
+      "seriesNumbers": 25,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2004,
-      "releases": 16,
-      "seriesNumbers": 16,
+      "releases": 28,
+      "seriesNumbers": 28,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2005,
-      "releases": 18,
-      "seriesNumbers": 18,
+      "releases": 35,
+      "seriesNumbers": 35,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2006,
-      "releases": 22,
-      "seriesNumbers": 22,
+      "releases": 35,
+      "seriesNumbers": 35,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2007,
-      "releases": 24,
-      "seriesNumbers": 24,
+      "releases": 36,
+      "seriesNumbers": 36,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2008,
-      "releases": 34,
-      "seriesNumbers": 34,
+      "releases": 46,
+      "seriesNumbers": 46,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2009,
-      "releases": 33,
-      "seriesNumbers": 33,
+      "releases": 45,
+      "seriesNumbers": 45,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2010,
-      "releases": 27,
-      "seriesNumbers": 27,
-      "colorKnown": 0,
-      "status": "partial"
-    },
-    {
-      "brandId": "tomica",
-      "year": 2011,
-      "releases": 33,
-      "seriesNumbers": 33,
-      "colorKnown": 0,
-      "status": "partial"
-    },
-    {
-      "brandId": "tomica",
-      "year": 2012,
-      "releases": 42,
-      "seriesNumbers": 42,
-      "colorKnown": 0,
-      "status": "partial"
-    },
-    {
-      "brandId": "tomica",
-      "year": 2013,
       "releases": 39,
       "seriesNumbers": 39,
       "colorKnown": 0,
@@ -708,9 +1460,33 @@
     },
     {
       "brandId": "tomica",
+      "year": 2011,
+      "releases": 45,
+      "seriesNumbers": 45,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "tomica",
+      "year": 2012,
+      "releases": 55,
+      "seriesNumbers": 55,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "tomica",
+      "year": 2013,
+      "releases": 47,
+      "seriesNumbers": 47,
+      "colorKnown": 0,
+      "status": "partial"
+    },
+    {
+      "brandId": "tomica",
       "year": 2014,
-      "releases": 30,
-      "seriesNumbers": 30,
+      "releases": 31,
+      "seriesNumbers": 31,
       "colorKnown": 0,
       "status": "partial"
     },
@@ -805,8 +1581,8 @@
     {
       "brandId": "tomica",
       "year": 2026,
-      "releases": 236,
-      "seriesNumbers": 42,
+      "releases": 260,
+      "seriesNumbers": 52,
       "colorKnown": 0,
       "status": "partial"
     },
@@ -829,7 +1605,7 @@
     {
       "brandId": "tomica-limited-vintage",
       "year": 2006,
-      "releases": 37,
+      "releases": 40,
       "seriesNumbers": 37,
       "colorKnown": 4,
       "status": "partial"
@@ -837,7 +1613,7 @@
     {
       "brandId": "tomica-limited-vintage",
       "year": 2007,
-      "releases": 40,
+      "releases": 41,
       "seriesNumbers": 36,
       "colorKnown": 12,
       "status": "partial"
@@ -885,16 +1661,16 @@
     {
       "brandId": "tomica-limited-vintage",
       "year": 2013,
-      "releases": 79,
-      "seriesNumbers": 71,
+      "releases": 80,
+      "seriesNumbers": 72,
       "colorKnown": 49,
       "status": "partial"
     },
     {
       "brandId": "tomica-limited-vintage",
       "year": 2014,
-      "releases": 68,
-      "seriesNumbers": 55,
+      "releases": 69,
+      "seriesNumbers": 56,
       "colorKnown": 35,
       "status": "partial"
     },
@@ -989,15 +1765,15 @@
     {
       "brandId": "tomica-limited-vintage",
       "year": 2026,
-      "releases": 92,
-      "seriesNumbers": 74,
-      "colorKnown": 49,
+      "releases": 103,
+      "seriesNumbers": 82,
+      "colorKnown": 57,
       "status": "partial"
     },
     {
       "brandId": "mini-gt",
       "year": null,
-      "releases": 100,
+      "releases": 1147,
       "seriesNumbers": 0,
       "colorKnown": 0,
       "status": "partial",

@@ -1,6 +1,7 @@
+import {readCatalog} from './catalog-files.mjs';
 // Manual DOM evidence processing. Optional jsdom lives in the local research tools.
 import fs from 'node:fs';import {JSDOM} from '../.tools/ui/node_modules/jsdom/lib/api.js';
-const data=JSON.parse(fs.readFileSync('catalog/catalog.json')),manifest=JSON.parse(fs.readFileSync('.cache/tomica-prices/manifest.json'));
+const data=readCatalog(),manifest=JSON.parse(fs.readFileSync('.cache/tomica-prices/manifest.json'));
 const rows=data.releases.filter(r=>r.brandId==='tomica');
 const norm=s=>s.normalize('NFKC').replace(/\s+/g,'').toLowerCase();
 const stripped=s=>s.normalize('NFKC').trim().replace(/^(?:No\.\s*)?\d+\s+/i,'');

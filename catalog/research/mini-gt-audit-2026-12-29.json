@@ -1,0 +1,7264 @@
+{
+  "reviewedAt": "2026-12-29T17:50:20+00:00",
+  "manufacturer": "https://minigt.tsm-models.com/",
+  "sourceIndex": "https://minigt.tsm-models.com/index.php?action=product",
+  "sourceIndexSha256": "c7b0d13514151c8b6c045ff2cd5d6366ea2c7ad3c3ca392d38455ae5f724739b",
+  "selection": "Official MINI GT vehicle products marked Released in the manufacturer category indexes checked on 2026-12-29. One entry per published product code. Historical, delisted, regional and unlisted configuration coverage remains partial.",
+  "sourceDetailEvidence": "../input/history/mini-gt.json",
+  "priorSourceDetailEvidence": "../input/mini-gt.json",
+  "categoryIndexes": 51,
+  "listingPages": 295,
+  "listingAppearances": 3257,
+  "uniqueListings": 1427,
+  "fullCollection": {
+    "categoryId": 13,
+    "name": "Full Collection",
+    "listingPages": 98,
+    "listings": 1168,
+    "uniqueProducts": 1168,
+    "released": 994,
+    "preOrder": 174
+  },
+  "additionalProductsOutsideFullCollection": 259,
+  "confirmedReleasedListings": 1172,
+  "deferredPreOrder": 255,
+  "excludedNonVehicles": 25,
+  "retainedStarterProducts": 100,
+  "selected": 1047,
+  "indexedReleasedVehicles": 1147,
+  "selectedSeries": {
+    "mini-gt-qubecarz-undated": 15,
+    "mini-gt-kaido-undated": 93,
+    "mini-gt-collection-undated": 915,
+    "mini-gt-trailers-undated": 3,
+    "mini-gt-sets-undated": 21
+  },
+  "selectedScale": {
+    "1:64": 936,
+    "unknown": 111,
+    "detailScaleField": 935,
+    "detailDescription": 1
+  },
+  "sourcePhotos": {
+    "uniqueUrls": 1047,
+    "uniqueContents": 1047,
+    "dimensions": {
+      "2771x2771": 6,
+      "5542x5542": 9,
+      "6000x4000": 56,
+      "4041x2694": 22,
+      "3400x2180": 4,
+      "3400x2267": 4,
+      "3300x2200": 7,
+      "900x600": 748,
+      "1500x1000": 186,
+      "800x600": 1,
+      "5850x3900": 1,
+      "1600x1200": 1,
+      "3531x2383": 2
+    },
+    "contactSheets": [
+      {
+        "name": "01.jpg",
+        "sha256": "504c0b1dd05a5f09fbec2f4cdee354aa2dc3b8fcbf6de3e2785137a5c6aec2e0",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "02.jpg",
+        "sha256": "9ad5e6480d7186aca4e2be5266e07f21065e32605d01073960b6aa83346ff5f9",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "03.jpg",
+        "sha256": "7b29f8ff07fbfee350647b33531022a9e328cde4de367c8d62671788713b548b",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "04.jpg",
+        "sha256": "5d4c383afcdc823e065de9db42c7421fedc5df516517c56e5503af6220318e56",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "05.jpg",
+        "sha256": "592594f1aaac56bb07dcb4eef8beb3fd960fa8d101e3dbab2714cf02d857c542",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "06.jpg",
+        "sha256": "7622da382d3a73982be7e83bfb2d1981dac292a3fb70b9a8e7c33a7877d183d8",
+        "count": 42,
+        "accepted": 41,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": [
+          "MGTS0024"
+        ]
+      },
+      {
+        "name": "07.jpg",
+        "sha256": "98a4a006f0520f7780ab94ef2e3fea006c1db6205e93443c19aed270b8928979",
+        "count": 42,
+        "accepted": 41,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": [
+          "MGT00888"
+        ]
+      },
+      {
+        "name": "08.jpg",
+        "sha256": "28cfa31e069ff1a413642704afb0b15e271bd1ee77bbd5babbcaa45550ae401a",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "09.jpg",
+        "sha256": "a2aeeb746830efcda9d9f9a550bcb40cc70c861fb35340c12eece5a9f997fde7",
+        "count": 42,
+        "accepted": 41,
+        "excludedNonVehicle": [
+          "KHMG101"
+        ],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "10.jpg",
+        "sha256": "f33509316ba9d6cb4e89cff9537b2f3d00b8a3fd4eaa3f04eb0dc2b6590b04bd",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "11.jpg",
+        "sha256": "05b56cee6255c9b41d1bb1db3d2e2de2fb2a86a0f9e8f745a61a66dc80dafe63",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "12.jpg",
+        "sha256": "6e7311582694bc0e61fae41d904699af31d9d82f57b7f7579a8dcf3585294893",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "13.jpg",
+        "sha256": "6ca4f7d53e25359c746fa8daa0357e2347338bc5e6e0e5dd487786d919d689a1",
+        "count": 42,
+        "accepted": 41,
+        "excludedNonVehicle": [
+          "KHMG199"
+        ],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "14.jpg",
+        "sha256": "6c3272b3db0074993f019daa7bb754d94ea3526cb393e3919666d11a8c6a0cfd",
+        "count": 42,
+        "accepted": 41,
+        "excludedNonVehicle": [
+          "KHMG142"
+        ],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "15.jpg",
+        "sha256": "90ec87c7749dca86022015ed1b2d97055be76536f956a9933e0d76aefc4ec7d3",
+        "count": 42,
+        "accepted": 40,
+        "excludedNonVehicle": [
+          "KHMG051"
+        ],
+        "alternativeImageSelected": [
+          "MGTS0005"
+        ]
+      },
+      {
+        "name": "16.jpg",
+        "sha256": "6946dabf79b943dc96f8ea23912e48b74ddcbf8a0223541905c7937067e23b3f",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "17.jpg",
+        "sha256": "50db19b02a619176b7c58cc133efe62c0d6bab56e1adbe6fc9ad9af82426a83b",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "18.jpg",
+        "sha256": "77a7a5cb1624f6734c7608d1c122546bc0fe53ddb31926f2aa3716b8463348c8",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "19.jpg",
+        "sha256": "2ecf57a233158e04b549466bd161be82e2852f41743d65a8906dd4cc338f4cc1",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "20.jpg",
+        "sha256": "efcd954566a94ee768bcc457ac6c52712207d68701a3de1b536b8163538bb288",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "21.jpg",
+        "sha256": "e6a49406861e685df56f97b5835389a686b423405b8b329d06b1b0b51b5b5d3b",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "22.jpg",
+        "sha256": "499600d35b640872edefb117facea538d85023ae14c92c4ea2782322c7c530d6",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "23.jpg",
+        "sha256": "cf6542d09664b3c8e5c8b62c250a80c9675435cce36393af202bd1ddefa87cb4",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "24.jpg",
+        "sha256": "54e0a23f1e57baba90f0a4f090b45ec6a18aac801d1ca6731cb7c30439ef6415",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "25.jpg",
+        "sha256": "97eeeb8986360e2f8c1b7d754f4a524a015f3bb48bf310b6d9d697ae293c44a4",
+        "count": 42,
+        "accepted": 42,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      },
+      {
+        "name": "26.jpg",
+        "sha256": "6bb394c56f6022f719957c95d00f07e46079747d95bdf992f1f69d5bbc30bda0",
+        "count": 1,
+        "accepted": 1,
+        "excludedNonVehicle": [],
+        "alternativeImageSelected": []
+      }
+    ],
+    "supplementalReview": [
+      {
+        "name": "alt.jpg",
+        "sha256": "d838a367aefc95d488a6604633919c820ae116ab9dd280d1bf43cd27a26b0d03",
+        "codes": [
+          "MGT00888"
+        ]
+      },
+      {
+        "name": "shelby.jpg",
+        "sha256": "9d79b6f4f0bbbb7d51372a8c1ce0bb89214a8a937c183938f6c5938c1cc47714",
+        "codes": [
+          "MGTS0005"
+        ]
+      },
+      {
+        "name": "refine.jpg",
+        "sha256": "acadcc89da73968201701e7aa730d3409452f16d054ce9868ffece9c4f53f708",
+        "codes": [
+          "MGTS0024"
+        ]
+      },
+      {
+        "name": "sets.jpg",
+        "sha256": "54f00fbdc4882b03ff9fc75fa18584ded584d8dd6ccd7d97103ed60edc305464",
+        "codes": [
+          "MGT00464",
+          "MGT00465",
+          "MGTS0001",
+          "MGTS0002",
+          "MGTS0003",
+          "MGTS0004",
+          "MGTS0005",
+          "MGTS0006",
+          "MGTS0007",
+          "MGTS0008",
+          "MGTS0009",
+          "MGTS0010",
+          "MGTS0011",
+          "MGTS0012",
+          "MGTS0013",
+          "MGTS0016",
+          "MGTS0017",
+          "MGTS0018",
+          "MGTS0021",
+          "MGTS0022",
+          "MGTS0023",
+          "MGTS0024",
+          "MGTS0026"
+        ]
+      }
+    ]
+  },
+  "method": [
+    "Enumerate all 51 product categories linked by MINI GT and all numbered listing pages in the default order. Each page digest covers the unmodified response bytes. Disregard empty next links beyond the final numbered page.",
+    "Deduplicate by manufacturer product detail ID. Repeated appearances agree on exact item code, product name and Released or Pre-Order status. The 100 existing product IDs retain the same codes, names and Released status in this survey.",
+    "Hold all Pre-Order listings. Exclude 21 nonvehicle accessory listings and four Kaido House tents or figurines. Keep three car hauler trailers. Each manufacturer set has one entry, with separate products retained only for distinct published codes and product pages.",
+    "For each new release, compare the manufacturer listing with the detail status, code and name. Preserve source spelling, case and suffixes. Leave unknown launch years, price, UPC, colors, variant labels, regions and package details blank.",
+    "Accept scale only with explicit evidence. Product 2220 confirms 1:64 in its detail description. Items with N/A or blank scale and no explicit evidence remain unrecorded.",
+    "Verify the manufacturer origin, decode each original reference image at a minimum 500 × 300, record dimensions and SHA-256, reject duplicate content and review the vehicle and edition on contact sheets. No retailer or user-submitted images. Four Kaido House references and one set use official category images also present in the detail source.",
+    "A historical preorder caption remains visible on the MGTS0021 group photo. Both current manufacturer pages show Released. The MGT00464 page uses official transporter photography labelled with the MGTS0004 set number. Each caveat appears in its image credit.",
+    "Contact sheet counts include four excluded products. Alternate reference images for MGTS0005, MGTS0024 and MGT00888 were checked on supplemental sheets. Product images remain at their original URLs with manufacturer attribution."
+  ],
+  "categories": [
+    {
+      "categoryId": 13,
+      "name": "Full Collection",
+      "listingPages": 98,
+      "listings": 1168,
+      "uniqueProducts": 1168,
+      "released": 994,
+      "preOrder": 174
+    },
+    {
+      "categoryId": 73,
+      "name": "007 Movie Car",
+      "listingPages": 3,
+      "listings": 28,
+      "uniqueProducts": 28,
+      "released": 17,
+      "preOrder": 11
+    },
+    {
+      "categoryId": 69,
+      "name": "IMSA",
+      "listingPages": 6,
+      "listings": 67,
+      "uniqueProducts": 67,
+      "released": 51,
+      "preOrder": 16
+    },
+    {
+      "categoryId": 70,
+      "name": "QubeCarz",
+      "listingPages": 3,
+      "listings": 27,
+      "uniqueProducts": 27,
+      "released": 15,
+      "preOrder": 12
+    },
+    {
+      "categoryId": 21,
+      "name": "KAIDOHOUSE x MINI GT",
+      "listingPages": 13,
+      "listings": 149,
+      "uniqueProducts": 149,
+      "released": 93,
+      "preOrder": 56
+    },
+    {
+      "categoryId": 66,
+      "name": "SUPER GT SERIES",
+      "listingPages": 3,
+      "listings": 29,
+      "uniqueProducts": 29,
+      "released": 29,
+      "preOrder": 0
+    },
+    {
+      "categoryId": 40,
+      "name": "Abarth",
+      "listingPages": 1,
+      "listings": 8,
+      "uniqueProducts": 8,
+      "released": 7,
+      "preOrder": 1
+    },
+    {
+      "categoryId": 9,
+      "name": "Acura",
+      "listingPages": 2,
+      "listings": 16,
+      "uniqueProducts": 16,
+      "released": 15,
+      "preOrder": 1
+    },
+    {
+      "categoryId": 38,
+      "name": "Alfa Romeo",
+      "listingPages": 1,
+      "listings": 2,
+      "uniqueProducts": 2,
+      "released": 2,
+      "preOrder": 0
+    },
+    {
+      "categoryId": 39,
+      "name": "Aston Martin",
+      "listingPages": 3,
+      "listings": 31,
+      "uniqueProducts": 31,
+      "released": 21,
+      "preOrder": 10
+    },
+    {
+      "categoryId": 19,
+      "name": "Audi",
+      "listingPages": 1,
+      "listings": 10,
+      "uniqueProducts": 10,
+      "released": 10,
+      "preOrder": 0
+    },
+    {
+      "categoryId": 15,
+      "name": "Bentley",
+      "listingPages": 3,
+      "listings": 33,
+      "uniqueProducts": 33,
+      "released": 32,
+      "preOrder": 1
+    },
+    {
+      "categoryId": 8,
+      "name": "BMW",
+      "listingPages": 8,
+      "listings": 89,
+      "uniqueProducts": 89,
+      "released": 77,
+      "preOrder": 12
+    },
+    {
+      "categoryId": 25,
+      "name": "Bugatti",
+      "listingPages": 3,
+      "listings": 32,
+      "uniqueProducts": 32,
+      "released": 31,
+      "preOrder": 1
+    },
+    {
+      "categoryId": 43,
+      "name": "Cadillac",
+      "listingPages": 1,
+      "listings": 10,
+      "uniqueProducts": 10,
+      "released": 7,
+      "preOrder": 3
+    },
+    {
+      "categoryId": 2,
+      "name": "Chevrolet",
+      "listingPages": 2,
+      "listings": 24,
+      "uniqueProducts": 24,
+      "released": 20,
+      "preOrder": 4
+    },
+    {
+      "categoryId": 49,
+      "name": "Ducati",
+      "listingPages": 1,
+      "listings": 2,
+      "uniqueProducts": 2,
+      "released": 1,
+      "preOrder": 1
+    },
+    {
+      "categoryId": 24,
+      "name": "Ford",
+      "listingPages": 5,
+      "listings": 58,
+      "uniqueProducts": 58,
+      "released": 48,
+      "preOrder": 10
+    },
+    {
+      "categoryId": 20,
+      "name": "HKS",
+      "listingPages": 2,
+      "listings": 13,
+      "uniqueProducts": 13,
+      "released": 13,
+      "preOrder": 0
+    },
+    {
+      "categoryId": 1,
+      "name": "Honda",
+      "listingPages": 5,
+      "listings": 60,
+      "uniqueProducts": 60,
+      "released": 56,
+      "preOrder": 4
+    },
+    {
+      "categoryId": 32,
+      "name": "Hyundai",
+      "listingPages": 2,
+      "listings": 24,
+      "uniqueProducts": 24,
+      "released": 14,
+      "preOrder": 10
+    },
+    {
+      "categoryId": 30,
+      "name": "Isuzu",
+      "listingPages": 1,
+      "listings": 2,
+      "uniqueProducts": 2,
+      "released": 2,
+      "preOrder": 0
+    },
+    {
+      "categoryId": 37,
+      "name": "Jaguar",
+      "listingPages": 1,
+      "listings": 7,
+      "uniqueProducts": 7,
+      "released": 6,
+      "preOrder": 1
+    },
+    {
+      "categoryId": 12,
+      "name": "Lamborghini",
+      "listingPages": 10,
+      "listings": 117,
+      "uniqueProducts": 117,
+      "released": 99,
+      "preOrder": 18
+    },
+    {
+      "categoryId": 22,
+      "name": "Lancia",
+      "listingPages": 2,
+      "listings": 18,
+      "uniqueProducts": 18,
+      "released": 17,
+      "preOrder": 1
+    },
+    {
+      "categoryId": 16,
+      "name": "Land Rover",
+      "listingPages": 4,
+      "listings": 44,
+      "uniqueProducts": 44,
+      "released": 36,
+      "preOrder": 8
+    },
+    {
+      "categoryId": 3,
+      "name": "LB Works",
+      "listingPages": 19,
+      "listings": 217,
+      "uniqueProducts": 217,
+      "released": 199,
+      "preOrder": 18
+    },
+    {
+      "categoryId": 57,
+      "name": "Lincoln",
+      "listingPages": 1,
+      "listings": 9,
+      "uniqueProducts": 9,
+      "released": 9,
+      "preOrder": 0
+    },
+    {
+      "categoryId": 45,
+      "name": "Lotus",
+      "listingPages": 1,
+      "listings": 10,
+      "uniqueProducts": 10,
+      "released": 6,
+      "preOrder": 4
+    },
+    {
+      "categoryId": 26,
+      "name": "Mazda",
+      "listingPages": 4,
+      "listings": 43,
+      "uniqueProducts": 43,
+      "released": 37,
+      "preOrder": 6
+    },
+    {
+      "categoryId": 4,
+      "name": "McLaren",
+      "listingPages": 4,
+      "listings": 47,
+      "uniqueProducts": 47,
+      "released": 37,
+      "preOrder": 10
+    },
+    {
+      "categoryId": 17,
+      "name": "Mercedes-Benz",
+      "listingPages": 4,
+      "listings": 45,
+      "uniqueProducts": 45,
+      "released": 39,
+      "preOrder": 6
+    },
+    {
+      "categoryId": 18,
+      "name": "Nissan",
+      "listingPages": 20,
+      "listings": 237,
+      "uniqueProducts": 237,
+      "released": 214,
+      "preOrder": 23
+    },
+    {
+      "categoryId": 6,
+      "name": "Pagani",
+      "listingPages": 1,
+      "listings": 10,
+      "uniqueProducts": 10,
+      "released": 10,
+      "preOrder": 0
+    },
+    {
+      "categoryId": 14,
+      "name": "Pandem",
+      "listingPages": 3,
+      "listings": 33,
+      "uniqueProducts": 33,
+      "released": 30,
+      "preOrder": 3
+    },
+    {
+      "categoryId": 10,
+      "name": "Porsche",
+      "listingPages": 8,
+      "listings": 89,
+      "uniqueProducts": 89,
+      "released": 69,
+      "preOrder": 20
+    },
+    {
+      "categoryId": 63,
+      "name": "Range Rover",
+      "listingPages": 1,
+      "listings": 6,
+      "uniqueProducts": 6,
+      "released": 3,
+      "preOrder": 3
+    },
+    {
+      "categoryId": 64,
+      "name": "Red Bull Racing",
+      "listingPages": 2,
+      "listings": 21,
+      "uniqueProducts": 21,
+      "released": 16,
+      "preOrder": 5
+    },
+    {
+      "categoryId": 31,
+      "name": "RUF",
+      "listingPages": 1,
+      "listings": 6,
+      "uniqueProducts": 6,
+      "released": 6,
+      "preOrder": 0
+    },
+    {
+      "categoryId": 27,
+      "name": "Shelby",
+      "listingPages": 1,
+      "listings": 10,
+      "uniqueProducts": 10,
+      "released": 10,
+      "preOrder": 0
+    },
+    {
+      "categoryId": 55,
+      "name": "SUBARU",
+      "listingPages": 1,
+      "listings": 8,
+      "uniqueProducts": 8,
+      "released": 7,
+      "preOrder": 1
+    },
+    {
+      "categoryId": 58,
+      "name": "Tommykaira",
+      "listingPages": 1,
+      "listings": 3,
+      "uniqueProducts": 3,
+      "released": 3,
+      "preOrder": 0
+    },
+    {
+      "categoryId": 35,
+      "name": "Top Secret",
+      "listingPages": 2,
+      "listings": 15,
+      "uniqueProducts": 15,
+      "released": 15,
+      "preOrder": 0
+    },
+    {
+      "categoryId": 7,
+      "name": "Toyota",
+      "listingPages": 6,
+      "listings": 62,
+      "uniqueProducts": 62,
+      "released": 52,
+      "preOrder": 10
+    },
+    {
+      "categoryId": 71,
+      "name": "VeilSide",
+      "listingPages": 2,
+      "listings": 18,
+      "uniqueProducts": 18,
+      "released": 14,
+      "preOrder": 4
+    },
+    {
+      "categoryId": 72,
+      "name": "Volkswagen",
+      "listingPages": 1,
+      "listings": 8,
+      "uniqueProducts": 8,
+      "released": 5,
+      "preOrder": 3
+    },
+    {
+      "categoryId": 62,
+      "name": "Western Star",
+      "listingPages": 1,
+      "listings": 2,
+      "uniqueProducts": 2,
+      "released": 2,
+      "preOrder": 0
+    },
+    {
+      "categoryId": 11,
+      "name": "Accessories",
+      "listingPages": 3,
+      "listings": 29,
+      "uniqueProducts": 29,
+      "released": 24,
+      "preOrder": 5
+    },
+    {
+      "categoryId": 5,
+      "name": "Regional Exclusive Items",
+      "listingPages": 19,
+      "listings": 217,
+      "uniqueProducts": 217,
+      "released": 201,
+      "preOrder": 16
+    },
+    {
+      "categoryId": 23,
+      "name": "Limited Edition",
+      "listingPages": 2,
+      "listings": 18,
+      "uniqueProducts": 18,
+      "released": 17,
+      "preOrder": 1
+    },
+    {
+      "categoryId": 34,
+      "name": "MINI GT Set",
+      "listingPages": 3,
+      "listings": 26,
+      "uniqueProducts": 26,
+      "released": 21,
+      "preOrder": 5
+    }
+  ],
+  "listingEvidence": [
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=1",
+      "sha256": "82b1025c66440bf1e98e1b57511dbd698c011e985ba4b257c9cfa759fdabf913",
+      "productIds": [
+        2511,
+        2510,
+        2509,
+        2508,
+        2507,
+        2506,
+        2505,
+        2504,
+        2499,
+        2498,
+        2497,
+        2496
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=2",
+      "sha256": "f036bdd299e1ee1ab3886802a525d27a33d491dafa41dcaa594b4b532637f9b7",
+      "productIds": [
+        2495,
+        2494,
+        2493,
+        2492,
+        2491,
+        2490,
+        2481,
+        2480,
+        2478,
+        2477,
+        2476,
+        2475
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=3",
+      "sha256": "0cff0b65d154cc8278a37499ef46f4afd122af330b0b0643a49194e1de1b59bf",
+      "productIds": [
+        2474,
+        2473,
+        2468,
+        2467,
+        2462,
+        2461,
+        2460,
+        2459,
+        2457,
+        2442,
+        2441,
+        2440
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=4",
+      "sha256": "d6aed5f579c092de6c4f8d0098e97bdb1ea04f620e50ef4a18c2f53eec812683",
+      "productIds": [
+        2439,
+        2438,
+        2437,
+        2436,
+        2435,
+        2428,
+        2427,
+        2426,
+        2425,
+        2424,
+        2423,
+        2422
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=5",
+      "sha256": "3f293929650daad04ec8333892dfdece5612240bfbb62fb33c615bf6437a6217",
+      "productIds": [
+        2421,
+        2420,
+        2419,
+        2403,
+        2402,
+        2401,
+        2400,
+        2399,
+        2398,
+        2397,
+        2396,
+        2395
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=6",
+      "sha256": "3bd49eb7cf245cc338a4176922f81125dd62ef3f620930d42004c63a6d46d20c",
+      "productIds": [
+        2394,
+        2393,
+        2392,
+        2391,
+        2390,
+        2389,
+        2388,
+        2387,
+        2386,
+        2385,
+        2384,
+        2383
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=7",
+      "sha256": "03a8ea122f6d5b4eb57d71a8f9d22bc6d520596e78aca08c26659a3df27871e8",
+      "productIds": [
+        2382,
+        2381,
+        2380,
+        2379,
+        2377,
+        2376,
+        2375,
+        2374,
+        2357,
+        2356,
+        2355,
+        2354
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=8",
+      "sha256": "e0ee945d100637379dcb62ec542fe3f22c68a5e66cc447574d1e44d071f36f25",
+      "productIds": [
+        2353,
+        2340,
+        2339,
+        2338,
+        2337,
+        2336,
+        2335,
+        2334,
+        2327,
+        2325,
+        2324,
+        2323
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=9",
+      "sha256": "c4704256cfa166690370ffdd45662a83ac985f0fdf8e73e8f3455f40c220f133",
+      "productIds": [
+        2322,
+        2321,
+        2303,
+        2302,
+        2301,
+        2300,
+        2299,
+        2298,
+        2297,
+        2296,
+        2295,
+        2294
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=10",
+      "sha256": "9d04cbca331707eba72fb7e38f95cb5af17b48073c0e4767a34b5e6afcdf6fe2",
+      "productIds": [
+        2293,
+        2292,
+        2291,
+        2290,
+        2289,
+        2288,
+        2287,
+        2274,
+        2272,
+        2271,
+        2270,
+        2269
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=11",
+      "sha256": "4eaefb37281bba01bc0fba7c6b99b460226d33e1b1f7fb2405e03fa5aed153b1",
+      "productIds": [
+        2268,
+        2267,
+        2266,
+        2265,
+        2264,
+        2263,
+        2262,
+        2257,
+        2256,
+        2255,
+        2254,
+        2253
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=12",
+      "sha256": "fd754decfaa0522bcbd9ae7ff0d91cea934b474c43db825f2e37d0002845b92f",
+      "productIds": [
+        2252,
+        2251,
+        2250,
+        2249,
+        2248,
+        2247,
+        2246,
+        2245,
+        2242,
+        2241,
+        2240,
+        2239
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=13",
+      "sha256": "42b7f5abc34894a35ed04b50b3c6dee3dff60ef30fb91ffc012afcf5a47f579d",
+      "productIds": [
+        2224,
+        2223,
+        2222,
+        2221,
+        2220,
+        2219,
+        2218,
+        2217,
+        2213,
+        2212,
+        2211,
+        2210
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=14",
+      "sha256": "b68fa0ae1d8ab3a7feebc91546e8e24ab1c8141a8247894fa2bef9af891e310a",
+      "productIds": [
+        2209,
+        2208,
+        2207,
+        2206,
+        2205,
+        2204,
+        2203,
+        2202,
+        2201,
+        2200,
+        2199,
+        2198
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=15",
+      "sha256": "4060995fe03ae91eb2f9f8360b8dfdc752cb5a6a4423e4a8e08b72b926e8c572",
+      "productIds": [
+        2197,
+        2196,
+        2195,
+        2194,
+        2192,
+        2190,
+        2189,
+        2188,
+        2187,
+        2168,
+        2167,
+        2166
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=16",
+      "sha256": "3d5f8803180d1eba2b5f5c3b1287c0bdb17cb0e6b230d6b6a838abec2eb73f1c",
+      "productIds": [
+        2165,
+        2164,
+        2163,
+        2128,
+        2127,
+        2126,
+        2125,
+        2124,
+        2123,
+        2122,
+        2121,
+        2120
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=17",
+      "sha256": "83b6f076d03d31ff0b8a3e7c8f44d06c28f3ca5be6641adc015363b4e1df6c35",
+      "productIds": [
+        2119,
+        2118,
+        2101,
+        2100,
+        2099,
+        2098,
+        2097,
+        2096,
+        2095,
+        2094,
+        2090,
+        2089
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=18",
+      "sha256": "a95babb261c040fb90d8379bad8d8ed0d9366aa60a62b2d347db452793c7c71d",
+      "productIds": [
+        2083,
+        2082,
+        2081,
+        2080,
+        2079,
+        2070,
+        2069,
+        2068,
+        2067,
+        2066,
+        2065,
+        2064
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=19",
+      "sha256": "ca637e3cde53334bb4c52cf0146f02ab5d83f8e2438d9b2e1f74395e54fab200",
+      "productIds": [
+        2063,
+        2062,
+        2061,
+        2060,
+        2058,
+        2057,
+        2046,
+        2045,
+        2044,
+        2020,
+        2019,
+        2018
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=20",
+      "sha256": "19188cb32c5fd4b3e236b250f58b54b9cc3f9ff264ac7d67d47865acccf77a54",
+      "productIds": [
+        2017,
+        2016,
+        2014,
+        2013,
+        2012,
+        2011,
+        2010,
+        2009,
+        2008,
+        2007,
+        2002,
+        2001
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=21",
+      "sha256": "47144cc225034fe3ab46de0ab5cfb169eb62491e1555e80fd99611149582fd01",
+      "productIds": [
+        2000,
+        1999,
+        1998,
+        1997,
+        1996,
+        1995,
+        1994,
+        1993,
+        1992,
+        1991,
+        1990,
+        1985
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=22",
+      "sha256": "d551cc0916a76801e8387f22d26068dbd1696e905b7103413e2121f252cd7ebd",
+      "productIds": [
+        1984,
+        1983,
+        1982,
+        1981,
+        1980,
+        1979,
+        1978,
+        1977,
+        1976,
+        1975,
+        1974,
+        1973
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=23",
+      "sha256": "3bf1c457051f3013018c2b07e1c8dda7f704f4f523a565bc110b4be93658ca09",
+      "productIds": [
+        1972,
+        1971,
+        1970,
+        1943,
+        1942,
+        1941,
+        1940,
+        1939,
+        1938,
+        1929,
+        1928,
+        1927
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=24",
+      "sha256": "02f51ba3df062be03c21f8bfc7417d42fd38361d0c947784f7036dcb3dfa3650",
+      "productIds": [
+        1926,
+        1925,
+        1924,
+        1923,
+        1922,
+        1921,
+        1920,
+        1919,
+        1918,
+        1917,
+        1864,
+        1863
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=25",
+      "sha256": "0472dd219fc3a03a719e8618ff39d9278d0fc7dd59239ca43b3d8176b0d6fd77",
+      "productIds": [
+        1862,
+        1861,
+        1860,
+        1859,
+        1858,
+        1857,
+        1856,
+        1854,
+        1853,
+        1852,
+        1851,
+        1850
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=26",
+      "sha256": "4c6febe84ed6260554a96c442a5ab8a67c6440a1ea8cb30741fc25dd9c618a32",
+      "productIds": [
+        1849,
+        1848,
+        1847,
+        1846,
+        1845,
+        1844,
+        1843,
+        1842,
+        1841,
+        1840,
+        1839,
+        1838
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=27",
+      "sha256": "c78519310e8604a51bab960d29cef33edc5da1c6d8aba4bb302859620085c4e9",
+      "productIds": [
+        1837,
+        1836,
+        1835,
+        1834,
+        1833,
+        1832,
+        1831,
+        1830,
+        1824,
+        1823,
+        1821,
+        1820
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=28",
+      "sha256": "1fd78ead0d4a42a840aa8118df6f915e1142bc10d9aadf55aebd970f329053f1",
+      "productIds": [
+        1819,
+        1806,
+        1805,
+        1804,
+        1803,
+        1802,
+        1801,
+        1800,
+        1782,
+        1781,
+        1778,
+        1777
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=29",
+      "sha256": "04497693f0116f00d34dd13db1a47bb491f491ec0e1e81c07e225a162359358e",
+      "productIds": [
+        1776,
+        1771,
+        1770,
+        1769,
+        1768,
+        1767,
+        1766,
+        1765,
+        1756,
+        1755,
+        1754,
+        1753
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=30",
+      "sha256": "83182ce4c7925b47e92a0470058dfe16f2f5885f8e9759c260ecdfaad33dfa08",
+      "productIds": [
+        1752,
+        1751,
+        1750,
+        1749,
+        1748,
+        1747,
+        1745,
+        1744,
+        1743,
+        1742,
+        1741,
+        1740
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=31",
+      "sha256": "f3490e84254e4c23084eefc96f02abb6c776b19c55e1289c171f0affdc2b9524",
+      "productIds": [
+        1739,
+        1738,
+        1737,
+        1736,
+        1735,
+        1734,
+        1708,
+        1707,
+        1706,
+        1705,
+        1704,
+        1703
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=32",
+      "sha256": "fadd50b518ebc91c174d2ca451e35b937b020f31381f950085c27841e794ec4e",
+      "productIds": [
+        1702,
+        1701,
+        1700,
+        1699,
+        1698,
+        1697,
+        1695,
+        1694,
+        1693,
+        1692,
+        1691,
+        1681
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=33",
+      "sha256": "f0f30169cf03dd1ff05af9fcb6201a236a61fef5f07db45239143c076e05b41e",
+      "productIds": [
+        1680,
+        1679,
+        1678,
+        1677,
+        1676,
+        1656,
+        1655,
+        1654,
+        1653,
+        1652,
+        1651,
+        1642
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=34",
+      "sha256": "3b1d3b2beba2fffa685e90e4a028e74cf4d4d79016c9dd4c243f1198e285b92e",
+      "productIds": [
+        1641,
+        1640,
+        1639,
+        1638,
+        1637,
+        1636,
+        1635,
+        1634,
+        1633,
+        1632,
+        1630,
+        1629
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=35",
+      "sha256": "71b7b52449495dfddb46e41b2ea1bf1b23951b704c47db91a4fbaf23bb57d2b0",
+      "productIds": [
+        1628,
+        1627,
+        1626,
+        1625,
+        1624,
+        1623,
+        1622,
+        1616,
+        1614,
+        1613,
+        1611,
+        1610
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=36",
+      "sha256": "813aa1c2b8d3b8cb083f4378fc1a51267ac90b240f5e4eb271e4997202851ffc",
+      "productIds": [
+        1607,
+        1606,
+        1605,
+        1604,
+        1596,
+        1595,
+        1594,
+        1593,
+        1589,
+        1588,
+        1587,
+        1586
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=37",
+      "sha256": "589f93922a15e3a23950412d758909fb56f8c3b314ac151146bdf3d4d8e4490d",
+      "productIds": [
+        1585,
+        1584,
+        1574,
+        1573,
+        1572,
+        1571,
+        1570,
+        1568,
+        1567,
+        1566,
+        1565,
+        1564
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=38",
+      "sha256": "eb17deb1aea9c8cb807faa1e784de502225b8058b8379d6c65e8207e5ddaa5e5",
+      "productIds": [
+        1563,
+        1562,
+        1561,
+        1560,
+        1559,
+        1554,
+        1553,
+        1552,
+        1551,
+        1539,
+        1538,
+        1537
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=39",
+      "sha256": "801ffc38dc5a8b42b9b6812e8ed021c04ced831a0ecfed668b4c6a18d5330e4b",
+      "productIds": [
+        1536,
+        1535,
+        1517,
+        1516,
+        1515,
+        1514,
+        1513,
+        1512,
+        1511,
+        1510,
+        1509,
+        1507
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=40",
+      "sha256": "242853a8f84a87cf2183de1261dcd0bbe38fcbdcefb3a8e1985100b198b00d1a",
+      "productIds": [
+        1506,
+        1505,
+        1504,
+        1503,
+        1502,
+        1501,
+        1500,
+        1498,
+        1497,
+        1496,
+        1488,
+        1487
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=41",
+      "sha256": "a7ee5eaa1922b3ef1576bc458425bf30b7afc5dcd3090089ace192b91ca71f46",
+      "productIds": [
+        1486,
+        1485,
+        1484,
+        1483,
+        1480,
+        1479,
+        1478,
+        1477,
+        1476,
+        1470,
+        1469,
+        1456
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=42",
+      "sha256": "71c2fc42401055b9a03829228e64a3994a58ffd517b09ea4004771f3e6529b04",
+      "productIds": [
+        1455,
+        1454,
+        1453,
+        1452,
+        1451,
+        1450,
+        1449,
+        1448,
+        1447,
+        1446,
+        1445,
+        1444
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=43",
+      "sha256": "c2f44d33f71810a2adf8f195d234c652d460369a9f6af3a5a17f18fe1c1a1304",
+      "productIds": [
+        1443,
+        1442,
+        1441,
+        1440,
+        1439,
+        1438,
+        1437,
+        1436,
+        1435,
+        1434,
+        1433,
+        1432
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=44",
+      "sha256": "6407a5eb8786dfadf9fd3b2b26570b155faa00aa4f590d298088466191549f56",
+      "productIds": [
+        1431,
+        1430,
+        1429,
+        1428,
+        1427,
+        1426,
+        1425,
+        1421,
+        1420,
+        1419,
+        1418,
+        1417
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=45",
+      "sha256": "fbbc7a4c10063dbd8513d821f6a80d8c6e9b00fb40595813825d33da566239cf",
+      "productIds": [
+        1416,
+        1415,
+        1414,
+        1413,
+        1391,
+        1390,
+        1389,
+        1388,
+        1383,
+        1382,
+        1381,
+        1380
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=46",
+      "sha256": "11043c7c51e189507be07c60a67cfd246f2780536fd98077dc4d552b2b1e22c6",
+      "productIds": [
+        1379,
+        1378,
+        1373,
+        1371,
+        1370,
+        1369,
+        1368,
+        1367,
+        1366,
+        1362,
+        1361,
+        1360
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=47",
+      "sha256": "e036d4bb3ce390d53f6e61f943c0779c89708b25ad04a3bc99c8cda52b9d506e",
+      "productIds": [
+        1359,
+        1358,
+        1357,
+        1353,
+        1352,
+        1351,
+        1350,
+        1349,
+        1348,
+        1347,
+        1345,
+        1344
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=48",
+      "sha256": "8c35a64cbf92f1cc3c1c401848b262b473410bf68b095e208828c0e9ccfc5053",
+      "productIds": [
+        1331,
+        1330,
+        1328,
+        1327,
+        1326,
+        1325,
+        1324,
+        1323,
+        1308,
+        1306,
+        1305,
+        1304
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=49",
+      "sha256": "f7cc8a415748e356191fe7b66f34c67b7ce58b9e3a6196c700050a5e5b5d3f95",
+      "productIds": [
+        1303,
+        1302,
+        1301,
+        1300,
+        1299,
+        1298,
+        1287,
+        1286,
+        1285,
+        1284,
+        1283,
+        1282
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=50",
+      "sha256": "8a05daf57df60310534e883acdf245ac223786c0f598e9284a2bb7c3e07616d6",
+      "productIds": [
+        1281,
+        1276,
+        1274,
+        1272,
+        1271,
+        1270,
+        1269,
+        1268,
+        1267,
+        1266,
+        1258,
+        1257
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=51",
+      "sha256": "54b68d0296d6d2c6e773f48a36752cbe57fd768c3f5f09256ad95aed3e9ee57c",
+      "productIds": [
+        1256,
+        1255,
+        1254,
+        1240,
+        1239,
+        1238,
+        1235,
+        1234,
+        1233,
+        1232,
+        1231,
+        1207
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=52",
+      "sha256": "b9a66d397e7a0d3afd368f853a48bed5060f3710d12b168357570053edeb8fd5",
+      "productIds": [
+        1206,
+        1205,
+        1204,
+        1203,
+        1202,
+        1199,
+        1198,
+        1196,
+        1195,
+        1194,
+        1193,
+        1192
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=53",
+      "sha256": "99ae0cdfe9f77f74f1da3dbd542e81f788d620f4a499f49f12633caa06aa82f5",
+      "productIds": [
+        1191,
+        1190,
+        1175,
+        1174,
+        1173,
+        1172,
+        1171,
+        1170,
+        1167,
+        1166,
+        1165,
+        1164
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=54",
+      "sha256": "4c9d2e65879a219d0af27916a351e7f6ce89acabdc9c95242b2f566263b2d922",
+      "productIds": [
+        1163,
+        1147,
+        1146,
+        1145,
+        1144,
+        1138,
+        1137,
+        1136,
+        1135,
+        1134,
+        1133,
+        1132
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=55",
+      "sha256": "302fe58fe1ace3fdfc1e5f21fa2790ca78cd3b7a6ea52dfc54be3d739dc0135b",
+      "productIds": [
+        1131,
+        1130,
+        1129,
+        1128,
+        1122,
+        1120,
+        1119,
+        1082,
+        1081,
+        1080,
+        1079,
+        1078
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=56",
+      "sha256": "931c0130a24b3165875fbd4dded496ca2a012fc9a5b89df779950bc99cba85b3",
+      "productIds": [
+        1076,
+        1075,
+        1074,
+        1073,
+        1071,
+        1070,
+        1068,
+        1062,
+        584,
+        583,
+        582,
+        581
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=57",
+      "sha256": "8fa60ca2b51835b289c60f280c227bc501f72c2fff1aae8079ad696c098ab582",
+      "productIds": [
+        580,
+        579,
+        578,
+        575,
+        574,
+        569,
+        564,
+        563,
+        562,
+        561,
+        556,
+        555
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=58",
+      "sha256": "d806cfd10d4e14090fe2cf6fd32e53604891b43018c7e5f86572d0ac0e1ee2f9",
+      "productIds": [
+        554,
+        553,
+        552,
+        550,
+        549,
+        548,
+        547,
+        546,
+        545,
+        544,
+        543,
+        542
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=59",
+      "sha256": "4942781da78827f75775e295fa1656a8eac8c4960aa75809b3dfeedf33553564",
+      "productIds": [
+        541,
+        540,
+        539,
+        538,
+        537,
+        536,
+        534,
+        533,
+        530,
+        529,
+        528,
+        527
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=60",
+      "sha256": "10fa521ad8aaaf0dbcb52c7c8ec89eeda15f078a21b71f6e53622ac5da9ba2ca",
+      "productIds": [
+        526,
+        525,
+        524,
+        521,
+        519,
+        518,
+        517,
+        516,
+        515,
+        512,
+        511,
+        510
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=61",
+      "sha256": "96508554fbd550c8dfe1c4d8b5b59162e7d30ed3219d8bb3ada7529bd660acbc",
+      "productIds": [
+        509,
+        508,
+        507,
+        503,
+        502,
+        501,
+        500,
+        499,
+        498,
+        496,
+        495,
+        494
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=62",
+      "sha256": "7820bc3efcb2e44dcd28b21d17a44a92b3ae3c6dae4379a8bf7bbd808df860e8",
+      "productIds": [
+        493,
+        492,
+        489,
+        488,
+        487,
+        486,
+        485,
+        484,
+        483,
+        482,
+        481,
+        480
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=63",
+      "sha256": "7a07b80a6ca9be22b474916a56a2261a7034987918a3f40d3fc6640566d43740",
+      "productIds": [
+        477,
+        476,
+        475,
+        474,
+        473,
+        472,
+        471,
+        470,
+        469,
+        468,
+        467,
+        465
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=64",
+      "sha256": "f60aa8e016ed52e835724bdbbb6be13139c67560814f1623517f95cc1edcfff9",
+      "productIds": [
+        463,
+        462,
+        461,
+        459,
+        458,
+        457,
+        456,
+        453,
+        452,
+        451,
+        450,
+        449
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=65",
+      "sha256": "850c4bea920a38ea994a771c25db4a1672d23070c879355970a71554290252b1",
+      "productIds": [
+        448,
+        447,
+        446,
+        444,
+        443,
+        442,
+        441,
+        438,
+        437,
+        436,
+        435,
+        434
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=66",
+      "sha256": "d26343c1269e541ee66463c445357102f9c7c60433ab1d8bdae1ce6966fb5743",
+      "productIds": [
+        433,
+        431,
+        430,
+        429,
+        428,
+        427,
+        426,
+        425,
+        422,
+        421,
+        420,
+        419
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=67",
+      "sha256": "e371227b6286684c8057149f3cf20c1e37567549cc01c88e4d19795fa41f98c6",
+      "productIds": [
+        418,
+        417,
+        416,
+        415,
+        414,
+        413,
+        412,
+        411,
+        410,
+        409,
+        408,
+        407
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=68",
+      "sha256": "32d0cf301575fea7dac51ce35224690721f75c6dc248a71dad979ac07ab2577a",
+      "productIds": [
+        406,
+        405,
+        403,
+        402,
+        401,
+        400,
+        399,
+        398,
+        397,
+        396,
+        395,
+        394
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=69",
+      "sha256": "df60418a42178d050e352c9900932729e9ef8e05b5deff00367d8367f3023065",
+      "productIds": [
+        393,
+        392,
+        390,
+        389,
+        388,
+        387,
+        386,
+        383,
+        382,
+        381,
+        380,
+        379
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=70",
+      "sha256": "ec68ec5aba917ec0b7e80c8c688569e4c08afff7bb2fda2f6eb2cd06fe009382",
+      "productIds": [
+        378,
+        377,
+        376,
+        375,
+        374,
+        373,
+        372,
+        371,
+        370,
+        369,
+        368,
+        367
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=71",
+      "sha256": "4dc3d0ede580c1799f94262a3821bc48cdf50127a6ff2d57d90d205266c7cb18",
+      "productIds": [
+        366,
+        365,
+        364,
+        363,
+        362,
+        361,
+        360,
+        359,
+        356,
+        355,
+        354,
+        353
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=72",
+      "sha256": "18a5d2821df58e6d7bc169215a4868c454f475c4a34206111cdb16df42939fa0",
+      "productIds": [
+        350,
+        349,
+        348,
+        347,
+        346,
+        345,
+        344,
+        343,
+        342,
+        341,
+        340,
+        339
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=73",
+      "sha256": "806ac042b688b7da0760759f520d3317a374a4165bff7ad1bf22bf0891fd1552",
+      "productIds": [
+        338,
+        337,
+        335,
+        334,
+        333,
+        332,
+        331,
+        330,
+        329,
+        328,
+        327,
+        326
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=74",
+      "sha256": "359b937874fa16d0274789dab806f7b2122e86bbb00232323530aae67aa6026a",
+      "productIds": [
+        324,
+        323,
+        322,
+        321,
+        320,
+        316,
+        315,
+        314,
+        313,
+        312,
+        311,
+        310
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=75",
+      "sha256": "5df44218beac1d3997d64f73cec5d18d64d982a58789a7643f5cdfea99a7991b",
+      "productIds": [
+        309,
+        308,
+        307,
+        306,
+        305,
+        304,
+        302,
+        301,
+        300,
+        299,
+        298,
+        297
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=76",
+      "sha256": "2536f2ccaa69253cc4715943f4a077c7c6043c25e417c758a4a8c9f7fb3b9276",
+      "productIds": [
+        296,
+        295,
+        294,
+        293,
+        292,
+        291,
+        290,
+        289,
+        288,
+        287,
+        286,
+        285
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=77",
+      "sha256": "42b1434eb317ed0ddb867ff4a09387aa9e36aec1ff048ea3e78966c3ba6591f7",
+      "productIds": [
+        284,
+        283,
+        282,
+        281,
+        280,
+        278,
+        277,
+        275,
+        274,
+        273,
+        272,
+        271
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=78",
+      "sha256": "3b8cfb5f69049caf15290514b10b99ab71ba7f95c05a5f51a9e452e48e8fe35e",
+      "productIds": [
+        268,
+        267,
+        266,
+        265,
+        264,
+        263,
+        262,
+        261,
+        260,
+        259,
+        258,
+        257
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=79",
+      "sha256": "91e8b3f1ee3d72ace5cbec43345cf349a359a154d6fb4f120d4beff277488a6c",
+      "productIds": [
+        255,
+        254,
+        253,
+        252,
+        251,
+        250,
+        249,
+        248,
+        247,
+        246,
+        245,
+        244
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=80",
+      "sha256": "16feb35f7dcde2d204d74565a7d75dc7b60f902bb04492f2586531148cf612aa",
+      "productIds": [
+        243,
+        242,
+        241,
+        240,
+        239,
+        238,
+        237,
+        236,
+        235,
+        234,
+        233,
+        232
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=81",
+      "sha256": "af73d5117c61247c0efdc766f25550bb3e2dbf63f192868b6d47dc088386514d",
+      "productIds": [
+        231,
+        230,
+        229,
+        228,
+        227,
+        226,
+        225,
+        224,
+        223,
+        222,
+        221,
+        218
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=82",
+      "sha256": "41402342ee37c1defc61c1d04ab703ce4f4429c838505a5e615785dca5add1ac",
+      "productIds": [
+        217,
+        216,
+        215,
+        214,
+        213,
+        212,
+        211,
+        210,
+        209,
+        208,
+        207,
+        206
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=83",
+      "sha256": "4b7d5e8f0cd395ca11b3c889f42c2a66ad03737fa637fe00c60cf003e3a7a5e4",
+      "productIds": [
+        205,
+        204,
+        203,
+        202,
+        201,
+        200,
+        199,
+        198,
+        197,
+        196,
+        195,
+        194
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=84",
+      "sha256": "a61171fb45ed27f6f87bca545c5dda90bc505c3400dd7a7b83a301b07690cf32",
+      "productIds": [
+        193,
+        192,
+        191,
+        190,
+        189,
+        188,
+        187,
+        186,
+        185,
+        184,
+        183,
+        182
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=85",
+      "sha256": "72a024bf300a75155c7202ef90a260bd08450fef06bc402cc86ff367317dc586",
+      "productIds": [
+        181,
+        180,
+        179,
+        178,
+        175,
+        173,
+        172,
+        171,
+        170,
+        169,
+        168,
+        167
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=86",
+      "sha256": "fb9315cea8d6ed0bb9fed0ba8c7bb879085a3920671c10bf3f334175e70a3bc7",
+      "productIds": [
+        166,
+        165,
+        164,
+        163,
+        162,
+        161,
+        160,
+        159,
+        158,
+        157,
+        156,
+        155
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=87",
+      "sha256": "bf779ac1b0d25a646527cb2bf5ae64b01596c9a7c1e4f682758511be9a1a11ac",
+      "productIds": [
+        154,
+        153,
+        152,
+        151,
+        150,
+        149,
+        148,
+        147,
+        146,
+        145,
+        144,
+        143
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=88",
+      "sha256": "4ee423e1a5fc9b1f2e459584fd22d537221ce6a95daddbb7d2285878dbba2f47",
+      "productIds": [
+        139,
+        138,
+        137,
+        136,
+        135,
+        134,
+        133,
+        132,
+        131,
+        130,
+        129,
+        128
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=89",
+      "sha256": "e78cc34cd5ef59af41296ac47d4cc779d3f637af21ad05fa4c822535e5a86ea5",
+      "productIds": [
+        127,
+        126,
+        125,
+        124,
+        123,
+        122,
+        121,
+        120,
+        119,
+        118,
+        117,
+        116
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=90",
+      "sha256": "e9c00fc151dc817945949bb4d743c5c81814916b303868ba84ac76c26da8f337",
+      "productIds": [
+        115,
+        114,
+        113,
+        112,
+        111,
+        110,
+        109,
+        108,
+        107,
+        105,
+        104,
+        103
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=91",
+      "sha256": "4f46f6765a584158eea6b42d0f231e7e5740c80397f732f84c11e347e5494a8e",
+      "productIds": [
+        102,
+        101,
+        100,
+        99,
+        98,
+        97,
+        96,
+        95,
+        94,
+        89,
+        88,
+        87
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=92",
+      "sha256": "e19ad2fb0cf28fde282dff8484f70d57173c8e8a0b3532cb7edb32f82779c741",
+      "productIds": [
+        86,
+        84,
+        83,
+        82,
+        81,
+        80,
+        79,
+        78,
+        77,
+        76,
+        75,
+        74
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=93",
+      "sha256": "d3ef2d6e9e14246904ef3c3b78c90ce81210ded7e19e4dba5451a1dca9af99fe",
+      "productIds": [
+        73,
+        72,
+        71,
+        70,
+        69,
+        68,
+        65,
+        64,
+        63,
+        59,
+        57,
+        56
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=94",
+      "sha256": "68c8ec06f1c830b5cbe85c334b03d3739d5fc7e524405f010adbdc73accdd906",
+      "productIds": [
+        55,
+        54,
+        53,
+        52,
+        51,
+        50,
+        49,
+        48,
+        47,
+        46,
+        45,
+        44
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=95",
+      "sha256": "18205191e5ea37ea3297478351984d2e82be140a1ab70c0480cc4ccee1f4f9ce",
+      "productIds": [
+        43,
+        42,
+        41,
+        40,
+        39,
+        38,
+        37,
+        36,
+        35,
+        34,
+        33,
+        32
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=96",
+      "sha256": "25d7fa6c9d549b5161a7969a26a02df7cabdfd2cbff08d43e11303ac1a0b2a5f",
+      "productIds": [
+        31,
+        30,
+        29,
+        28,
+        27,
+        26,
+        25,
+        24,
+        23,
+        22,
+        21,
+        20
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=97",
+      "sha256": "0dcc947f7c1f8c739cb11c5903ca4a7d33a45c7d2a1d00dd7ebc101b9c2ab505",
+      "productIds": [
+        19,
+        18,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        9,
+        8,
+        5
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=13&p=98",
+      "sha256": "bf2eb350ddcdc3de7fd830de50fa0e159f3b47b15f658785c6f117b236abba08",
+      "productIds": [
+        4,
+        3,
+        2,
+        1
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=73&p=1",
+      "sha256": "5b9ae2ef64397cc79dfab23527b2daf22164268ec49d3b4e7cf74feb45e5718b",
+      "productIds": [
+        2505,
+        2504,
+        2427,
+        2426,
+        2393,
+        2392,
+        2303,
+        2302,
+        2263,
+        2262,
+        2221,
+        2220
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=73&p=2",
+      "sha256": "e4e5cec07d752e8da52a76e71f973ac87d0965dcc758fefb103ff3fc64f09882",
+      "productIds": [
+        2208,
+        2207,
+        2206,
+        2204,
+        2203,
+        2202,
+        2201,
+        2118,
+        2070,
+        2069,
+        2045,
+        2044
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=73&p=3",
+      "sha256": "228f916f0e39abc1b61ef50b9d1bd5c850d019cb7aa6f25148a36f50f313e609",
+      "productIds": [
+        1623,
+        1622,
+        1517,
+        1510
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=69&p=1",
+      "sha256": "e5e19ca0cf7c07cd41ed2f33a7fabc7cecec5c325ae3847b4665f08142c49f1b",
+      "productIds": [
+        2499,
+        2498,
+        2497,
+        2477,
+        2461,
+        2436,
+        2383,
+        2382,
+        2336,
+        2327,
+        2270,
+        2266
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=69&p=2",
+      "sha256": "63d92f105b964ac94d47f890a8ad526d593a3fb4b8506c78911d3741944e7db0",
+      "productIds": [
+        2265,
+        2222,
+        2214,
+        2211,
+        2209,
+        2197,
+        2165,
+        2123,
+        2057,
+        2018,
+        2002,
+        1845
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=69&p=3",
+      "sha256": "21e0350cf9bc394e1d8477cc98cdd654dba7f56a3e281cf5a0fce47baf7e5458",
+      "productIds": [
+        1840,
+        1833,
+        1767,
+        1744,
+        1742,
+        1722,
+        1708,
+        1705,
+        1633,
+        1627,
+        1588,
+        1565
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=69&p=4",
+      "sha256": "6773907af57bd4d4b921a31fe30a0dcd4e15142fb99006006e9b81b334d364e8",
+      "productIds": [
+        1511,
+        1507,
+        1446,
+        1441,
+        1383,
+        1380,
+        1361,
+        1308,
+        1302,
+        1301,
+        1272,
+        1240
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=69&p=5",
+      "sha256": "314408970338180cc02d9670f3fc4110a3866d0a363e5b8c1e9fb7f70e7f5fba",
+      "productIds": [
+        1239,
+        1238,
+        1207,
+        1198,
+        1165,
+        563,
+        503,
+        458,
+        416,
+        394,
+        298,
+        297
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=69&p=6",
+      "sha256": "67481862a214b1315eb5ef38315ed1006f5dfa0fadb3326c8131640928be046c",
+      "productIds": [
+        280,
+        238,
+        236,
+        228,
+        120,
+        56,
+        46
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=70&p=1",
+      "sha256": "b087ea0b11a31c6d0bb280fba2a2a11a8a594888b8fc632d41676fb34e0706c1",
+      "productIds": [
+        2434,
+        2433,
+        2432,
+        2431,
+        2430,
+        2429,
+        2352,
+        2351,
+        2350,
+        2349,
+        2348,
+        2347
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=70&p=2",
+      "sha256": "f1ebb273732372167be96d3733495c7c001f24a56664feb821bad8b37653ae5c",
+      "productIds": [
+        2346,
+        2345,
+        2344,
+        2343,
+        2342,
+        2341,
+        2093,
+        2092,
+        2091,
+        1900,
+        1899,
+        1898
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=70&p=3",
+      "sha256": "c48db39063be556bb78f2e348996e0bdd9a49a9b51004513c257c89aa12e54eb",
+      "productIds": [
+        1897,
+        1896,
+        1895
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=21&p=1",
+      "sha256": "3d5f89dfbcfbc8fd0e2ebaffef651a501e9113eac32fefc8d54e27fcebd90125",
+      "productIds": [
+        2503,
+        2502,
+        2501,
+        2500,
+        2472,
+        2471,
+        2470,
+        2469,
+        2466,
+        2465,
+        2464,
+        2463
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=21&p=2",
+      "sha256": "bfb7e49a252d28329d7b7ad01981eff6d9b1800c755a50c83a70ab46713ca93e",
+      "productIds": [
+        2418,
+        2417,
+        2416,
+        2415,
+        2373,
+        2372,
+        2371,
+        2370,
+        2358,
+        2313,
+        2312,
+        2311
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=21&p=3",
+      "sha256": "ecf62ed6222893280e8fcd1587bfa1c31cb4418ea576bda477663097afc2b203",
+      "productIds": [
+        2310,
+        2286,
+        2261,
+        2260,
+        2259,
+        2258,
+        2238,
+        2237,
+        2236,
+        2186,
+        2185,
+        2184
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=21&p=4",
+      "sha256": "b13279524a8a4d27a32ca55d9096b4352686b0d6e8454699e7088aa3bcbcdb3b",
+      "productIds": [
+        2183,
+        2135,
+        2134,
+        2133,
+        2132,
+        2088,
+        2087,
+        2086,
+        2085,
+        2078,
+        2077,
+        2076
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=21&p=5",
+      "sha256": "363660e2dd1c6147bc4e354fb0fbfd965e1f019463427e52b8c4512f24643fa8",
+      "productIds": [
+        2075,
+        2074,
+        2073,
+        2072,
+        2071,
+        2047,
+        2006,
+        2005,
+        2004,
+        2003,
+        1989,
+        1988
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=21&p=6",
+      "sha256": "81f28fe343ab79f7436904b456f8548e81a3940008c34a01ab02de20bcfd1f3c",
+      "productIds": [
+        1987,
+        1986,
+        1894,
+        1893,
+        1892,
+        1891,
+        1880,
+        1879,
+        1878,
+        1877,
+        1818,
+        1817
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=21&p=7",
+      "sha256": "695994abb53719645ae6be55a2ebdeb5671312d3e0339e31a95b1138a6e68a84",
+      "productIds": [
+        1816,
+        1815,
+        1814,
+        1813,
+        1812,
+        1811,
+        1810,
+        1809,
+        1808,
+        1775,
+        1774,
+        1773
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=21&p=8",
+      "sha256": "0de28c374503d9b143b7fa06382b1f120cafeb84e7e8dd01639657652fc53acb",
+      "productIds": [
+        1772,
+        1684,
+        1683,
+        1682,
+        1615,
+        1592,
+        1591,
+        1590,
+        1558,
+        1557,
+        1556,
+        1555
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=21&p=9",
+      "sha256": "4840995b7a5332e8f2d763314686c2649460fec1301c0019fd08db1e887c9edf",
+      "productIds": [
+        1542,
+        1541,
+        1540,
+        1520,
+        1519,
+        1518,
+        1490,
+        1489,
+        1475,
+        1424,
+        1423,
+        1422
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=21&p=10",
+      "sha256": "c8cab2ff6f76e03d206eb7e1410543f586f3fb6a8a38e2422a3596b922ef7b48",
+      "productIds": [
+        1386,
+        1385,
+        1384,
+        1365,
+        1364,
+        1363,
+        1356,
+        1355,
+        1354,
+        1290,
+        1289,
+        1288
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=21&p=11",
+      "sha256": "2f9e0d9bf93e4cd5a9c256f8bd98e9dbd8a79687efe94fc26c39ec6c449345a3",
+      "productIds": [
+        1275,
+        1245,
+        1244,
+        1243,
+        1242,
+        1229,
+        1228,
+        1227,
+        1148,
+        1125,
+        1124,
+        1123
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=21&p=12",
+      "sha256": "50a7e15cd9bf25ab0b46f529be7ec42db77b756c3004c5eb751f887b1b6657bb",
+      "productIds": [
+        1105,
+        1104,
+        1103,
+        1088,
+        1087,
+        1086,
+        1085,
+        1084,
+        506,
+        490,
+        352,
+        351
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=21&p=13",
+      "sha256": "1fee279ab10ed9d6be4b5ef04373c04e2a367186e80c1964041a2f63c3075897",
+      "productIds": [
+        318,
+        270,
+        269,
+        220,
+        219
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=66&p=1",
+      "sha256": "23582a5b6dd9826a6d460eedca07fabadd11e9a97033737dcdc36ed160db8452",
+      "productIds": [
+        1733,
+        1732,
+        1731,
+        1636,
+        1613,
+        1611,
+        1610,
+        1596,
+        1595,
+        1594,
+        1593,
+        1436
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=66&p=2",
+      "sha256": "696c757aa6e699f3c8a4725c8cec275e05847000bd211149d24b845a812447b6",
+      "productIds": [
+        1434,
+        1433,
+        1415,
+        1413,
+        1192,
+        1191,
+        1190,
+        1136,
+        1135,
+        1071,
+        1070,
+        562
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=66&p=3",
+      "sha256": "ac4db9a96124f28773e41855cbb8b4964f8c13cd9b704dfb5347a5a85d4e8975",
+      "productIds": [
+        561,
+        488,
+        487,
+        486,
+        124
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=40&p=1",
+      "sha256": "9314006b76bb7a3d7c07055108b0bb8fa6a9d92e4859fba62b00a6ccdc2a6f6c",
+      "productIds": [
+        2264,
+        2195,
+        1847,
+        1820,
+        1782,
+        1655,
+        1552,
+        1504
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=9&p=1",
+      "sha256": "069a543e8ed5434d01e3625c456d2e4b0902cfb481e2b21ac38d3f62b4e56084",
+      "productIds": [
+        2497,
+        2211,
+        1833,
+        1722,
+        1272,
+        1238,
+        1165,
+        583,
+        280,
+        228,
+        120,
+        72
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=9&p=2",
+      "sha256": "3257bbb98c62b3fad785a00aea05453ea604bedbfaaaca2dbc174a1aef4cff45",
+      "productIds": [
+        71,
+        56,
+        46,
+        24
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=38&p=1",
+      "sha256": "267aac91d796002061aa138dba4c5c96b8695f542c16627036454f626eb11ee1",
+      "productIds": [
+        1353,
+        1352
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=39&p=1",
+      "sha256": "7ded42c99cb28e57e039d87e3381c4bdb7bbf3ba38e4e9257ad3dabf40618711",
+      "productIds": [
+        2504,
+        2459,
+        2437,
+        2403,
+        2402,
+        2392,
+        2389,
+        2381,
+        2380,
+        2337,
+        2302,
+        2296
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=39&p=2",
+      "sha256": "48cc6bc4039a3df232c893639e34440ad26afe0dac2f2df002aedeb71ab593f2",
+      "productIds": [
+        2270,
+        2220,
+        2208,
+        2206,
+        2202,
+        2201,
+        2166,
+        2044,
+        1835,
+        1804,
+        1803,
+        1771
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=39&p=3",
+      "sha256": "c1fd67c0a3d39b035bc0cbe236c6ff2b876976520b78ca18aac6c5079e6cff83",
+      "productIds": [
+        1640,
+        1517,
+        1510,
+        1452,
+        1379,
+        1257,
+        1170
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=19&p=1",
+      "sha256": "1250cf787803b43b7608c172578c2451e231fc6c87b962fa90eebff1307559f3",
+      "productIds": [
+        1298,
+        1075,
+        527,
+        484,
+        370,
+        239,
+        233,
+        232,
+        170,
+        167
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=15&p=1",
+      "sha256": "60f1b846b4e6e1501f0c0535e720e19a9751d09a6f09e8d31000c9621422f5d2",
+      "productIds": [
+        1995,
+        1801,
+        1695,
+        1641,
+        1570,
+        1274,
+        549,
+        515,
+        495,
+        476,
+        446,
+        418
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=15&p=2",
+      "sha256": "915281f9fa9700165d1bd06c2e6bc0e1b45c0a5e799685d7ea2e2b3cdeae9857",
+      "productIds": [
+        406,
+        353,
+        321,
+        320,
+        304,
+        289,
+        251,
+        246,
+        226,
+        223,
+        194,
+        186
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=15&p=3",
+      "sha256": "407efbf56a6b41cf6948c1a036f7c7977998cd07a6ade21542689649b384b9a7",
+      "productIds": [
+        180,
+        173,
+        159,
+        158,
+        145,
+        144,
+        130,
+        101,
+        76
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=8&p=1",
+      "sha256": "188743a5da666420c20321c53b1b9dca575c585143d535dbc73c238a2249e15a",
+      "productIds": [
+        2508,
+        2499,
+        2462,
+        2458,
+        2422,
+        2384,
+        2383,
+        2379,
+        2357,
+        2267,
+        2265,
+        2256
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=8&p=2",
+      "sha256": "297d3babb8342a401773e06224518e02c62a2c93eea55fe1fca8380aad5d3b1c",
+      "productIds": [
+        2222,
+        2216,
+        2205,
+        2203,
+        2198,
+        2069,
+        2060,
+        2020,
+        2008,
+        1997,
+        1996,
+        1990
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=8&p=3",
+      "sha256": "f8dfe03a4d65cc000013e01de3e4fb18de05a0739a9854cba801c0868af6c73a",
+      "productIds": [
+        1977,
+        1970,
+        1862,
+        1823,
+        1802,
+        1735,
+        1734,
+        1694,
+        1680,
+        1676,
+        1638,
+        1632
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=8&p=4",
+      "sha256": "ba6eab009a48a1f87502b6fdc380157a7970080f162339f33b39f98a0f7a2bc2",
+      "productIds": [
+        1622,
+        1585,
+        1567,
+        1513,
+        1505,
+        1497,
+        1476,
+        1450,
+        1435,
+        1430,
+        1347,
+        1309
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=8&p=5",
+      "sha256": "af871098a1676007db53b2c075d4bb6500e1696c30b8e1669b120a297b4448d4",
+      "productIds": [
+        1304,
+        1302,
+        1270,
+        1240,
+        1207,
+        1199,
+        1198,
+        1166,
+        1137,
+        564,
+        536,
+        528
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=8&p=6",
+      "sha256": "4b02e23b79f478b4e01d05a1722f2988b340afed320aabd04010912ac00b03dc",
+      "productIds": [
+        502,
+        486,
+        474,
+        464,
+        458,
+        443,
+        432,
+        416,
+        394,
+        377,
+        340,
+        339
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=8&p=7",
+      "sha256": "23916977433dd076646f47af36ca932710bfc9ed0972e3f925b6bcf6d467b085",
+      "productIds": [
+        326,
+        301,
+        278,
+        250,
+        249,
+        195,
+        185,
+        175,
+        169,
+        166,
+        137,
+        136
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=8&p=8",
+      "sha256": "505d529c0e33b1c8c7fb3f1879cdf720b9f264e4519944159e29591de7d1b18c",
+      "productIds": [
+        133,
+        104,
+        84,
+        55,
+        47
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=25&p=1",
+      "sha256": "e5aa2f317d857327a873743dc8fbd14a6db26a10640e0c0b9a1d42265b0a8ff3",
+      "productIds": [
+        2401,
+        2188,
+        2062,
+        1979,
+        1850,
+        1837,
+        1805,
+        1738,
+        1629,
+        1569,
+        1501,
+        1479
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=25&p=2",
+      "sha256": "d750a29ad28a6c12f522fe8305735612a6f54b194067969d2e04b6fcb51032fa",
+      "productIds": [
+        1299,
+        1232,
+        1204,
+        1130,
+        1120,
+        1068,
+        526,
+        510,
+        492,
+        477,
+        462,
+        444
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=25&p=3",
+      "sha256": "9ba8210c88d9572d77d7f01dc3ed37226c39ba91bd0fe70cfa9afee3dd400ca4",
+      "productIds": [
+        429,
+        409,
+        403,
+        372,
+        367,
+        323,
+        299,
+        248
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=43&p=1",
+      "sha256": "585061c9ccf42a2188c4a86e71ad6f471b74a0cd1a2deb1bea3f47b94cf11eb7",
+      "productIds": [
+        2475,
+        2375,
+        2336,
+        1767,
+        1742,
+        1380,
+        1362,
+        1325,
+        1301,
+        1239
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=2&p=1",
+      "sha256": "36e4e409a78f253f915464c35c6bfe3bb2b1096b6296f78011c25b425140d3bf",
+      "productIds": [
+        2494,
+        2477,
+        2457,
+        2438,
+        2209,
+        2123,
+        2083,
+        2002,
+        1992,
+        1565,
+        1265,
+        1256
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=2&p=2",
+      "sha256": "2ec7690ffa96906c04b3f02e40408b3204f723038e04d9d29ef96ab192f6bd52",
+      "productIds": [
+        569,
+        482,
+        381,
+        298,
+        297,
+        238,
+        236,
+        234,
+        211,
+        171,
+        135,
+        129
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=49&p=1",
+      "sha256": "39f1d399f6fd1ec93f74106d2201a258073cb403a0a0e3887049e1d64707b6d3",
+      "productIds": [
+        2421,
+        1269
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=24&p=1",
+      "sha256": "4637cd455a890724eb8e2918ffb6a928d0c90fa500542c715b08b8ac9abd3294",
+      "productIds": [
+        2495,
+        2393,
+        2386,
+        2385,
+        2382,
+        2303,
+        2299,
+        2294,
+        2212,
+        2199,
+        2192,
+        2122
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=24&p=2",
+      "sha256": "ba4399ef5ba4375af95ca9e9ef26095ffb93736b72283229204c213dc46b5fd5",
+      "productIds": [
+        2101,
+        2064,
+        2063,
+        2045,
+        2014,
+        2000,
+        1974,
+        1973,
+        1921,
+        1856,
+        1848,
+        1824
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=24&p=3",
+      "sha256": "7f5272dda53d8610c2ed6d5ce9badabcae1f97d818f6994e289d53df57fea772",
+      "productIds": [
+        1765,
+        1744,
+        1739,
+        1633,
+        1426,
+        1366,
+        1305,
+        1284,
+        1241,
+        1206,
+        1171,
+        1132
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=24&p=4",
+      "sha256": "432d9ffa1c9de6618ab606f9d86ddc6108f6d029024cc960c4c39bdc9a89710c",
+      "productIds": [
+        546,
+        543,
+        512,
+        481,
+        473,
+        442,
+        430,
+        427,
+        355,
+        350,
+        332,
+        316
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=24&p=5",
+      "sha256": "3c6721697dc26e7960058b0c07a01b283f0eb010161368c54a7eab78bb8d2afe",
+      "productIds": [
+        314,
+        294,
+        285,
+        273,
+        264,
+        253,
+        252,
+        231,
+        230,
+        201
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=20&p=1",
+      "sha256": "5d716d3d7cba8e4b238683178bbe5894eaaae891c5a5b522d707484823eabe4a",
+      "productIds": [
+        1768,
+        1642,
+        366,
+        349,
+        343,
+        247,
+        210,
+        193,
+        182,
+        126,
+        107,
+        94
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=20&p=2",
+      "sha256": "6c6de2aa30cbe7d666d36e8e360a988e56e9a21259c3e871e594607d7299eb58",
+      "productIds": [
+        78
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=1&p=1",
+      "sha256": "676c9dd30a721f2f2008b2d060d1abdc0668a7da8a07759b7e4b25b9274e91ce",
+      "productIds": [
+        2510,
+        2480,
+        2440,
+        2254,
+        2067,
+        1983,
+        1858,
+        1733,
+        1732,
+        1731,
+        1693,
+        1594
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=1&p=2",
+      "sha256": "110f69809e8ba4e7d969ab954384f575420a77d9411dd199f1efb1812294f98e",
+      "productIds": [
+        1562,
+        1436,
+        1427,
+        1421,
+        1391,
+        1327,
+        1285,
+        1231,
+        1194,
+        1172,
+        1119,
+        562
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=1&p=3",
+      "sha256": "fcedbe8d5b0a8bfafa68e612bcbbf3141c8dc2c6654b114257db72acc895bef8",
+      "productIds": [
+        551,
+        539,
+        496,
+        487,
+        396,
+        374,
+        365,
+        342,
+        291,
+        258,
+        256,
+        255
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=1&p=4",
+      "sha256": "2555467bf8da566bcb1f6450ce25e2b14a980755db98be358a89803de89c334b",
+      "productIds": [
+        94,
+        78,
+        77,
+        53,
+        48,
+        45,
+        41,
+        40,
+        39,
+        36,
+        32,
+        28
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=1&p=5",
+      "sha256": "6134b1e577f82f13dc6554908b53b45db98f5ba4a3ff85509fac8f66a7a915ee",
+      "productIds": [
+        23,
+        22,
+        21,
+        18,
+        17,
+        16,
+        15,
+        13,
+        11,
+        8,
+        2,
+        1
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=32&p=1",
+      "sha256": "f5e9df43e91684c0e36704c7d3fea44bd56446c8064174c87a5c83118d6abceb",
+      "productIds": [
+        2493,
+        2492,
+        2491,
+        2396,
+        2395,
+        2394,
+        2378,
+        2289,
+        2288,
+        2287,
+        2128,
+        2127
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=32&p=2",
+      "sha256": "f805e8a57b00e3d35f390323d735d0109bd123ed604dfa8a563a2a97040bb513",
+      "productIds": [
+        2126,
+        1750,
+        1749,
+        1698,
+        1587,
+        1303,
+        485,
+        461,
+        450,
+        428,
+        401,
+        383
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=30&p=1",
+      "sha256": "5e0cba35bdc100bb2a0a9102b43b214ed464df94cc461d20e7c3841240e9ae44",
+      "productIds": [
+        348,
+        268
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=37&p=1",
+      "sha256": "05e5696c6e21d33e17bd144b209d807daf32a2f670fee7e927c6c731754108ff",
+      "productIds": [
+        2460,
+        2207,
+        1854,
+        1822,
+        1652,
+        1623,
+        1605
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=12&p=1",
+      "sha256": "ea3a25b33ea79f9b23fb548e7f62a5a3e1c82eceb3c199a027ed1d526f988284",
+      "productIds": [
+        2509,
+        2507,
+        2498,
+        2476,
+        2461,
+        2441,
+        2423,
+        2400,
+        2377,
+        2374,
+        2335,
+        2327
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=12&p=2",
+      "sha256": "1bf19630e4b58208ab47db12a81395f01c227c74e0eacd91314b647668098dff",
+      "productIds": [
+        2322,
+        2274,
+        2266,
+        2251,
+        2191,
+        2167,
+        2096,
+        2094,
+        2065,
+        2018,
+        2015,
+        2007
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=12&p=3",
+      "sha256": "0135ab5b8b955e9184f2b98834fcd4c3048c19ff0c75f2aeb1bf29b48d007703",
+      "productIds": [
+        1972,
+        1943,
+        1942,
+        1920,
+        1863,
+        1846,
+        1840,
+        1832,
+        1737,
+        1736,
+        1718,
+        1701
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=12&p=4",
+      "sha256": "bf5ac0f2f481fbf1f97d28ae93ffb5b916efa35d9fd72a10cb214ea6e2e41bbc",
+      "productIds": [
+        1635,
+        1626,
+        1607,
+        1568,
+        1551,
+        1511,
+        1507,
+        1502,
+        1498,
+        1484,
+        1454,
+        1448
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=12&p=5",
+      "sha256": "f8de46253f2e6e40da975bd8d8db0eb7cdfdfc4013a2bdf9ad0d0c23e08525d8",
+      "productIds": [
+        1446,
+        1443,
+        1434,
+        1433,
+        1432,
+        1429,
+        1418,
+        1417,
+        1381,
+        1359,
+        1326,
+        1286
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=12&p=6",
+      "sha256": "b7d8990ba8d8acb71203a100ff89e4c0f2f00d7bd1970264746efb629d809f89",
+      "productIds": [
+        1267,
+        1230,
+        1205,
+        1196,
+        1195,
+        1144,
+        1138,
+        1134,
+        1074,
+        1071,
+        1070,
+        584
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=12&p=7",
+      "sha256": "b3c88ca8aecab9f71bcc6fe139a8f3bdb22303afa6b1ace7bee0d57947b567aa",
+      "productIds": [
+        581,
+        563,
+        552,
+        538,
+        530,
+        524,
+        518,
+        516,
+        509,
+        503,
+        498,
+        480
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=12&p=8",
+      "sha256": "d04d87e4defad3480581f9c7db95e815b85e25705fe40de7fd09e4f1a939e161",
+      "productIds": [
+        463,
+        449,
+        426,
+        422,
+        405,
+        399,
+        391,
+        373,
+        360,
+        356,
+        347,
+        344
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=12&p=9",
+      "sha256": "96c4f7402430f6944e469d7287907e4a05a31ded36884bf9f85233de02d5627b",
+      "productIds": [
+        335,
+        311,
+        308,
+        240,
+        221,
+        212,
+        208,
+        199,
+        179,
+        168,
+        165,
+        157
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=12&p=10",
+      "sha256": "d5e362ef0ea4d47e1a31a28c9e368c891644ccc8c8a089d814000c29fd96669f",
+      "productIds": [
+        154,
+        138,
+        127,
+        125,
+        121,
+        102,
+        99,
+        98,
+        96
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=22&p=1",
+      "sha256": "28f90f0de94bb28e1b518ee7e7752356899675180ba0857cb29954bd3ae6a9ce",
+      "productIds": [
+        2324,
+        1940,
+        1861,
+        1781,
+        1740,
+        1681,
+        1442,
+        1416,
+        1349,
+        1193,
+        576,
+        575
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=22&p=2",
+      "sha256": "6b4640f36d57a79791ae3ee166a172a3cbedad830ebfd6f2ed030608c66dbba1",
+      "productIds": [
+        511,
+        420,
+        410,
+        363,
+        305,
+        284
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=16&p=1",
+      "sha256": "619b9ed86c6e5006653074797a9f2206c3b78c2ba4166d0b7423271ab390fc94",
+      "productIds": [
+        2505,
+        2478,
+        2428,
+        2376,
+        2248,
+        2247,
+        2246,
+        2245,
+        2221,
+        1651,
+        1573,
+        1560
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=16&p=2",
+      "sha256": "7625020dc61480af60236c44745ee206874e363d1c966e3754aa60eb183caf7f",
+      "productIds": [
+        1554,
+        1419,
+        1390,
+        1360,
+        1122,
+        1073,
+        574,
+        547,
+        534,
+        521,
+        499,
+        472
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=16&p=3",
+      "sha256": "44c7830833f4e9ad30c91a2e65b03149931b16e05d847de4712dfa5d8b2befcd",
+      "productIds": [
+        459,
+        376,
+        345,
+        330,
+        324,
+        302,
+        286,
+        263,
+        262,
+        237,
+        217,
+        216
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=16&p=4",
+      "sha256": "cc9901c14167169f24229bea5d6a0450f15ba0588ad7ab756f75e8fb18906d53",
+      "productIds": [
+        215,
+        206,
+        200,
+        163,
+        146,
+        95,
+        88,
+        87
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=1",
+      "sha256": "f670748b4cd299290a4f98f1aa1ca77bee4f5d67ade2e0a5ed83ecde3f67e3fa",
+      "productIds": [
+        2511,
+        2490,
+        2473,
+        2443,
+        2441,
+        2423,
+        2420,
+        2419,
+        2391,
+        2374,
+        2356,
+        2321
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=2",
+      "sha256": "2cfbbe3c1b870ffb784617c3c8573ab2a0d21681ce11f3dd9a151a83a89ce4e6",
+      "productIds": [
+        2298,
+        2295,
+        2274,
+        2264,
+        2251,
+        2223,
+        2219,
+        2218,
+        2217,
+        2213,
+        2210,
+        2196
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=3",
+      "sha256": "6daf7d5ba6a3a2298570a98de05c69a13c2c7496df48045750f9dbf91d97f917",
+      "productIds": [
+        2195,
+        2194,
+        2190,
+        2168,
+        2167,
+        2149,
+        2124,
+        2121,
+        2100,
+        2082,
+        2079,
+        2065
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=4",
+      "sha256": "a5714ac0737d42d992f59305ea504bfbb746a7821fdb4b477fac3c40d04f0d79",
+      "productIds": [
+        2016,
+        2015,
+        2013,
+        2012,
+        2007,
+        1991,
+        1985,
+        1976,
+        1972,
+        1942,
+        1923,
+        1919
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=5",
+      "sha256": "491d81b58f222c6797d0cbbf1c084bbf035d0ec4e143f59ec625cd45a0fd6d35",
+      "productIds": [
+        1918,
+        1863,
+        1860,
+        1859,
+        1856,
+        1849,
+        1847,
+        1846,
+        1838,
+        1832,
+        1831,
+        1824
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=6",
+      "sha256": "88d5c46db3d25de8b4ae687fbe88ec4ea0197b726d8944160bbcc3ce1f8e4f30",
+      "productIds": [
+        1820,
+        1800,
+        1782,
+        1778,
+        1757,
+        1756,
+        1755,
+        1754,
+        1753,
+        1752,
+        1751,
+        1743
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=7",
+      "sha256": "80be6c072052323617505576030dccdd5a06438a379298973a7cd8035f53d3cf",
+      "productIds": [
+        1737,
+        1736,
+        1704,
+        1655,
+        1639,
+        1637,
+        1628,
+        1624,
+        1606,
+        1589,
+        1584,
+        1566
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=8",
+      "sha256": "532e73f4e73a32ecf52a9c43cb0c111811e5264e61e99d7b8df291cc0a9425df",
+      "productIds": [
+        1559,
+        1552,
+        1538,
+        1537,
+        1536,
+        1535,
+        1516,
+        1509,
+        1504,
+        1488,
+        1486,
+        1483
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=9",
+      "sha256": "382066cb709076b1bcd64c81fe7534c28466fc1e2572a314d89a81c1fd36e8ca",
+      "productIds": [
+        1453,
+        1447,
+        1445,
+        1440,
+        1378,
+        1368,
+        1358,
+        1357,
+        1307,
+        1283,
+        1282,
+        1281
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=10",
+      "sha256": "1a98a77711fc4cbfa62f870199494379dd3c8ddf745fba963ca4050129851db7",
+      "productIds": [
+        1266,
+        1230,
+        1196,
+        1169,
+        1168,
+        1167,
+        1081,
+        1080,
+        1079,
+        1078,
+        541,
+        509
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=11",
+      "sha256": "983fbe8f6e9f9c9f9695a6fead2f08a4aa2bd1bacbeca41648f2fdefeac24fe0",
+      "productIds": [
+        498,
+        494,
+        493,
+        475,
+        473,
+        470,
+        467,
+        463,
+        449,
+        437,
+        436,
+        427
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=12",
+      "sha256": "879b6d13e23d214b4182f3607b0f33081c2a5f460009aeb0431d7293c5e0137b",
+      "productIds": [
+        415,
+        399,
+        386,
+        373,
+        348,
+        347,
+        338,
+        329,
+        328,
+        311,
+        310,
+        306
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=13",
+      "sha256": "2acb3c98efc5474656db9d91cecea8bd8836a002019f6e09c980cb52bbe487f8",
+      "productIds": [
+        301,
+        292,
+        290,
+        287,
+        278,
+        274,
+        272,
+        268,
+        267,
+        266,
+        254,
+        240
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=14",
+      "sha256": "0c2252d4aca711b8d26732ba1e2c01d5146514748cbde6990c93b2f1f1aa6403",
+      "productIds": [
+        227,
+        225,
+        222,
+        221,
+        205,
+        191,
+        190,
+        189,
+        187,
+        178,
+        177,
+        176
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=15",
+      "sha256": "64e9a3ebbd59055d99e52ff1b421b6230800fa8cbe202712031df95653dffef3",
+      "productIds": [
+        175,
+        168,
+        166,
+        165,
+        161,
+        157,
+        143,
+        138,
+        137,
+        136,
+        131,
+        127
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=16",
+      "sha256": "6edbd9a3b41f3e393b48354e5513067cba2db13451ee4b31252c19eabd675610",
+      "productIds": [
+        125,
+        122,
+        119,
+        112,
+        109,
+        102,
+        100,
+        98,
+        82,
+        81,
+        80,
+        79
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=17",
+      "sha256": "ad2bb92a0583ce0c2bd25036daad75671a97071c062295d8b846c75a14b7cdfe",
+      "productIds": [
+        75,
+        70,
+        69,
+        64,
+        63,
+        59,
+        57,
+        54,
+        52,
+        51,
+        50,
+        49
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=18",
+      "sha256": "3e94d149805e6d6e193279637dd3096812e94ea7b71683bb388d75298b13f489",
+      "productIds": [
+        44,
+        42,
+        37,
+        35,
+        31,
+        27,
+        26,
+        25,
+        20,
+        9,
+        5,
+        4
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=3&p=19",
+      "sha256": "f1804342347aa2a969fd8d5d33c19527953deafd3a78c8a22ecefa69b4436985",
+      "productIds": [
+        3
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=57&p=1",
+      "sha256": "7a45c9aa648dc34f2d8a7cd4d21e9671a3c57b8c7144aab2510817b18b2178a5",
+      "productIds": [
+        1616,
+        1614,
+        1478,
+        1425,
+        1367,
+        1348,
+        1146,
+        579,
+        448
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=45&p=1",
+      "sha256": "617d3a726ec35b49d82def0b4325eb7bfcdd88dab9d53479bb53bd5099beca0c",
+      "productIds": [
+        2399,
+        2338,
+        2263,
+        2118,
+        2070,
+        2046,
+        1984,
+        1926,
+        1503,
+        468
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=26&p=1",
+      "sha256": "6101fe03f8fbca83a8ca0c33118cb15ed661b5b664e21c2fb8cec45f4df54d2e",
+      "productIds": [
+        2439,
+        2323,
+        2298,
+        2242,
+        2241,
+        2224,
+        2190,
+        2168,
+        2164,
+        2163,
+        2125,
+        2120
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=26&p=2",
+      "sha256": "99aea936cc88e6824abaece26dca2c104cc531123f867a535709c8cf6a31157b",
+      "productIds": [
+        2099,
+        2089,
+        2058,
+        1971,
+        1843,
+        1842,
+        1841,
+        1836,
+        1821,
+        1800,
+        1778,
+        1777
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=26&p=3",
+      "sha256": "d12a12b5a1d58ed1c0446f7c66803ac227971ebaf9a8ee2f6a8ed0f2b0b8aaac",
+      "productIds": [
+        1752,
+        1743,
+        1723,
+        1704,
+        1691,
+        1639,
+        1488,
+        1447,
+        407,
+        393,
+        392,
+        361
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=26&p=4",
+      "sha256": "ca1740302f288e0d89509b117dab71807271fd8e94261044cd5827dcd2477410",
+      "productIds": [
+        359,
+        313,
+        312,
+        295,
+        282,
+        277,
+        275
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=4&p=1",
+      "sha256": "00768ae30a42627b539c224c8635906577c7eef33c686797d8b26c0c3bc42c4d",
+      "productIds": [
+        2496,
+        2387,
+        2255,
+        2252,
+        2187,
+        1999,
+        1998,
+        1982,
+        1981,
+        1929,
+        1927,
+        1922
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=4&p=2",
+      "sha256": "530eb209322c3559844dc20bbec472b7aa2b701a1992ba00932074a9ac63bc77",
+      "productIds": [
+        1860,
+        1751,
+        1708,
+        1705,
+        1699,
+        1677,
+        1604,
+        1586,
+        1584,
+        1516,
+        1512,
+        1506
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=4&p=3",
+      "sha256": "1fa9af3d8e53d517dac26f37b90f98078df3dc621c1833092a130aca0623f272",
+      "productIds": [
+        1487,
+        1453,
+        1449,
+        1439,
+        1438,
+        1389,
+        1344,
+        1271,
+        1174,
+        1083,
+        544,
+        542
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=4&p=4",
+      "sha256": "6c099fb4e73fd34e1c5754c87a08a1037dffcd7d096bb8fcc11cb87d1f4ee53c",
+      "productIds": [
+        500,
+        431,
+        296,
+        214,
+        153,
+        111,
+        68,
+        30,
+        29,
+        19,
+        14
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=17&p=1",
+      "sha256": "38617c2594cefc3fdaa0ccb69113749dfdeff89e8a90c07f822fd3ed8a35c3e7",
+      "productIds": [
+        2474,
+        2425,
+        2354,
+        2339,
+        2325,
+        2272,
+        2068,
+        1924,
+        1807,
+        1702,
+        1654,
+        1553
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=17&p=2",
+      "sha256": "0b94d27f7b6292f55d9c3c6115071b30c1b2f2efb024db91eb7bf904ab1e43a6",
+      "productIds": [
+        1371,
+        1330,
+        1323,
+        1133,
+        577,
+        529,
+        519,
+        497,
+        469,
+        402,
+        364,
+        334
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=17&p=3",
+      "sha256": "a570a1a09a190f60ce588bdcf65881e81a07434cec581e382665d1194f7ec458",
+      "productIds": [
+        329,
+        293,
+        260,
+        259,
+        244,
+        243,
+        242,
+        241,
+        224,
+        207,
+        202,
+        191
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=17&p=4",
+      "sha256": "e0de9abae349d985a02997af246cb6225a4a79c114271036acc357d9e6f4af77",
+      "productIds": [
+        172,
+        164,
+        152,
+        151,
+        115,
+        114,
+        113,
+        110,
+        89
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=1",
+      "sha256": "5e567a8326f3bd2256090015cac87d54afc612a58b3d7ddcc19e3817029ded69",
+      "productIds": [
+        2511,
+        2490,
+        2479,
+        2473,
+        2468,
+        2467,
+        2443,
+        2419,
+        2391,
+        2390,
+        2356,
+        2321
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=2",
+      "sha256": "4f260262b3e8d40524e0ffac6acb21857d938c3a222d12fd835345863f9a541f",
+      "productIds": [
+        2297,
+        2295,
+        2290,
+        2269,
+        2253,
+        2223,
+        2219,
+        2218,
+        2210,
+        2196,
+        2194,
+        2149
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=3",
+      "sha256": "f5850be87912a5904e6157422aad3c472725f0d0d5cb926044eb319a2352f3b0",
+      "productIds": [
+        2124,
+        2121,
+        2100,
+        2090,
+        2082,
+        2079,
+        2013,
+        2012,
+        2009,
+        2001,
+        1994,
+        1991
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=4",
+      "sha256": "d3ed027d7a7b82734d5746f6f2588201d5b2aa8dcc1b55c2bceb7fb5ca5ba5ba",
+      "productIds": [
+        1976,
+        1938,
+        1923,
+        1919,
+        1918,
+        1917,
+        1864,
+        1859,
+        1851,
+        1849,
+        1838,
+        1831
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=5",
+      "sha256": "44a6b8478fbfdb4a84e7f9f629a3446dfb4b4aaaf351e15a17d9f97538a3606f",
+      "productIds": [
+        1829,
+        1826,
+        1806,
+        1776,
+        1766,
+        1756,
+        1755,
+        1754,
+        1753,
+        1747,
+        1741,
+        1707
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=6",
+      "sha256": "4d30ba35384fb3746ba6508f2be9ce8b6825f7cfabcb6d4259f9a50720493d17",
+      "productIds": [
+        1697,
+        1692,
+        1679,
+        1678,
+        1637,
+        1636,
+        1628,
+        1625,
+        1624,
+        1613,
+        1611,
+        1610
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=7",
+      "sha256": "4d5881b17d4d45ec5974a7634fe1d7f2c327da990c1e6a4be197f1e52a81baeb",
+      "productIds": [
+        1596,
+        1595,
+        1593,
+        1572,
+        1571,
+        1566,
+        1563,
+        1539,
+        1538,
+        1537,
+        1536,
+        1535
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=8",
+      "sha256": "eced7328d81409b98fd80bbfe10add638b73234522f5a0062e03f1347b472485",
+      "productIds": [
+        1522,
+        1521,
+        1514,
+        1509,
+        1496,
+        1486,
+        1483,
+        1480,
+        1470,
+        1469,
+        1455,
+        1451
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=9",
+      "sha256": "2160f00a6d8d4f3ade7284b2fae6337a0bbbea3488d86ac242f6efe83d9d7f2b",
+      "productIds": [
+        1445,
+        1444,
+        1428,
+        1420,
+        1415,
+        1414,
+        1413,
+        1388,
+        1378,
+        1368,
+        1358,
+        1357
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=10",
+      "sha256": "1a01749c00bf035792f15179b61f58cfbe75ece854ee3bcc29066af1159552f2",
+      "productIds": [
+        1331,
+        1328,
+        1307,
+        1306,
+        1290,
+        1283,
+        1282,
+        1281,
+        1276,
+        1275,
+        1268,
+        1266
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=11",
+      "sha256": "942b4108b9484b39453be26f9653a4c537558f9d76bde42b23f52c959665d7b4",
+      "productIds": [
+        1244,
+        1242,
+        1228,
+        1203,
+        1192,
+        1191,
+        1190,
+        1167,
+        1164,
+        1148,
+        1136,
+        1135
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=12",
+      "sha256": "5d10f830f40d74c38a5445d1e01adf5c5d26c0237118bb74c89b9adf3944a80c",
+      "productIds": [
+        1131,
+        1129,
+        1128,
+        1125,
+        1123,
+        1121,
+        1105,
+        1103,
+        1087,
+        1086,
+        1085,
+        1082
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=13",
+      "sha256": "6767bc27579ef672bc446bfe0e25a2cd3f373980c26d0520f4e50ed887ce82a8",
+      "productIds": [
+        1081,
+        1080,
+        1079,
+        1078,
+        561,
+        550,
+        548,
+        541,
+        540,
+        537,
+        508,
+        507
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=14",
+      "sha256": "a579ebfa97239310b223ac1ede6ae32c2f40d3a621f992533b6398058f0c248c",
+      "productIds": [
+        504,
+        494,
+        493,
+        490,
+        489,
+        488,
+        471,
+        470,
+        467,
+        465,
+        456,
+        453
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=15",
+      "sha256": "4fd75c15a24a5872b7aa0d062ee0a4d84b50cdf7bdcfde793a3f15f69641a414",
+      "productIds": [
+        452,
+        447,
+        438,
+        437,
+        436,
+        415,
+        414,
+        413,
+        398,
+        397,
+        395,
+        387
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=16",
+      "sha256": "ffba6170f203ddda0357674c463f47c45be7995d4e9f0e066d9b39339695e901",
+      "productIds": [
+        386,
+        375,
+        352,
+        351,
+        341,
+        338,
+        336,
+        333,
+        328,
+        327,
+        322,
+        319
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=17",
+      "sha256": "138ef43802f13e6c3f43daa8d341a81fa30840b319fe52ce7302c88895aee7db",
+      "productIds": [
+        309,
+        307,
+        306,
+        292,
+        287,
+        276,
+        274,
+        271,
+        267,
+        261,
+        254,
+        225
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=18",
+      "sha256": "9f6ebe437abd6fb2a1ddc2b671d7f68c9dca4d9dba3e84bf1fb6144aec2dedc6",
+      "productIds": [
+        203,
+        190,
+        178,
+        161,
+        160,
+        156,
+        150,
+        149,
+        148,
+        147,
+        143,
+        132
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=19",
+      "sha256": "c0aef6735587b5d9ef0f28c2e3c4612f07ba4d6944d6e08020431f216e15ba24",
+      "productIds": [
+        131,
+        128,
+        126,
+        124,
+        119,
+        112,
+        109,
+        107,
+        105,
+        82,
+        81,
+        80
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=18&p=20",
+      "sha256": "e16eeebde38d4a900a5d79e9df9a6053d1e339cf1777884f165706efef085e02",
+      "productIds": [
+        79,
+        74,
+        73,
+        69,
+        64,
+        63,
+        57,
+        54,
+        3
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=6&p=1",
+      "sha256": "b9dba4d62387e6a7b094ea42a696d2cf6d184b02d0fc5be0fd29a4477707d21a",
+      "productIds": [
+        441,
+        433,
+        408,
+        380,
+        368,
+        283,
+        83,
+        65,
+        43,
+        33
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=14&p=1",
+      "sha256": "1f7fd0e17fc52b9e119d55b8a52740e1305f6448eea134603fadcafa3882ee75",
+      "productIds": [
+        2439,
+        2323,
+        2224,
+        2163,
+        1539,
+        1455,
+        1420,
+        1328,
+        1276,
+        1203,
+        1131,
+        537
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=14&p=2",
+      "sha256": "0625e4617413858098a213b4bfeebc13c2d927dfbe6a0ddfcb12c83d826cf410",
+      "productIds": [
+        507,
+        419,
+        395,
+        362,
+        288,
+        229,
+        218,
+        198,
+        196,
+        183,
+        162,
+        155
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=14&p=3",
+      "sha256": "9caa42affe183fc053fbf584f7741d0fe45cf9eca02776b517dcfd5bc32842f3",
+      "productIds": [
+        139,
+        123,
+        118,
+        117,
+        116,
+        97,
+        86,
+        74,
+        73
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=10&p=1",
+      "sha256": "2fb7c9fa5bfa4ec8b6aeaa612eca439e391905591cbf61052473ed35a06953af",
+      "productIds": [
+        2442,
+        2436,
+        2435,
+        2420,
+        2388,
+        2301,
+        2293,
+        2268,
+        2214,
+        2197,
+        2165,
+        2129
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=10&p=2",
+      "sha256": "2e4536d35dff3c6210e751d8c8e5df27d649fe1573e71b7d0bf51cb4ec67f907",
+      "productIds": [
+        2066,
+        2057,
+        2017,
+        1975,
+        1925,
+        1853,
+        1845,
+        1844,
+        1834,
+        1830,
+        1706,
+        1656
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=10&p=3",
+      "sha256": "13bf84fd6b3a873397c9fa1c96fa70cae9e909c9ad0d479eecdb1a3f91760a74",
+      "productIds": [
+        1630,
+        1627,
+        1588,
+        1574,
+        1564,
+        1515,
+        1500,
+        1499,
+        1485,
+        1481,
+        1477,
+        1456
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=10&p=4",
+      "sha256": "a819a6e14c6014d104529611797f782407cdfba048093788abcb97cb51ec98c8",
+      "productIds": [
+        1441,
+        1437,
+        1431,
+        1383,
+        1382,
+        1373,
+        1370,
+        1369,
+        1361,
+        1324,
+        1308,
+        1300
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=10&p=5",
+      "sha256": "9ba5b9258cc95e35662a9e157f9ac05eb26b533545d1c0c499f4d6714367fa2e",
+      "productIds": [
+        1287,
+        1258,
+        1233,
+        1202,
+        1175,
+        1147,
+        1145,
+        1062,
+        578,
+        533,
+        517,
+        501
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=10&p=6",
+      "sha256": "5a2fd637b52a1f58d45954bf668446a125015424dd3c9a09b378dc02a1f01857",
+      "productIds": [
+        483,
+        457,
+        435,
+        434,
+        425,
+        421,
+        412,
+        404,
+        400,
+        390,
+        379,
+        378
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=10&p=7",
+      "sha256": "cbbeb56e8049008420c540bc23d5a6121259f01b5e5eae801343861ef2b3815e",
+      "productIds": [
+        371,
+        369,
+        346,
+        337,
+        331,
+        315,
+        281,
+        265,
+        257,
+        235,
+        209,
+        204
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=10&p=8",
+      "sha256": "ec16161f143126b452543060d294abc5f5734a48a9c6aa31901bef1ce5ecaf7f",
+      "productIds": [
+        197,
+        188,
+        134,
+        103,
+        12
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=63&p=1",
+      "sha256": "1eb8e5dd85ff5630ad200767ac64402f0ecbc6c9dd37c8be895539035f232d68",
+      "productIds": [
+        2300,
+        2250,
+        2249,
+        2200,
+        1980,
+        547
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=64&p=1",
+      "sha256": "e364243a6c8a55a7ce3a33d03434b8813b6ef6d036e3a3fbfc872b5eb5214b76",
+      "productIds": [
+        2098,
+        1770,
+        1769,
+        1745,
+        1721,
+        1720,
+        1608,
+        1594,
+        1562,
+        1561,
+        1351,
+        1350
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=64&p=2",
+      "sha256": "7553842271680af42de237c8a9ec2f3d532871024799ba46f7626e44e917e3bc",
+      "productIds": [
+        1345,
+        1255,
+        1254,
+        1235,
+        1234,
+        1127,
+        1126,
+        555,
+        553
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=31&p=1",
+      "sha256": "5984dc313e07c93059b41aed18096c029130931031157a3f40c2560a4aa9ff73",
+      "productIds": [
+        580,
+        451,
+        417,
+        411,
+        382,
+        354
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=27&p=1",
+      "sha256": "3af4dd05f960ab8a50db7f05090f4176de50763faadb0135f91f6ffd046374a0",
+      "productIds": [
+        2189,
+        1939,
+        1305,
+        1163,
+        1076,
+        560,
+        545,
+        512,
+        389,
+        300
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=55&p=1",
+      "sha256": "b14252cae4df780a334a40b5d068c5000be20175cab83ce7444b6553383e2c35",
+      "productIds": [
+        2355,
+        2257,
+        2019,
+        2011,
+        1857,
+        1700,
+        582,
+        525
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=58&p=1",
+      "sha256": "601e1d7c50f2cff2ae042442fd052df907e873ab30933563c255ad1bbd88530a",
+      "productIds": [
+        1306,
+        1164,
+        548
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=35&p=1",
+      "sha256": "80c419aca7e93bce5015b3ac1562aacbdd886ed98d5fb214b677ee416ca84d82",
+      "productIds": [
+        1941,
+        1852,
+        1825,
+        1653,
+        1625,
+        1470,
+        1469,
+        1444,
+        1331,
+        1121,
+        550,
+        540
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=35&p=2",
+      "sha256": "1a4dafc8249c08929532312cb3bc6771abb950dc2d5b2035dec2f999fb436804",
+      "productIds": [
+        489,
+        465,
+        438
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=7&p=1",
+      "sha256": "d49f57299a7aa7837fb21ab01c0c8ee114f4908c1013710816b10966a92b1c6a",
+      "productIds": [
+        2506,
+        2424,
+        2397,
+        2291,
+        2271,
+        2240,
+        2239,
+        2217,
+        2213,
+        2204,
+        2081,
+        2080
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=7&p=2",
+      "sha256": "08f7bd077af36f23314f5bfe4db7ba23f09ebafed2f6cc2f2eff235fac66100a",
+      "productIds": [
+        2061,
+        2016,
+        2010,
+        1985,
+        1978,
+        1941,
+        1852,
+        1819,
+        1768,
+        1748,
+        1719,
+        1703
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=7&p=3",
+      "sha256": "98b9761c8645d185a99f1acf5d1c76561a9e44e367d8dfc748cf1f0bc79b882e",
+      "productIds": [
+        1653,
+        1642,
+        1606,
+        1589,
+        1559,
+        1440,
+        475,
+        419,
+        366,
+        362,
+        349,
+        343
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=7&p=4",
+      "sha256": "e068dce1d5391d3f29c3fd5d08501906671e82e3a7bd1524541ce344d3175e66",
+      "productIds": [
+        310,
+        290,
+        288,
+        272,
+        266,
+        247,
+        245,
+        229,
+        227,
+        222,
+        218,
+        213
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=7&p=5",
+      "sha256": "4b92e9f480e918c6595de13244d973ed17b0a7c83d7f15ae01f0baebdc0f03dc",
+      "productIds": [
+        210,
+        198,
+        196,
+        193,
+        192,
+        184,
+        183,
+        181,
+        162,
+        155,
+        116,
+        108
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=7&p=6",
+      "sha256": "3c6ce2c47bc2fe2cc220d827309fd3518ff82b08fdcdd0088bd925e8101c93a7",
+      "productIds": [
+        38,
+        34
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=71&p=1",
+      "sha256": "ad85d3f7d65da24eeb8e599480cc4e4c4b613c46423639fa4c63a19ed9a54800",
+      "productIds": [
+        2253,
+        2242,
+        2241,
+        2164,
+        2090,
+        2061,
+        2010,
+        2001,
+        1978,
+        1851,
+        1836,
+        1829
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=71&p=2",
+      "sha256": "2875883be0feab084a26971759321df471664f83699242e2a0fb5c3e518427b8",
+      "productIds": [
+        1826,
+        1766,
+        1741,
+        1707,
+        1703,
+        1697
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=72&p=1",
+      "sha256": "211e70aa3eb9cbc7c03f3dd19fe1bbb7296cd4e7c7d8f7dd7cf52bd3862e05be",
+      "productIds": [
+        2353,
+        2340,
+        2292,
+        2119,
+        2095,
+        1993,
+        1925,
+        1839
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=62&p=1",
+      "sha256": "ae404ceb33dcaec723eb91ca45b1313dc7e54fe70d2d2c22c4fb261b86a72c17",
+      "productIds": [
+        1139,
+        388
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=11&p=1",
+      "sha256": "d55a070dd8cd5d4640c5dba840e79acccebe91c93d93b585085a6346f9ff0607",
+      "productIds": [
+        2244,
+        2243,
+        1522,
+        1521,
+        1508,
+        1387,
+        1372,
+        1329,
+        1291,
+        1169,
+        1168,
+        1140
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=11&p=2",
+      "sha256": "c7a676a4f67411e72566543622f8499249b640f27ec286dd8e3169c10102ec44",
+      "productIds": [
+        1072,
+        573,
+        572,
+        535,
+        460,
+        325,
+        177,
+        176,
+        174,
+        140,
+        92,
+        90
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=11&p=3",
+      "sha256": "df376efcaf9b334954f1ea202e5dd4d0491256fd0a008a1318d8fd683b986122",
+      "productIds": [
+        62,
+        61,
+        10,
+        7,
+        6
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=1",
+      "sha256": "ffb7c79e8330ff6519b47b441d953fa36e78038765575c99a3698763e9dfce7b",
+      "productIds": [
+        2493,
+        2492,
+        2491,
+        2490,
+        2435,
+        2428,
+        2396,
+        2395,
+        2394,
+        2391,
+        2386,
+        2385
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=2",
+      "sha256": "f6305fe7b479465f8746e6707d3c5ab6f93147cc84c7838e8fa6ca3a90227783",
+      "productIds": [
+        2289,
+        2288,
+        2287,
+        2241,
+        2239,
+        2214,
+        2205,
+        2192,
+        2128,
+        2127,
+        2126,
+        2121
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=3",
+      "sha256": "f88a772d6589c478f5053dac705c9c694d951055481b110b13676c91d2f36317",
+      "productIds": [
+        2101,
+        2100,
+        2090,
+        2089,
+        2058,
+        2017,
+        2013,
+        2012,
+        2011,
+        2009,
+        1977,
+        1976
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=4",
+      "sha256": "52bdecb3e4d5abe41687a056952d539a32582359e67aa1e3c3ec8878372be0b8",
+      "productIds": [
+        1919,
+        1918,
+        1843,
+        1842,
+        1829,
+        1826,
+        1825,
+        1823,
+        1819,
+        1757,
+        1756,
+        1755
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=5",
+      "sha256": "5138f83df40fe73e866cdd69e1853ef88da808d881479a7f271470ccec3deb94",
+      "productIds": [
+        1754,
+        1753,
+        1752,
+        1751,
+        1750,
+        1749,
+        1748,
+        1740,
+        1693,
+        1692,
+        1691,
+        1679
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=6",
+      "sha256": "af4f5e7cceefc99b36be839c5ac9663282e89b3ecabf796abb378de32bbb9319",
+      "productIds": [
+        1628,
+        1613,
+        1611,
+        1610,
+        1596,
+        1595,
+        1594,
+        1574,
+        1573,
+        1563,
+        1562,
+        1561
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=7",
+      "sha256": "87d1cad7b95a3a9be9aadcd167f5a4bc7de0fff44771d8371f96ad09c164bf1e",
+      "productIds": [
+        1560,
+        1559,
+        1554,
+        1539,
+        1538,
+        1537,
+        1536,
+        1535,
+        1509,
+        1470,
+        1469,
+        1444
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=8",
+      "sha256": "44af973dd77ef1ee0c0bc62f9aaf7fa9e858bb398e1eb33bc34c7371c1a0220c",
+      "productIds": [
+        1443,
+        1436,
+        1435,
+        1434,
+        1433,
+        1415,
+        1414,
+        1413,
+        1331,
+        1266,
+        1265,
+        1230
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=9",
+      "sha256": "e7136bd4990e649099ef800e6e64e0c3d728f708810e83a174682a5ef7094bde",
+      "productIds": [
+        1192,
+        1191,
+        1190,
+        1138,
+        1137,
+        1136,
+        1135,
+        1081,
+        1080,
+        1079,
+        1078,
+        1071
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=10",
+      "sha256": "a6db9163833e0d9566f83c6409fe2b8d6ea0926535d52d2e387d62893f054600",
+      "productIds": [
+        1070,
+        584,
+        583,
+        569,
+        562,
+        561,
+        534,
+        530,
+        518,
+        488,
+        487,
+        486
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=11",
+      "sha256": "c3606561e3c9e9bb1798bd876c7713c792ef73d62bd138edf5e7e3b06e5ef840",
+      "productIds": [
+        471,
+        447,
+        438,
+        426,
+        404,
+        397,
+        395,
+        388,
+        387,
+        386,
+        377,
+        350
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=12",
+      "sha256": "56d85579ab7da70d84986bc6aeabc575166011f549ef63b4797dc019125798d0",
+      "productIds": [
+        349,
+        330,
+        328,
+        327,
+        326,
+        320,
+        314,
+        302,
+        296,
+        295,
+        288,
+        287
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=13",
+      "sha256": "0d9f04734f4095e3024432986913b03a448db2c45dd48e013cd0ea3d87fa0217",
+      "productIds": [
+        286,
+        285,
+        278,
+        263,
+        262,
+        261,
+        260,
+        259,
+        251,
+        250,
+        249,
+        244
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=14",
+      "sha256": "e99f2f7a7fdfa2c2478ee1ad9ffa5cc95ff822aa9d32e5a9f00ddd8fbfdd726a",
+      "productIds": [
+        243,
+        242,
+        241,
+        233,
+        232,
+        227,
+        218,
+        217,
+        216,
+        215,
+        207,
+        206
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=15",
+      "sha256": "1b9f8170213f39b69aede31954f8d85210047178325212d532db478b6e3aedb1",
+      "productIds": [
+        205,
+        204,
+        203,
+        202,
+        196,
+        190,
+        157,
+        138,
+        131,
+        124,
+        118,
+        117
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=16",
+      "sha256": "3610992790eb5fd78d60772bb92395a394e0887319bb148e4c1890e813d3965f",
+      "productIds": [
+        116,
+        113,
+        86,
+        84,
+        83,
+        82,
+        81,
+        80,
+        79,
+        72,
+        71,
+        70
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=17",
+      "sha256": "c71bb80851e5c1124091dd6bbe9b9e4aad9a08c417d82d4fbe00003d468e9778",
+      "productIds": [
+        69,
+        59,
+        57,
+        53,
+        52,
+        51,
+        50,
+        49,
+        44,
+        41,
+        40,
+        39
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=18",
+      "sha256": "b340a8db9166f6a48579ebc86a0cd9b1d7ed7672f6fcad743d81bbdd8e711ab7",
+      "productIds": [
+        37,
+        36,
+        35,
+        32,
+        31,
+        29,
+        28,
+        27,
+        26,
+        25,
+        20,
+        15
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=5&p=19",
+      "sha256": "03d7db24cb9badff498ca69a1a7f42bbbb74f27d205d03105272069429ae375c",
+      "productIds": [
+        8
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=23&p=1",
+      "sha256": "de7c0e616f78b5bd82d040a8faeea3f6ef44e682c4d0cbe054af3c92d31df92a",
+      "productIds": [
+        1751,
+        1616,
+        1608,
+        1274,
+        1241,
+        1127,
+        1126,
+        515,
+        489,
+        456,
+        404,
+        330
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=23&p=2",
+      "sha256": "463ca83b4e62ebc14e4a345c61a9e7ea30383bf0122059d9257a26f61bd16f59",
+      "productIds": [
+        320,
+        237,
+        225,
+        173,
+        119,
+        100
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=34&p=1",
+      "sha256": "1a2ead9cb5f5917ebf1a3b9bbdb30540e3ca2a1d38facc08304b3d49ef10f942",
+      "productIds": [
+        2479,
+        2444,
+        2443,
+        2216,
+        2214,
+        2191,
+        2129,
+        2100,
+        1925,
+        1829,
+        1826,
+        1825
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=34&p=2",
+      "sha256": "d6328fab778912fe9272971d49dc781d844044e86d688682a5868a26759f6c80",
+      "productIds": [
+        1807,
+        1757,
+        1608,
+        1373,
+        1265,
+        1241,
+        1127,
+        1126,
+        576,
+        560,
+        521,
+        497
+      ]
+    },
+    {
+      "url": "https://minigt.tsm-models.com/index.php?action=product-list&b_id=34&p=3",
+      "sha256": "b1cf3f30988ea8e9d19da9f8a72c5135899c01c229f563cd20430025f5aaa3f5",
+      "productIds": [
+        467,
+        252
+      ]
+    }
+  ],
+  "excludedListings": [
+    {
+      "productId": 6,
+      "productCode": "MGTAC02",
+      "status": "Released",
+      "name": "Acrylic Display Case - Large"
+    },
+    {
+      "productId": 7,
+      "productCode": "MGTAC03",
+      "status": "Released",
+      "name": "Acrylic Display Case - Small"
+    },
+    {
+      "productId": 10,
+      "productCode": "MGTAC01",
+      "status": "Released",
+      "name": "Parking Lot Pad Type A"
+    },
+    {
+      "productId": 61,
+      "productCode": "MGTAC04",
+      "status": "Released",
+      "name": "LB★Works Mr. Kato & Show Girls Type A"
+    },
+    {
+      "productId": 62,
+      "productCode": "MGTAC05",
+      "status": "Released",
+      "name": "LB★Works Mr. Kato & Show Girls Type B"
+    },
+    {
+      "productId": 90,
+      "productCode": "MGTAC08",
+      "status": "Released",
+      "name": "Dry Container 40'"
+    },
+    {
+      "productId": 92,
+      "productCode": "MGTAC10",
+      "status": "Released",
+      "name": "Dry Container 40' Blue"
+    },
+    {
+      "productId": 140,
+      "productCode": "MGTAC11",
+      "status": "Released",
+      "name": "Parking Lot Pad Type B"
+    },
+    {
+      "productId": 174,
+      "productCode": "MGTAC12",
+      "status": "Released",
+      "name": "5\" Display Turntable Black w/ Mirror Surface"
+    },
+    {
+      "productId": 176,
+      "productCode": "MGTAC13",
+      "status": "Released",
+      "name": "5\" Display Turntable Liberty Walk Type A"
+    },
+    {
+      "productId": 177,
+      "productCode": "MGTAC14",
+      "status": "Released",
+      "name": "5\" Display Turntable Liberty Walk Type B"
+    },
+    {
+      "productId": 460,
+      "productCode": "MGTAC17",
+      "status": "Released",
+      "name": "Metal Figurine: Camel Trophy Crew"
+    },
+    {
+      "productId": 506,
+      "productCode": "KHMG051",
+      "status": "Released",
+      "name": "KaidoHouse Figurine: Kaido & Sons"
+    },
+    {
+      "productId": 529,
+      "productCode": "MGT00516",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 535,
+      "productCode": "MGTAC22",
+      "status": "Released",
+      "name": "Figurine: Mobile Brigade Corps (Brimob)"
+    },
+    {
+      "productId": 572,
+      "productCode": "MGTAC24",
+      "status": "Released",
+      "name": "Figurine: Martini Racing WRC"
+    },
+    {
+      "productId": 573,
+      "productCode": "MGTAC16",
+      "status": "Released",
+      "name": "Paddock Service Tent Set - Martini Racing"
+    },
+    {
+      "productId": 581,
+      "productCode": "MGT00563",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1062,
+      "productCode": "MGT00565",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1082,
+      "productCode": "MGT00581",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1140,
+      "productCode": "MGTAC26",
+      "status": "Released",
+      "name": "Dry Container 40' \"Hapag-Lloyd\""
+    },
+    {
+      "productId": 1168,
+      "productCode": "MGTAC27",
+      "status": "Released",
+      "name": "Figurine: Team Liberty Walk"
+    },
+    {
+      "productId": 1169,
+      "productCode": "MGTAC31",
+      "status": "Released",
+      "name": "Paddock Service Tent Set - LB Racing"
+    },
+    {
+      "productId": 1243,
+      "productCode": "KHMG101",
+      "status": "Released",
+      "name": "Kaido House GREDDY Tent V1"
+    },
+    {
+      "productId": 1254,
+      "productCode": "MGT00679",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1291,
+      "productCode": "MGTAC29",
+      "status": "Released",
+      "name": "Pitstop Base"
+    },
+    {
+      "productId": 1329,
+      "productCode": "MGTAC30",
+      "status": "Released",
+      "name": "1/64 Figurine: UPS Driver and workers"
+    },
+    {
+      "productId": 1345,
+      "productCode": "MGT00724",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1369,
+      "productCode": "MGT00695",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1372,
+      "productCode": "MGTAC20",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1382,
+      "productCode": "MGT00675",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1437,
+      "productCode": "MGT00715",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1438,
+      "productCode": "MGT00767",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1439,
+      "productCode": "MGT00768",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1451,
+      "productCode": "MGT00759",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1456,
+      "productCode": "MGT00780",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1481,
+      "productCode": "MGT00801",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1487,
+      "productCode": "MGT00783",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1506,
+      "productCode": "MGT00812",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1508,
+      "productCode": "MGTAC36",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1514,
+      "productCode": "MGT00826",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1521,
+      "productCode": "MGTAC34",
+      "status": "Released",
+      "name": "Diorama: NISSAN MOTORSPORTS & CUSTOMIZING CO.,LTD. NISMO OPERATION"
+    },
+    {
+      "productId": 1522,
+      "productCode": "MGTAC35",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1555,
+      "productCode": "KHMG142",
+      "status": "Released",
+      "name": "1/64 Figurine: Kaido & Sons V2"
+    },
+    {
+      "productId": 1564,
+      "productCode": "MGT00853",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1590,
+      "productCode": "KHMG163",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1608,
+      "productCode": "MGTS0014",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1679,
+      "productCode": "MGT00822",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1695,
+      "productCode": "MGT00969",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1721,
+      "productCode": "MGT00836",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1745,
+      "productCode": "MGT01018",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1773,
+      "productCode": "KHMG191",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1811,
+      "productCode": "KHMG197",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1812,
+      "productCode": "KHMG199",
+      "status": "Released",
+      "name": "Kaido House BBS Tent V1"
+    },
+    {
+      "productId": 1834,
+      "productCode": "MGT01060",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1853,
+      "productCode": "",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1864,
+      "productCode": "MGT01089",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1880,
+      "productCode": "KHMG222",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1894,
+      "productCode": "KHMG218",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1925,
+      "productCode": "MGTS0019",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1926,
+      "productCode": "MGT01088",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1927,
+      "productCode": "MGT01099",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1938,
+      "productCode": "MGT01128",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1978,
+      "productCode": "MGT01094",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1986,
+      "productCode": "KHMG235",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1987,
+      "productCode": "KHMG236",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1989,
+      "productCode": "KHMG240",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1998,
+      "productCode": "MGT01164",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 1999,
+      "productCode": "MGT01165",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2004,
+      "productCode": "KHMG242",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2005,
+      "productCode": "KHMG247",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2006,
+      "productCode": "KHMG254",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2010,
+      "productCode": "MGT01104",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2047,
+      "productCode": "KHMG243",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2073,
+      "productCode": "KHMG229",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2075,
+      "productCode": "KHMG214",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2076,
+      "productCode": "KHMG220",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2077,
+      "productCode": "KHMG223",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2078,
+      "productCode": "KHMG217",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2085,
+      "productCode": "KHMG249",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2087,
+      "productCode": "KHMG252",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2099,
+      "productCode": "MGT01195",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2132,
+      "productCode": "KHMG255",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2133,
+      "productCode": "KHMG263",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2134,
+      "productCode": "KHMG266",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2135,
+      "productCode": "KHMG273",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2163,
+      "productCode": "MGT01222",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2165,
+      "productCode": "MGT01224",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2167,
+      "productCode": "MGT01226",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2183,
+      "productCode": "KHMG267",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2184,
+      "productCode": "KHMG268",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2185,
+      "productCode": "KHMG277",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2186,
+      "productCode": "KHMG279",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2187,
+      "productCode": "MGT01228",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2192,
+      "productCode": "MGT01301",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2197,
+      "productCode": "MGT01218",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2199,
+      "productCode": "MGT01220",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2204,
+      "productCode": "MGT00915",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2217,
+      "productCode": "MGT01237",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2218,
+      "productCode": "MGT01238",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2222,
+      "productCode": "MGT01247",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2238,
+      "productCode": "KHMG287",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2240,
+      "productCode": "MGT01250-BL",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2242,
+      "productCode": "MGT01251-BL",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2243,
+      "productCode": "MGTAC18",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2244,
+      "productCode": "MGTAC38",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2245,
+      "productCode": "MGT01307",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2246,
+      "productCode": "MGT01308",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2247,
+      "productCode": "MGT01309",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2248,
+      "productCode": "MGT01310",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2249,
+      "productCode": "MGT01311",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2250,
+      "productCode": "MGT01312",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2251,
+      "productCode": "MGT01314",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2252,
+      "productCode": "MGT01315",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2253,
+      "productCode": "MGT01316",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2254,
+      "productCode": "MGT01317",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2256,
+      "productCode": "MGT01319",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2257,
+      "productCode": "MGT01324",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2258,
+      "productCode": "KHMG246",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2259,
+      "productCode": "KHMG297",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2260,
+      "productCode": "KHMG302",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2261,
+      "productCode": "KHMG304",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2262,
+      "productCode": "MGT00919",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2263,
+      "productCode": "MGT00920",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2264,
+      "productCode": "MGT01325",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2265,
+      "productCode": "MGT01326",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2266,
+      "productCode": "MGT01327",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2267,
+      "productCode": "MGT01328",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2268,
+      "productCode": "MGT01236",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2269,
+      "productCode": "MGT01333",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2270,
+      "productCode": "MGT01334",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2271,
+      "productCode": "MGT01335",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2272,
+      "productCode": "MGT01336",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2274,
+      "productCode": "MGT01337",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2286,
+      "productCode": "KHMG291",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2287,
+      "productCode": "MGT01344",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2288,
+      "productCode": "MGT01345",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2289,
+      "productCode": "MGT01346",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2290,
+      "productCode": "MGT01338",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2291,
+      "productCode": "MGT01339",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2292,
+      "productCode": "MGT01340",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2293,
+      "productCode": "MGT01341",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2294,
+      "productCode": "MGT01342",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2295,
+      "productCode": "MGT01343",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2296,
+      "productCode": "MGT01360",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2297,
+      "productCode": "MGT01361",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2298,
+      "productCode": "MGT01362",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2299,
+      "productCode": "MGT01363",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2300,
+      "productCode": "MGT01364",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2301,
+      "productCode": "MGT01365",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2302,
+      "productCode": "MGT00922",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2303,
+      "productCode": "MGT00923",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2310,
+      "productCode": "KHMG293",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2311,
+      "productCode": "KHMG294",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2312,
+      "productCode": "KHMG303",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2313,
+      "productCode": "KHMG309",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2321,
+      "productCode": "MGT01093",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2322,
+      "productCode": "MGT01366",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2323,
+      "productCode": "MGT01367",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2324,
+      "productCode": "MGT01368",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2325,
+      "productCode": "MGT01369",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2327,
+      "productCode": "MGT01370",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2334,
+      "productCode": "MGT01350",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2335,
+      "productCode": "MGT01371",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2336,
+      "productCode": "MGT01372",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2337,
+      "productCode": "MGT01373",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2338,
+      "productCode": "MGT01374",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2339,
+      "productCode": "MGT01375",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2340,
+      "productCode": "MGT01376",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2347,
+      "productCode": "016 - QZ00504",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2348,
+      "productCode": "017 - QZ01003",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2349,
+      "productCode": "018 - QZ01201",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2350,
+      "productCode": "019 - QZ01302",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2351,
+      "productCode": "020 - QZ00901",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2352,
+      "productCode": "021 - QZ00801",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2357,
+      "productCode": "MGT01213",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2370,
+      "productCode": "KHMG313",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2371,
+      "productCode": "KHMG315",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2372,
+      "productCode": "KHMG317",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2373,
+      "productCode": "KHMG319",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2374,
+      "productCode": "MGT01377",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2375,
+      "productCode": "MGT01379",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2376,
+      "productCode": "MGT01380",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2377,
+      "productCode": "MGT01381",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2378,
+      "productCode": "MGT01382",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2379,
+      "productCode": "MGT01386",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2382,
+      "productCode": "MGT01240",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2383,
+      "productCode": "MGT01241",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2385,
+      "productCode": "MGT01243",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2386,
+      "productCode": "MGT01244",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2388,
+      "productCode": "MGT01304",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2390,
+      "productCode": "MGT01329",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2392,
+      "productCode": "MGT00926",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2393,
+      "productCode": "MGT00928",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2394,
+      "productCode": "MGT01383",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2395,
+      "productCode": "MGT01384",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2396,
+      "productCode": "MGT01385",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2397,
+      "productCode": "MGT01391",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2398,
+      "productCode": "MGT01392",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2399,
+      "productCode": "MGT01393",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2400,
+      "productCode": "MGT01394",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2401,
+      "productCode": "MGT01395",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2402,
+      "productCode": "MGT01396",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2403,
+      "productCode": "MGT01413",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2415,
+      "productCode": "KHMG318",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2416,
+      "productCode": "KHMG320",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2417,
+      "productCode": "KHMG321",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2418,
+      "productCode": "KHMG322",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2419,
+      "productCode": "MGT01352",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2420,
+      "productCode": "MGT01353",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2421,
+      "productCode": "MGT01414",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2422,
+      "productCode": "MGT01415",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2423,
+      "productCode": "MGT01416",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2424,
+      "productCode": "MGT01417",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2425,
+      "productCode": "MGT01418",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2426,
+      "productCode": "MGT00921",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2427,
+      "productCode": "MGT00929",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2428,
+      "productCode": "MGT01313",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2429,
+      "productCode": "022 - QZ01101",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2430,
+      "productCode": "023 - QZ00603",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2431,
+      "productCode": "024 - QZ00303",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2432,
+      "productCode": "025 - QZ01202",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2433,
+      "productCode": "026 - QZ00701",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2434,
+      "productCode": "027 - QZ01401",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2435,
+      "productCode": "MGT01429",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2436,
+      "productCode": "MGT01436",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2437,
+      "productCode": "MGT01419",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2438,
+      "productCode": "MGT01420",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2439,
+      "productCode": "MGT01421",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2440,
+      "productCode": "MGT01422",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2441,
+      "productCode": "MGT01424",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2442,
+      "productCode": "MGT01435",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2443,
+      "productCode": "MGTS0027",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2444,
+      "productCode": "MGTS0028",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2457,
+      "productCode": "MGT01188",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2458,
+      "productCode": "MGT01430",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2459,
+      "productCode": "MGT01439",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2460,
+      "productCode": "MGT01440",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2461,
+      "productCode": "MGT01441",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2462,
+      "productCode": "MGT01442",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2463,
+      "productCode": "KHMG314",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2464,
+      "productCode": "KHMG325",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2465,
+      "productCode": "KHMG327",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2466,
+      "productCode": "KHMG328",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2467,
+      "productCode": "MGT01349",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2468,
+      "productCode": "MGT01359",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2470,
+      "productCode": "KHMG301",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2471,
+      "productCode": "KHMG306",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2472,
+      "productCode": "KHMG307",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2473,
+      "productCode": "MGT01423",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2474,
+      "productCode": "MGT01443",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2475,
+      "productCode": "MGT01444",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2476,
+      "productCode": "MGT01445",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2477,
+      "productCode": "MGT01446",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2478,
+      "productCode": "MGT01447",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2479,
+      "productCode": "MGTS0025",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2480,
+      "productCode": "MGT01253",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2481,
+      "productCode": "MGT01255",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2490,
+      "productCode": "MGT01389",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2491,
+      "productCode": "MGT01465",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2492,
+      "productCode": "MGT01466",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2493,
+      "productCode": "MGT01467",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2494,
+      "productCode": "MGT01453",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2495,
+      "productCode": "MGT01454",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2496,
+      "productCode": "MGT01455",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2497,
+      "productCode": "MGT01456",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2498,
+      "productCode": "MGT01457",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2499,
+      "productCode": "MGT01458",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2500,
+      "productCode": "KHMG316",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2501,
+      "productCode": "KHMG329",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2502,
+      "productCode": "KHMG333",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2503,
+      "productCode": "KHMG335",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2504,
+      "productCode": "MGT00931",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2505,
+      "productCode": "MGT00934",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2506,
+      "productCode": "MGT01459",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2507,
+      "productCode": "MGT01460",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2508,
+      "productCode": "MGT01461",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2509,
+      "productCode": "MGT01462",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2510,
+      "productCode": "MGT01463",
+      "status": "Pre-Order"
+    },
+    {
+      "productId": 2511,
+      "productCode": "MGT01464",
+      "status": "Pre-Order"
+    }
+  ]
+}
