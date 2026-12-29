@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "cutoff": "2026-12-29",
-  "checkedAt": "2026-12-29T18:02:53+00:00",
+  "checkedAt": "2026-12-29T18:05:33+00:00",
   "sources": [
     {
       "id": "katagawa-tl",
@@ -42,6 +42,13 @@
       "id": "tomica-toys-tlv",
       "name": "Tomica.toys · Tomica Limited Vintage release checklist",
       "url": "https://tomica.toys/series/tlv/checklist/",
+      "date": "2026-12-29",
+      "license": "Collector reference. Product identity and release dates only. No prose or images reproduced."
+    },
+    {
+      "id": "surugaya-cool",
+      "name": "Suruga-ya · Tomica Cool Drive product and release records",
+      "url": "https://www.suruga-ya.jp/",
       "date": "2026-12-29",
       "license": "Collector reference. Product identity and release dates only. No prose or images reproduced."
     }
@@ -12439,6 +12446,118 @@
         "aliases": [
           "Tomica Premium RS Lamborghini Countach LP500S"
         ]
+      },
+      {
+        "id": "tm-c-5ffd32af6059873a2a84",
+        "brandId": "tomica",
+        "name": "ニッサン GT-R(シルバー)",
+        "aliases": [
+          "Nissan GT-R (Silver)"
+        ]
+      },
+      {
+        "id": "tm-c-dd390f0aab8aa6d578b0",
+        "brandId": "tomica",
+        "name": "ニッサン ジューク(ブルー)",
+        "aliases": [
+          "Nissan Juke (Blue)"
+        ]
+      },
+      {
+        "id": "tm-c-87cb3151c92dd9bad187",
+        "brandId": "tomica",
+        "name": "ホンダ ジャズ(オレンジ)",
+        "aliases": [
+          "Honda Jazz (Orange)"
+        ]
+      },
+      {
+        "id": "tm-c-640229e10685dd6455c3",
+        "brandId": "tomica",
+        "name": "ホンダ ブリオ(グリーン)",
+        "aliases": [
+          "Honda Brio (Green)"
+        ]
+      },
+      {
+        "id": "tm-c-774e12b07b958237fbeb",
+        "brandId": "tomica",
+        "name": "トヨタ 86(レッド)",
+        "aliases": [
+          "Toyota 86 (Red)"
+        ]
+      },
+      {
+        "id": "tm-c-f73696211addc6b097b9",
+        "brandId": "tomica",
+        "name": "トヨタ アヴァンザ ヴェロッツ(ホワイト)",
+        "aliases": [
+          "Toyota Avanza Veloz (White)"
+        ]
+      },
+      {
+        "id": "tm-c-afc54ad3a321523c4807",
+        "brandId": "tomica",
+        "name": "ミツビシ ランサー エボX(レッド)",
+        "aliases": [
+          "Mitsubishi Lancer Evolution X (Red)"
+        ]
+      },
+      {
+        "id": "tm-c-897bd0643204d255ebe6",
+        "brandId": "tomica",
+        "name": "ミツビシ ミラージュ(イエロー)",
+        "aliases": [
+          "Mitsubishi Mirage (Yellow)"
+        ]
+      },
+      {
+        "id": "tm-c-10b489daa755640af9d7",
+        "brandId": "tomica",
+        "name": "マツダ CX-5(レッド)",
+        "aliases": [
+          "Mazda CX-5 (Red)"
+        ]
+      },
+      {
+        "id": "tm-c-21fa66354dea4155e009",
+        "brandId": "tomica",
+        "name": "スバル WRX STI(ブルー)",
+        "aliases": [
+          "Subaru WRX STI (Blue)"
+        ]
+      },
+      {
+        "id": "tm-c-f9abfd0b34fddd619722",
+        "brandId": "tomica",
+        "name": "ホンダ シビック Type R(ホワイト)",
+        "aliases": [
+          "Honda Civic Type R (White)"
+        ]
+      },
+      {
+        "id": "tm-c-c38c17d102d1be535040",
+        "brandId": "tomica",
+        "name": "フェアレディ Z NISMO(レッド)",
+        "aliases": [
+          "Nissan Fairlady Z NISMO (Red)"
+        ]
+      },
+      {
+        "id": "tm-c-31d4938907a5c6fcc55d",
+        "brandId": "tomica",
+        "name": "トヨタ FJ クルーザー(ホワイト)",
+        "aliases": [
+          "Toyota FJ Cruiser (White)"
+        ]
+      },
+      {
+        "id": "tm-c-442a41ecdd6ea56f6eb6",
+        "brandId": "tomica",
+        "name": "マツダ アテンザ(レッド)",
+        "aliases": [
+          "Mazda Atenza (Red)"
+        ]
       }
     ],
     "series": [
@@ -13721,6 +13840,22 @@
         "categoryId": "premium",
         "name": "Tomica Premium RS",
         "family": "tomica premium rs"
+      },
+      {
+        "id": "tomica-2016-15fc93994b72852094e6",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "name": "Tomica Cool Drive",
+        "family": "tomica cool drive"
+      },
+      {
+        "id": "tomica-2017-15fc93994b72852094e6",
+        "brandId": "tomica",
+        "year": 2017,
+        "categoryId": "international",
+        "name": "Tomica Cool Drive",
+        "family": "tomica cool drive"
       }
     ],
     "releases": [
@@ -68603,6 +68738,1302 @@
             "section": "プレミアム"
           }
         ]
+      },
+      {
+        "id": "tm-5c8bbfdbea6270b215d2",
+        "name": "ニッサン GT-R(シルバー)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD01",
+        "collectorNumber": "TCD01",
+        "seriesNumber": "TCD01",
+        "manNumber": "",
+        "color": "シルバー",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-5ffd32af6059873a2a84",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Nissan GT-R (Silver)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522431",
+            "section": "TCD01"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-3c39b8843545baf8335b",
+        "name": "ニッサン GT-R(レッド)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD02",
+        "collectorNumber": "TCD02",
+        "seriesNumber": "TCD02",
+        "manNumber": "",
+        "color": "レッド",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-5ffd32af6059873a2a84",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Nissan GT-R (Red)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522432",
+            "section": "TCD02"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-1722f6583c20fb45944a",
+        "name": "ニッサン GT-R(ブルー)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD03",
+        "collectorNumber": "TCD03",
+        "seriesNumber": "TCD03",
+        "manNumber": "",
+        "color": "ブルー",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-5ffd32af6059873a2a84",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Nissan GT-R (Blue)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522433",
+            "section": "TCD03"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-ba88f6ba7a6497adea28",
+        "name": "ニッサン ジューク(ブルー)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD04",
+        "collectorNumber": "TCD04",
+        "seriesNumber": "TCD04",
+        "manNumber": "",
+        "color": "ブルー",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-dd390f0aab8aa6d578b0",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Nissan Juke (Blue)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522434",
+            "section": "TCD04"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-cb009175f4b82d73a15b",
+        "name": "ニッサン ジューク(レッド)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD05",
+        "collectorNumber": "TCD05",
+        "seriesNumber": "TCD05",
+        "manNumber": "",
+        "color": "レッド",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-dd390f0aab8aa6d578b0",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Nissan Juke (Red)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522435",
+            "section": "TCD05"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-c7eaf07812babccc1a2a",
+        "name": "ホンダ ジャズ(オレンジ)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD06",
+        "collectorNumber": "TCD06",
+        "seriesNumber": "TCD06",
+        "manNumber": "",
+        "color": "オレンジ",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-87cb3151c92dd9bad187",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Honda Jazz (Orange)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522436",
+            "section": "TCD06"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-577ce8c16bb7172928ea",
+        "name": "ホンダ ジャズ(ブルー)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD07",
+        "collectorNumber": "TCD07",
+        "seriesNumber": "TCD07",
+        "manNumber": "",
+        "color": "ブルー",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-87cb3151c92dd9bad187",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Honda Jazz (Blue)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522437",
+            "section": "TCD07"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-659d7b13ec928ea24e84",
+        "name": "ホンダ ジャズ(ホワイト)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD08",
+        "collectorNumber": "TCD08",
+        "seriesNumber": "TCD08",
+        "manNumber": "",
+        "color": "ホワイト",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-87cb3151c92dd9bad187",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Honda Jazz (White)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522438",
+            "section": "TCD08"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-8940032821c7af26906c",
+        "name": "ホンダ ブリオ(グリーン)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD09",
+        "collectorNumber": "TCD09",
+        "seriesNumber": "TCD09",
+        "manNumber": "",
+        "color": "グリーン",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-640229e10685dd6455c3",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Honda Brio (Green)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522439",
+            "section": "TCD09"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-434370c6ff437ad532d6",
+        "name": "Honda BRIO(ホワイト)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD10",
+        "collectorNumber": "TCD10",
+        "seriesNumber": "TCD10",
+        "manNumber": "",
+        "color": "ホワイト",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-640229e10685dd6455c3",
+        "scale": "1:61",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Honda Brio (White)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522440",
+            "section": "TCD10"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-00a9b1de3ce8216b5fd4",
+        "name": "トヨタ 86(レッド)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD11",
+        "collectorNumber": "TCD11",
+        "seriesNumber": "TCD11",
+        "manNumber": "",
+        "color": "レッド",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-774e12b07b958237fbeb",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Toyota 86 (Red)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522441",
+            "section": "TCD11"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-eb27f1eafadd25b55e8e",
+        "name": "トヨタ 86(オレンジ)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD12",
+        "collectorNumber": "TCD12",
+        "seriesNumber": "TCD12",
+        "manNumber": "",
+        "color": "オレンジ",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-774e12b07b958237fbeb",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Toyota 86 (Orange)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522442",
+            "section": "TCD12"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-67bc680f1183c62761ce",
+        "name": "トヨタ アヴァンザ ヴェロッツ(ホワイト)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD13",
+        "collectorNumber": "TCD13",
+        "seriesNumber": "TCD13",
+        "manNumber": "",
+        "color": "ホワイト",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-f73696211addc6b097b9",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Toyota Avanza Veloz (White)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522443",
+            "section": "TCD13"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-ba7e9f6265550fc09e0b",
+        "name": "トヨタ アヴァンザ ヴェロッツ(ブラック)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD14",
+        "collectorNumber": "TCD14",
+        "seriesNumber": "TCD14",
+        "manNumber": "",
+        "color": "ブラック",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-f73696211addc6b097b9",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Toyota Avanza Veloz (Black)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522444",
+            "section": "TCD14"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-8af7dd4024d1ed6db892",
+        "name": "ミツビシ ランサー エボX(レッド)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD15",
+        "collectorNumber": "TCD15",
+        "seriesNumber": "TCD15",
+        "manNumber": "",
+        "color": "レッド",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-afc54ad3a321523c4807",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Mitsubishi Lancer Evolution X (Red)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522445",
+            "section": "TCD15"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-a1a9c1ea60f103476bf4",
+        "name": "ミツビシ ランサー エボX(ブルー)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD16",
+        "collectorNumber": "TCD16",
+        "seriesNumber": "TCD16",
+        "manNumber": "",
+        "color": "ブルー",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-afc54ad3a321523c4807",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Mitsubishi Lancer Evolution X (Blue)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522446",
+            "section": "TCD16"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-d1815bda53832d8a184b",
+        "name": "ミツビシ ランサー エボX(ブラック)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD17",
+        "collectorNumber": "TCD17",
+        "seriesNumber": "TCD17",
+        "manNumber": "",
+        "color": "ブラック",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-afc54ad3a321523c4807",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Mitsubishi Lancer Evolution X (Black)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522447",
+            "section": "TCD17"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-54e2c543c76b98755bef",
+        "name": "ミツビシ ミラージュ(イエロー)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD18",
+        "collectorNumber": "TCD18",
+        "seriesNumber": "TCD18",
+        "manNumber": "",
+        "color": "イエロー",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-897bd0643204d255ebe6",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Mitsubishi Mirage (Yellow)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522448",
+            "section": "TCD18"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-fe7c7e95d56e61f417a7",
+        "name": "ミツビシ ミラージュ(ブルー)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD19",
+        "collectorNumber": "TCD19",
+        "seriesNumber": "TCD19",
+        "manNumber": "",
+        "color": "ブルー",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-897bd0643204d255ebe6",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Mitsubishi Mirage (Blue)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522449",
+            "section": "TCD19"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-1027ba3a0d6bf90d551a",
+        "name": "マツダ CX-5(レッド)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD20",
+        "collectorNumber": "TCD20",
+        "seriesNumber": "TCD20",
+        "manNumber": "",
+        "color": "レッド",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-10b489daa755640af9d7",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Mazda CX-5 (Red)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522450",
+            "section": "TCD20"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-cea7d47d2a1dfd1aed27",
+        "name": "マツダ CX-5(ホワイト)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD21",
+        "collectorNumber": "TCD21",
+        "seriesNumber": "TCD21",
+        "manNumber": "",
+        "color": "ホワイト",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-10b489daa755640af9d7",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Mazda CX-5 (White)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522451",
+            "section": "TCD21"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-3d3873a8ffb9dd07aaac",
+        "name": "スバル WRX STI(ブルー)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD22",
+        "collectorNumber": "TCD22",
+        "seriesNumber": "TCD22",
+        "manNumber": "",
+        "color": "ブルー",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-21fa66354dea4155e009",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Subaru WRX STI (Blue)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522452",
+            "section": "TCD22"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-20d18c977679c66906a4",
+        "name": "スバル WRX STI(レッド)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD23",
+        "collectorNumber": "TCD23",
+        "seriesNumber": "TCD23",
+        "manNumber": "",
+        "color": "レッド",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-21fa66354dea4155e009",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Subaru WRX STI (Red)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522453",
+            "section": "TCD23"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-48a78336642e98bb9cea",
+        "name": "スバル WRX STI(シルバー)",
+        "brandId": "tomica",
+        "year": 2016,
+        "categoryId": "international",
+        "productCode": "TCD24",
+        "collectorNumber": "TCD24",
+        "seriesNumber": "TCD24",
+        "manNumber": "",
+        "color": "シルバー",
+        "variant": "",
+        "seriesId": "tomica-2016-15fc93994b72852094e6",
+        "castingId": "tm-c-21fa66354dea4155e009",
+        "scale": "",
+        "releaseDate": "2016-04-02",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Subaru WRX STI (Silver)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770522454",
+            "section": "TCD24"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-95cb6b2b73e34a3623d7",
+        "name": "ホンダ シビック Type R(ホワイト)",
+        "brandId": "tomica",
+        "year": 2017,
+        "categoryId": "international",
+        "productCode": "TCD25",
+        "collectorNumber": "TCD25",
+        "seriesNumber": "TCD25",
+        "manNumber": "",
+        "color": "ホワイト",
+        "variant": "",
+        "seriesId": "tomica-2017-15fc93994b72852094e6",
+        "castingId": "tm-c-f9abfd0b34fddd619722",
+        "scale": "",
+        "releaseDate": "2017-04-01",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Honda Civic Type R (White)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770525184",
+            "section": "TCD25"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-5b21d7299a163c1b2698",
+        "name": "ホンダ シビック Type R(ブラック)",
+        "brandId": "tomica",
+        "year": 2017,
+        "categoryId": "international",
+        "productCode": "TCD26",
+        "collectorNumber": "TCD26",
+        "seriesNumber": "TCD26",
+        "manNumber": "",
+        "color": "ブラック",
+        "variant": "",
+        "seriesId": "tomica-2017-15fc93994b72852094e6",
+        "castingId": "tm-c-f9abfd0b34fddd619722",
+        "scale": "",
+        "releaseDate": "2017-04-01",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Honda Civic Type R (Black)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770525185",
+            "section": "TCD26"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-d9d778696503edd90927",
+        "name": "フェアレディ Z NISMO(レッド)",
+        "brandId": "tomica",
+        "year": 2017,
+        "categoryId": "international",
+        "productCode": "TCD27",
+        "collectorNumber": "TCD27",
+        "seriesNumber": "TCD27",
+        "manNumber": "",
+        "color": "レッド",
+        "variant": "",
+        "seriesId": "tomica-2017-15fc93994b72852094e6",
+        "castingId": "tm-c-c38c17d102d1be535040",
+        "scale": "",
+        "releaseDate": "2017-04-01",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Nissan Fairlady Z NISMO (Red)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770525186",
+            "section": "TCD27"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-7d90d2133b57d0c952ec",
+        "name": "フェアレディ Z NISMO(ブラック)",
+        "brandId": "tomica",
+        "year": 2017,
+        "categoryId": "international",
+        "productCode": "TCD28",
+        "collectorNumber": "TCD28",
+        "seriesNumber": "TCD28",
+        "manNumber": "",
+        "color": "ブラック",
+        "variant": "",
+        "seriesId": "tomica-2017-15fc93994b72852094e6",
+        "castingId": "tm-c-c38c17d102d1be535040",
+        "scale": "",
+        "releaseDate": "2017-04-01",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Nissan Fairlady Z NISMO (Black)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770525187",
+            "section": "TCD28"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-93686784554148895b71",
+        "name": "フェアレディ Z NISMO(ホワイト)",
+        "brandId": "tomica",
+        "year": 2017,
+        "categoryId": "international",
+        "productCode": "TCD29",
+        "collectorNumber": "TCD29",
+        "seriesNumber": "TCD29",
+        "manNumber": "",
+        "color": "ホワイト",
+        "variant": "",
+        "seriesId": "tomica-2017-15fc93994b72852094e6",
+        "castingId": "tm-c-c38c17d102d1be535040",
+        "scale": "",
+        "releaseDate": "2017-04-01",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Nissan Fairlady Z NISMO (White)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770525188",
+            "section": "TCD29"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-7181e71f3f2a0841e070",
+        "name": "フェアレディ Z NISMO(シルバー)",
+        "brandId": "tomica",
+        "year": 2017,
+        "categoryId": "international",
+        "productCode": "TCD30",
+        "collectorNumber": "TCD30",
+        "seriesNumber": "TCD30",
+        "manNumber": "",
+        "color": "シルバー",
+        "variant": "",
+        "seriesId": "tomica-2017-15fc93994b72852094e6",
+        "castingId": "tm-c-c38c17d102d1be535040",
+        "scale": "",
+        "releaseDate": "2017-04-01",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Nissan Fairlady Z NISMO (Silver)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770525189",
+            "section": "TCD30"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-5401c7b16901a8f321ae",
+        "name": "トヨタ FJ クルーザー(ホワイト)",
+        "brandId": "tomica",
+        "year": 2017,
+        "categoryId": "international",
+        "productCode": "TCD31",
+        "collectorNumber": "TCD31",
+        "seriesNumber": "TCD31",
+        "manNumber": "",
+        "color": "ホワイト",
+        "variant": "",
+        "seriesId": "tomica-2017-15fc93994b72852094e6",
+        "castingId": "tm-c-31d4938907a5c6fcc55d",
+        "scale": "",
+        "releaseDate": "2017-04-01",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Toyota FJ Cruiser (White)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770525190",
+            "section": "TCD31"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-02aaf41af6dc8da843df",
+        "name": "トヨタ FJ クルーザー(イエロー)",
+        "brandId": "tomica",
+        "year": 2017,
+        "categoryId": "international",
+        "productCode": "TCD32",
+        "collectorNumber": "TCD32",
+        "seriesNumber": "TCD32",
+        "manNumber": "",
+        "color": "イエロー",
+        "variant": "",
+        "seriesId": "tomica-2017-15fc93994b72852094e6",
+        "castingId": "tm-c-31d4938907a5c6fcc55d",
+        "scale": "",
+        "releaseDate": "2017-04-01",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Toyota FJ Cruiser (Yellow)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770525191",
+            "section": "TCD32"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-51b596f511d37fe40c7d",
+        "name": "トヨタ FJ クルーザー(ブルー)",
+        "brandId": "tomica",
+        "year": 2017,
+        "categoryId": "international",
+        "productCode": "TCD33",
+        "collectorNumber": "TCD33",
+        "seriesNumber": "TCD33",
+        "manNumber": "",
+        "color": "ブルー",
+        "variant": "",
+        "seriesId": "tomica-2017-15fc93994b72852094e6",
+        "castingId": "tm-c-31d4938907a5c6fcc55d",
+        "scale": "",
+        "releaseDate": "2017-04-01",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Toyota FJ Cruiser (Blue)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770525192",
+            "section": "TCD33"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-7ea6bb20f7dee995b32c",
+        "name": "マツダ アテンザ(レッド)",
+        "brandId": "tomica",
+        "year": 2017,
+        "categoryId": "international",
+        "productCode": "TCD34",
+        "collectorNumber": "TCD34",
+        "seriesNumber": "TCD34",
+        "manNumber": "",
+        "color": "レッド",
+        "variant": "",
+        "seriesId": "tomica-2017-15fc93994b72852094e6",
+        "castingId": "tm-c-442a41ecdd6ea56f6eb6",
+        "scale": "",
+        "releaseDate": "2017-04-01",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Mazda Atenza (Red)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770525193",
+            "section": "TCD34"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-e444fe8dbb3986914f33",
+        "name": "マツダ アテンザ(ブルーグレー)",
+        "brandId": "tomica",
+        "year": 2017,
+        "categoryId": "international",
+        "productCode": "TCD35",
+        "collectorNumber": "TCD35",
+        "seriesNumber": "TCD35",
+        "manNumber": "",
+        "color": "ブルーグレー",
+        "variant": "",
+        "seriesId": "tomica-2017-15fc93994b72852094e6",
+        "castingId": "tm-c-442a41ecdd6ea56f6eb6",
+        "scale": "",
+        "releaseDate": "2017-04-01",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Mazda Atenza (Blue-Gray)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770525194",
+            "section": "TCD35"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
+      },
+      {
+        "id": "tm-f8d1d4a80086be500b10",
+        "name": "マツダ アテンザ(ダークブルー)",
+        "brandId": "tomica",
+        "year": 2017,
+        "categoryId": "international",
+        "productCode": "TCD36",
+        "collectorNumber": "TCD36",
+        "seriesNumber": "TCD36",
+        "manNumber": "",
+        "color": "ダークブルー",
+        "variant": "",
+        "seriesId": "tomica-2017-15fc93994b72852094e6",
+        "castingId": "tm-c-442a41ecdd6ea56f6eb6",
+        "scale": "",
+        "releaseDate": "2017-04-01",
+        "tags": [
+          "Collector reference"
+        ],
+        "aliases": [
+          "Mazda Atenza (Dark Blue)"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "surugaya-cool",
+            "url": "https://www.suruga-ya.jp/product/detail/770525195",
+            "section": "TCD36"
+          },
+          {
+            "sourceId": "carlove-tomica",
+            "url": "https://sakuyaminicarjp.crayonsite.com/p/2/",
+            "section": "TOMICA COOL DRIVE"
+          }
+        ]
       }
     ],
     "identifiers": [
@@ -70832,7 +72263,43 @@
     "tm-e93567b252b89cc9f783",
     "tm-d7bf75672214005fb0a6",
     "tm-0d5ae422de6d09d31fb8",
-    "tm-3e2be31672a2bd3cf917"
+    "tm-3e2be31672a2bd3cf917",
+    "tm-5c8bbfdbea6270b215d2",
+    "tm-3c39b8843545baf8335b",
+    "tm-1722f6583c20fb45944a",
+    "tm-ba88f6ba7a6497adea28",
+    "tm-cb009175f4b82d73a15b",
+    "tm-c7eaf07812babccc1a2a",
+    "tm-577ce8c16bb7172928ea",
+    "tm-659d7b13ec928ea24e84",
+    "tm-8940032821c7af26906c",
+    "tm-434370c6ff437ad532d6",
+    "tm-00a9b1de3ce8216b5fd4",
+    "tm-eb27f1eafadd25b55e8e",
+    "tm-67bc680f1183c62761ce",
+    "tm-ba7e9f6265550fc09e0b",
+    "tm-8af7dd4024d1ed6db892",
+    "tm-a1a9c1ea60f103476bf4",
+    "tm-d1815bda53832d8a184b",
+    "tm-54e2c543c76b98755bef",
+    "tm-fe7c7e95d56e61f417a7",
+    "tm-1027ba3a0d6bf90d551a",
+    "tm-cea7d47d2a1dfd1aed27",
+    "tm-3d3873a8ffb9dd07aaac",
+    "tm-20d18c977679c66906a4",
+    "tm-48a78336642e98bb9cea",
+    "tm-95cb6b2b73e34a3623d7",
+    "tm-5b21d7299a163c1b2698",
+    "tm-d9d778696503edd90927",
+    "tm-7d90d2133b57d0c952ec",
+    "tm-93686784554148895b71",
+    "tm-7181e71f3f2a0841e070",
+    "tm-5401c7b16901a8f321ae",
+    "tm-02aaf41af6dc8da843df",
+    "tm-51b596f511d37fe40c7d",
+    "tm-7ea6bb20f7dee995b32c",
+    "tm-e444fe8dbb3986914f33",
+    "tm-f8d1d4a80086be500b10"
   ],
   "images": {
     "tm-50aa066ae59739770234": {
@@ -92759,6 +94226,438 @@
       "jan": "",
       "visualReview": "unavailable",
       "row": 89
+    },
+    "tm-5c8bbfdbea6270b215d2": {
+      "brandId": "tomica",
+      "name": "ニッサン GT-R(シルバー)",
+      "originalName": "ニッサン GT-R(シルバー)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522431",
+      "sourcePageSha256": "0c2472b7240138eba1c8fc340e635e784d02bcecbde6cf30541e6936e631be09",
+      "dateEvidence": "Retailer release date · TCD01 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-3c39b8843545baf8335b": {
+      "brandId": "tomica",
+      "name": "ニッサン GT-R(レッド)",
+      "originalName": "ニッサン GT-R(レッド)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522432",
+      "sourcePageSha256": "d9b0d643605a780cd8c8bc7f5d39db43ff8caa90a12c9c37de524814b21361ce",
+      "dateEvidence": "Retailer release date · TCD02 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-1722f6583c20fb45944a": {
+      "brandId": "tomica",
+      "name": "ニッサン GT-R(ブルー)",
+      "originalName": "ニッサン GT-R(ブルー)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522433",
+      "sourcePageSha256": "f063c6d7b5511e62a2887e7f7e4b5eb97b9d111f5183ef55ed444e89f081f638",
+      "dateEvidence": "Retailer release date · TCD03 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-ba88f6ba7a6497adea28": {
+      "brandId": "tomica",
+      "name": "ニッサン ジューク(ブルー)",
+      "originalName": "ニッサン ジューク(ブルー)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522434",
+      "sourcePageSha256": "0a8278d9dd63d5fd3df5a5f7ce5cede9d89d842dde7559f00a0dbfec28d88e42",
+      "dateEvidence": "Retailer release date · TCD04 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-cb009175f4b82d73a15b": {
+      "brandId": "tomica",
+      "name": "ニッサン ジューク(レッド)",
+      "originalName": "ニッサン ジューク(レッド)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522435",
+      "sourcePageSha256": "e6c508aa295179a1b050e0a494a3e2348e8f8122c11e86b615f33b792d214f9a",
+      "dateEvidence": "Retailer release date · TCD05 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-c7eaf07812babccc1a2a": {
+      "brandId": "tomica",
+      "name": "ホンダ ジャズ(オレンジ)",
+      "originalName": "ホンダ ジャズ(オレンジ)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522436",
+      "sourcePageSha256": "895135320b1dbf37401b5e00dd74ab83303e25e57ce36ee3d521bf084e0ab056",
+      "dateEvidence": "Retailer release date · TCD06 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-577ce8c16bb7172928ea": {
+      "brandId": "tomica",
+      "name": "ホンダ ジャズ(ブルー)",
+      "originalName": "ホンダ ジャズ(ブルー)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522437",
+      "sourcePageSha256": "b2d3cd00db661faabd9d80a7162a41595021fda033eb785679a6690b8f55c587",
+      "dateEvidence": "Retailer release date · TCD07 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-659d7b13ec928ea24e84": {
+      "brandId": "tomica",
+      "name": "ホンダ ジャズ(ホワイト)",
+      "originalName": "ホンダ ジャズ(ホワイト)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522438",
+      "sourcePageSha256": "b614832e0308397c3d9346ad0c7754dbcc0973a6d9dee214877ebeff9e8b0d89",
+      "dateEvidence": "Retailer release date · TCD08 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-8940032821c7af26906c": {
+      "brandId": "tomica",
+      "name": "ホンダ ブリオ(グリーン)",
+      "originalName": "ホンダ ブリオ(グリーン)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522439",
+      "sourcePageSha256": "92655995187577eeb11f14145bcaa05463fc1b1be950f5c92c49631860ebe890",
+      "dateEvidence": "Retailer release date · TCD09 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-434370c6ff437ad532d6": {
+      "brandId": "tomica",
+      "name": "Honda BRIO(ホワイト)",
+      "originalName": "Honda BRIO(ホワイト)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522440",
+      "sourcePageSha256": "fbee151ef7d22f11beedd8c44fc2ff71efcbbf7895d5348f1380c5454db3e3c4",
+      "dateEvidence": "Retailer release date · TCD10 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-00a9b1de3ce8216b5fd4": {
+      "brandId": "tomica",
+      "name": "トヨタ 86(レッド)",
+      "originalName": "トヨタ 86(レッド)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522441",
+      "sourcePageSha256": "e63fcb012118f8fe7164b17f1f027f745d2fb0c7e31fd2b8736ecaccd8c175e4",
+      "dateEvidence": "Retailer release date · TCD11 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-eb27f1eafadd25b55e8e": {
+      "brandId": "tomica",
+      "name": "トヨタ 86(オレンジ)",
+      "originalName": "トヨタ 86(オレンジ)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522442",
+      "sourcePageSha256": "1e76f52a354058374b82391f3ef52551e636f187c3bf573dbb0d019dd47b9606",
+      "dateEvidence": "Retailer release date · TCD12 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-67bc680f1183c62761ce": {
+      "brandId": "tomica",
+      "name": "トヨタ アヴァンザ ヴェロッツ(ホワイト)",
+      "originalName": "トヨタ アヴァンザ ヴェロッツ(ホワイト)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522443",
+      "sourcePageSha256": "f4acd5a769718a1cc7855b899b6ffe68da5bb7ae2586ce88adeca4314238da27",
+      "dateEvidence": "Retailer release date · TCD13 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-ba7e9f6265550fc09e0b": {
+      "brandId": "tomica",
+      "name": "トヨタ アヴァンザ ヴェロッツ(ブラック)",
+      "originalName": "トヨタ アヴァンザ ヴェロッツ(ブラック)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522444",
+      "sourcePageSha256": "61691b5797a803d7dd62b78be9f5df5a44d4f78d30604c41e03fa737577dbcd1",
+      "dateEvidence": "Retailer release date · TCD14 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-8af7dd4024d1ed6db892": {
+      "brandId": "tomica",
+      "name": "ミツビシ ランサー エボX(レッド)",
+      "originalName": "ミツビシ ランサー エボX(レッド)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522445",
+      "sourcePageSha256": "4cbfdaa6401f592e228acd4ea3e327a8869c3c6b20031ce1af5fb02c0cd3d4eb",
+      "dateEvidence": "Retailer release date · TCD15 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-a1a9c1ea60f103476bf4": {
+      "brandId": "tomica",
+      "name": "ミツビシ ランサー エボX(ブルー)",
+      "originalName": "ミツビシ ランサー エボX(ブルー)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522446",
+      "sourcePageSha256": "443cf0e70e67445e8c6d2795440f2bfaa86cb6755ea1e655922fdcdf7ec6f0b9",
+      "dateEvidence": "Retailer release date · TCD16 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-d1815bda53832d8a184b": {
+      "brandId": "tomica",
+      "name": "ミツビシ ランサー エボX(ブラック)",
+      "originalName": "ミツビシ ランサー エボX(ブラック)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522447",
+      "sourcePageSha256": "433691db31fe885548582656f1e6a86fef8378850aa310387312032353230f9e",
+      "dateEvidence": "Retailer release date · TCD17 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-54e2c543c76b98755bef": {
+      "brandId": "tomica",
+      "name": "ミツビシ ミラージュ(イエロー)",
+      "originalName": "ミツビシ ミラージュ(イエロー)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522448",
+      "sourcePageSha256": "e69a94c025213c13914aa64f06ab0fc92daf0758ca252f70445af301beaba47d",
+      "dateEvidence": "Retailer release date · TCD18 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-fe7c7e95d56e61f417a7": {
+      "brandId": "tomica",
+      "name": "ミツビシ ミラージュ(ブルー)",
+      "originalName": "ミツビシ ミラージュ(ブルー)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522449",
+      "sourcePageSha256": "82848efcde6b5c49b9f376b15428bfb99bb6c8ca5db2625a75ec36fd42798569",
+      "dateEvidence": "Retailer release date · TCD19 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-1027ba3a0d6bf90d551a": {
+      "brandId": "tomica",
+      "name": "マツダ CX-5(レッド)",
+      "originalName": "マツダ CX-5(レッド)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522450",
+      "sourcePageSha256": "dde62a72869697738832b6ecfeb754dc279eab83ff28a8882189d1daf69c9d09",
+      "dateEvidence": "Retailer release date · TCD20 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-cea7d47d2a1dfd1aed27": {
+      "brandId": "tomica",
+      "name": "マツダ CX-5(ホワイト)",
+      "originalName": "マツダ CX-5(ホワイト)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522451",
+      "sourcePageSha256": "1390cc1e13715f7b11b014d98bd09ae2d88c67d485ecbe3fd0466207f20b844e",
+      "dateEvidence": "Retailer release date · TCD21 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-3d3873a8ffb9dd07aaac": {
+      "brandId": "tomica",
+      "name": "スバル WRX STI(ブルー)",
+      "originalName": "スバル WRX STI(ブルー)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522452",
+      "sourcePageSha256": "7c40e3ab2a0d72cd7ae32f506ccd6489fbe520b13be2600944684f5eb76ccfde",
+      "dateEvidence": "Retailer release date · TCD22 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-20d18c977679c66906a4": {
+      "brandId": "tomica",
+      "name": "スバル WRX STI(レッド)",
+      "originalName": "スバル WRX STI(レッド)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522453",
+      "sourcePageSha256": "457dac43d048f6613bb5811642bf9c10e63d7b8ba8815c32c7873f51f86f74bd",
+      "dateEvidence": "Retailer release date · TCD23 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-48a78336642e98bb9cea": {
+      "brandId": "tomica",
+      "name": "スバル WRX STI(シルバー)",
+      "originalName": "スバル WRX STI(シルバー)",
+      "year": 2016,
+      "releaseDate": "2016-04-02",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770522454",
+      "sourcePageSha256": "f0df6719fa5c19b14ce0674cc42695fc100f41d205f3c01e469f5b7b7933cc99",
+      "dateEvidence": "Retailer release date · TCD24 · 2016-04-02",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-95cb6b2b73e34a3623d7": {
+      "brandId": "tomica",
+      "name": "ホンダ シビック Type R(ホワイト)",
+      "originalName": "ホンダ シビック Type R(ホワイト)",
+      "year": 2017,
+      "releaseDate": "2017-04-01",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770525184",
+      "sourcePageSha256": "5bec06ce1c1bc6f230f60ebf2fa973f63d9741ed6e0ab590521185de6aa4f71c",
+      "dateEvidence": "Retailer release date · TCD25 · 2017-04-01",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-5b21d7299a163c1b2698": {
+      "brandId": "tomica",
+      "name": "ホンダ シビック Type R(ブラック)",
+      "originalName": "ホンダ シビック Type R(ブラック)",
+      "year": 2017,
+      "releaseDate": "2017-04-01",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770525185",
+      "sourcePageSha256": "fc5d550bb6d55ce2a7955df09f58eda972a8c0c250499ff8047ea80463808373",
+      "dateEvidence": "Retailer release date · TCD26 · 2017-04-01",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-d9d778696503edd90927": {
+      "brandId": "tomica",
+      "name": "フェアレディ Z NISMO(レッド)",
+      "originalName": "フェアレディ Z NISMO(レッド)",
+      "year": 2017,
+      "releaseDate": "2017-04-01",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770525186",
+      "sourcePageSha256": "ffba209c0b1332fda58fb5067ae729c796311dfd58f15fb293863da469bf52cc",
+      "dateEvidence": "Retailer release date · TCD27 · 2017-04-01",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-7d90d2133b57d0c952ec": {
+      "brandId": "tomica",
+      "name": "フェアレディ Z NISMO(ブラック)",
+      "originalName": "フェアレディ Z NISMO(ブラック)",
+      "year": 2017,
+      "releaseDate": "2017-04-01",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770525187",
+      "sourcePageSha256": "9a5482129e47e3fc82aef29118a4681c77c128c6555a44651a297aa666105197",
+      "dateEvidence": "Retailer release date · TCD28 · 2017-04-01",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-93686784554148895b71": {
+      "brandId": "tomica",
+      "name": "フェアレディ Z NISMO(ホワイト)",
+      "originalName": "フェアレディ Z NISMO(ホワイト)",
+      "year": 2017,
+      "releaseDate": "2017-04-01",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770525188",
+      "sourcePageSha256": "d05254b88f52e38cba223ed523e9a69d078931ce096c38cf9b6ad178487d0412",
+      "dateEvidence": "Retailer release date · TCD29 · 2017-04-01",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-7181e71f3f2a0841e070": {
+      "brandId": "tomica",
+      "name": "フェアレディ Z NISMO(シルバー)",
+      "originalName": "フェアレディ Z NISMO(シルバー)",
+      "year": 2017,
+      "releaseDate": "2017-04-01",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770525189",
+      "sourcePageSha256": "b18b4a82dd315f4bb5a68234d3eee2928adc40c1c0eaccc82768c681fc4bf779",
+      "dateEvidence": "Retailer release date · TCD30 · 2017-04-01",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-5401c7b16901a8f321ae": {
+      "brandId": "tomica",
+      "name": "トヨタ FJ クルーザー(ホワイト)",
+      "originalName": "トヨタ FJ クルーザー(ホワイト)",
+      "year": 2017,
+      "releaseDate": "2017-04-01",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770525190",
+      "sourcePageSha256": "58094849df12b8dbc61fd1d543d55efdd18a2787c3b66f3260de2f12a17898ef",
+      "dateEvidence": "Retailer release date · TCD31 · 2017-04-01",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-02aaf41af6dc8da843df": {
+      "brandId": "tomica",
+      "name": "トヨタ FJ クルーザー(イエロー)",
+      "originalName": "トヨタ FJ クルーザー(イエロー)",
+      "year": 2017,
+      "releaseDate": "2017-04-01",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770525191",
+      "sourcePageSha256": "407f33ddda768f553781b9c4a403572057e08258710370e34a1b3f7de5ef313a",
+      "dateEvidence": "Retailer release date · TCD32 · 2017-04-01",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-51b596f511d37fe40c7d": {
+      "brandId": "tomica",
+      "name": "トヨタ FJ クルーザー(ブルー)",
+      "originalName": "トヨタ FJ クルーザー(ブルー)",
+      "year": 2017,
+      "releaseDate": "2017-04-01",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770525192",
+      "sourcePageSha256": "194ab431afc1b7e7079c727b284d9fe2fb105d838ee1bbdfacb3a85acd7ebf42",
+      "dateEvidence": "Retailer release date · TCD33 · 2017-04-01",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-7ea6bb20f7dee995b32c": {
+      "brandId": "tomica",
+      "name": "マツダ アテンザ(レッド)",
+      "originalName": "マツダ アテンザ(レッド)",
+      "year": 2017,
+      "releaseDate": "2017-04-01",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770525193",
+      "sourcePageSha256": "c30323c10c126c7c63e4b3c90fcea8e8ad6eba53b72d6799f72829e3d45f08ff",
+      "dateEvidence": "Retailer release date · TCD34 · 2017-04-01",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-e444fe8dbb3986914f33": {
+      "brandId": "tomica",
+      "name": "マツダ アテンザ(ブルーグレー)",
+      "originalName": "マツダ アテンザ(ブルーグレー)",
+      "year": 2017,
+      "releaseDate": "2017-04-01",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770525194",
+      "sourcePageSha256": "0d895fa22a64736e3215a7c85047a6aa238dd08cb774d1cd522284100406ee47",
+      "dateEvidence": "Retailer release date · TCD35 · 2017-04-01",
+      "jan": "",
+      "visualReview": "unavailable"
+    },
+    "tm-f8d1d4a80086be500b10": {
+      "brandId": "tomica",
+      "name": "マツダ アテンザ(ダークブルー)",
+      "originalName": "マツダ アテンザ(ダークブルー)",
+      "year": 2017,
+      "releaseDate": "2017-04-01",
+      "sourceUrl": "https://www.suruga-ya.jp/product/detail/770525195",
+      "sourcePageSha256": "444fb16cdebb4c3ff84c27768d6ebd5edda01df9adf9b71678db7bf2d6c1c793",
+      "dateEvidence": "Retailer release date · TCD36 · 2017-04-01",
+      "jan": "",
+      "visualReview": "unavailable"
     }
   },
   "verifiedAssets": {
@@ -92769,7 +94668,7 @@
       "contentType": "image/webp",
       "sha256": "88483d5f9a80fdfb855cfd0d14244b6b9f469acebf040f73950c23b0c496442c",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_058_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_088_01.webp": {
@@ -92779,7 +94678,7 @@
       "contentType": "image/webp",
       "sha256": "772b04574189b219ed96152b20a58cf6e1155c1e3758ae7d10e9c4c4646832a3",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_088_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_135_01.webp": {
@@ -92789,7 +94688,7 @@
       "contentType": "image/webp",
       "sha256": "e457c342f5a260d16a4470dfbf9cb152b093cb0f1a93716d97eb799cc4ccaf32",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_135_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_world_longbridge_01.webp": {
@@ -92799,7 +94698,7 @@
       "contentType": "image/webp",
       "sha256": "44ab495560d5f55d0af621db8c376adc849c132b0e4c2496aa6f74c81a73d704",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_world_longbridge_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_world_longtunnel_01.webp": {
@@ -92809,7 +94708,7 @@
       "contentType": "image/webp",
       "sha256": "79844f985deb3dd283915c6cb571e422440bd514e078e67824799ced02258c1e",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_world_longtunnel_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_world_parkingtray10_01.webp": {
@@ -92819,7 +94718,7 @@
       "contentType": "image/webp",
       "sha256": "d11c3cceecace9c04267b9f07db5b1a5472798e31840cb75790c826af5646eb0",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_world_parkingtray10_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_dream_sushi_sanrio_02.webp": {
@@ -92829,7 +94728,7 @@
       "contentType": "image/webp",
       "sha256": "01d6ccc36574bb8f50636e8c0220e401b02af73ee20a104af1557a0085f580cc",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_dream_sushi_sanrio_02.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tp_35_mazda_rx8_01.webp": {
@@ -92839,7 +94738,7 @@
       "contentType": "image/webp",
       "sha256": "487b722d1e09259fbc2b77e54ee3efd6c18c655d106389814981ae068964cc4d",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tp_35_mazda_rx8_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tcw_bl26_spoon_honda_civic_typer_01.webp": {
@@ -92849,7 +94748,7 @@
       "contentType": "image/webp",
       "sha256": "139fb140b383af63c21b7c2d5ef566d5245e000717734079355160e4a402cbc5",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tcw_bl26_spoon_honda_civic_typer_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tcw_wh26_spoon_honda_civic_typer_01.webp": {
@@ -92859,7 +94758,7 @@
       "contentType": "image/webp",
       "sha256": "1fa255c5dfd9c4b26afd28d5265dc18988fe316049ba9831d7cc3d79426c31c7",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tcw_wh26_spoon_honda_civic_typer_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tcw_gn26_nissan_flz_01.webp": {
@@ -92869,7 +94768,7 @@
       "contentType": "image/webp",
       "sha256": "0957de589e8817ad7884a95d9f70f892bf03923aa57c8a13ef3efb371e898b9e",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tcw_gn26_nissan_flz_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tcw_or26_nissan_flz_01.webp": {
@@ -92879,7 +94778,7 @@
       "contentType": "image/webp",
       "sha256": "0c5e5c771c57217be3ae3c6c295d4512bf696e7bae166a6427912627c4fd37a1",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tcw_or26_nissan_flz_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tpu_iniD_sileighty_rps13_impblue_01.webp": {
@@ -92889,7 +94788,7 @@
       "contentType": "image/webp",
       "sha256": "83e137fc48823db04cba7dbb5037e334e662ad51a49ffb3086b2aa50b8b28d13",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tpu_iniD_sileighty_rps13_impblue_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tpu_sv_iniD_fc3s_rx7_01.webp": {
@@ -92899,7 +94798,7 @@
       "contentType": "image/webp",
       "sha256": "de0a19810b7798a226001802287ab6462fe13a672c2edbf33c018b194ef088b6",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tpu_sv_iniD_fc3s_rx7_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tpu_letsgo_bustersonic_01.webp": {
@@ -92909,7 +94808,7 @@
       "contentType": "image/webp",
       "sha256": "9ad6b2d8cd069a9d0efe0d04f842575515f436ff20ab3636aae0ed1696695294",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tpu_letsgo_bustersonic_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tpu_letsgo_beatmagnum_01.webp": {
@@ -92919,7 +94818,7 @@
       "contentType": "image/webp",
       "sha256": "ff42a17534665bd03ce34597cd539583c0c2920a16b838cc5b08169ecf116065",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tpu_letsgo_beatmagnum_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tplus_garage_spb_standard_01.webp": {
@@ -92929,7 +94828,7 @@
       "contentType": "image/webp",
       "sha256": "bbeb05b480d634faa1a22b107e5f5843ce9b203d35bed5fd53b73cfde168e8b6",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tplus_garage_spb_standard_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tplus_view_711_01.webp": {
@@ -92939,7 +94838,7 @@
       "contentType": "image/webp",
       "sha256": "5a2b464a5185d085e322f127e3c6fde375fce6e237c6ffca9e5d5f7dc9d3a284",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tplus_view_711_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tplus_view_parking_01.webp": {
@@ -92949,7 +94848,7 @@
       "contentType": "image/webp",
       "sha256": "9369c3fc519435b47a80282f0ee19483b3cde18d8cd67c9cf8600c3579873023",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tplus_view_parking_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_others_fukuen_01.webp": {
@@ -92959,7 +94858,7 @@
       "contentType": "image/webp",
       "sha256": "48d43ead44c82975a752aa219ab31603fd2c774cc18191a9f8f9c85627a3d942",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_others_fukuen_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_so_tomicashop_01.webp": {
@@ -92969,7 +94868,7 @@
       "contentType": "image/webp",
       "sha256": "fe58eafb1a5530e1bb7df0319d745eb572d644f4bcc6e58b05cf2298393bee3d",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_so_tomicashop_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_ttm_tpu_gpx_cuberformula_2mc_01.webp": {
@@ -92979,7 +94878,7 @@
       "contentType": "image/webp",
       "sha256": "0f51cb19f1d808dadb5955d043cc4334b2e3ac4f8d5966bdc1aac83a85dd3a58",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_ttm_tpu_gpx_cuberformula_2mc_01.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_088_02.webp": {
@@ -92989,7 +94888,7 @@
       "contentType": "image/webp",
       "sha256": "e35c7c0b6a9a4f4b7f9b5bec85f931f4c3594daef9ab1eeb0086d4e87a5b7248",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_088_02.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tp_35_mazda_rx8_06.webp": {
@@ -92999,7 +94898,7 @@
       "contentType": "image/webp",
       "sha256": "2257080231eccc2444fd0052b76a9169da48dcdba137887f799d2349679d21cd",
       "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2612/pic_tp_35_mazda_rx8_06.webp",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736337621&num=1": {
@@ -93009,7 +94908,7 @@
       "contentType": "image/jpeg",
       "sha256": "58195682d75f12ed3027e20a7b277e3f07a73852ffd8c9780d5fba3a2341fc80",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736337621&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339489&num=1": {
@@ -93019,7 +94918,7 @@
       "contentType": "image/jpeg",
       "sha256": "80d018e147286af1751658f6c23fcc17facf0924b5b6480932cace3526ef13a5",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339489&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339984&num=1": {
@@ -93029,7 +94928,7 @@
       "contentType": "image/jpeg",
       "sha256": "0aa770b256e50395b666d656bd32ffdca745d90cbb0d87067723cdc2069ac676",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339984&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339434&num=1": {
@@ -93039,7 +94938,7 @@
       "contentType": "image/jpeg",
       "sha256": "2e9cf201a7151b6776e2658e60bc92d9b6d1ace4d17de53ac434b63c1061f529",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339434&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340164&num=1": {
@@ -93049,7 +94948,7 @@
       "contentType": "image/jpeg",
       "sha256": "9dfe3331356df53e06a1e1eeaa0dc20f2b73fb21eafa9e3957444f976bad3195",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340164&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339748&num=1": {
@@ -93059,7 +94958,7 @@
       "contentType": "image/jpeg",
       "sha256": "bc7310c740635faff966b2feb1d44836f772c2d1e3569e3a5467f35411538938",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339748&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339731&num=1": {
@@ -93069,7 +94968,7 @@
       "contentType": "image/jpeg",
       "sha256": "9de93015cb07f5e36d248b2c13074225e87c2e64a241a04d1d4e9b097d169554",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339731&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736341895&num=1": {
@@ -93079,7 +94978,7 @@
       "contentType": "image/jpeg",
       "sha256": "46456476a91ea46b17c4d1edaf4605c2a8cedbf1c0f4e77107b0a20b5289d4b9",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736341895&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736336563&num=1": {
@@ -93089,7 +94988,7 @@
       "contentType": "image/jpeg",
       "sha256": "28ffdbf0dd41ee4d0b6798d6e26048cefdbe1b39f47da99253238c72dd4ace48",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736336563&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736337607&num=1": {
@@ -93099,7 +94998,7 @@
       "contentType": "image/jpeg",
       "sha256": "c73ced2ac2a69af5898c2cc1ae53d6efa5ceb8ecedeec3bbab4d2ac01a32cc8d",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736337607&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339014&num=1": {
@@ -93109,7 +95008,7 @@
       "contentType": "image/jpeg",
       "sha256": "faf059b13344b41454f81312ce5485a913ff1aec90af426f9e32c890cc1f39a4",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339014&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736256014&num=1": {
@@ -93119,7 +95018,7 @@
       "contentType": "image/jpeg",
       "sha256": "ea48d9b9f6d8a0682026a082d8047655af7f45c15f42a5f18f5864d628f7e721",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736256014&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736271215&num=7": {
@@ -93129,7 +95028,7 @@
       "contentType": "image/jpeg",
       "sha256": "f9c1e3a06d2da2694b406f909752f9291db01387659f317fe4fc6068e9779424",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736271215&num=7",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736281986&num=1": {
@@ -93139,7 +95038,7 @@
       "contentType": "image/jpeg",
       "sha256": "c94ab950d0a603b3f5c5e652ddb31ef1fd3835029c214e16bd8a7dc279e81e60",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736281986&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736205951&num=1": {
@@ -93149,7 +95048,7 @@
       "contentType": "image/jpeg",
       "sha256": "4a19dd0dd42a8b8c6df0308059bf1b44b74d370e21d6d851bd99b2b9d3ce2c22",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736205951&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736205968&num=1": {
@@ -93159,7 +95058,7 @@
       "contentType": "image/jpeg",
       "sha256": "17d7c3d21540e3e7dc6b126eeddfe446a734f2a64c13f3193d50a1be419cafd3",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736205968&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736205975&num=1": {
@@ -93169,7 +95068,7 @@
       "contentType": "image/jpeg",
       "sha256": "3e047cbc71a3a02bf9ad85e24b7a23e8aea97e743a7bfe252b714a5e11decf2b",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736205975&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736205982&num=1": {
@@ -93179,7 +95078,7 @@
       "contentType": "image/jpeg",
       "sha256": "357045155a2d2814c59ed93b5bc9307e5501c1e1280f95f16fe4c3fceaf6b8a7",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736205982&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736206019&num=1": {
@@ -93189,7 +95088,7 @@
       "contentType": "image/jpeg",
       "sha256": "61315d2e899a1351ae1b86febd8b3adcdcb4e7a1d8313e59778c408a6bc13d3d",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736206019&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736205999&num=1": {
@@ -93199,7 +95098,7 @@
       "contentType": "image/jpeg",
       "sha256": "3324f0ab28c37878440c95095efd78e4d89d17ca887bfd495fc44fdab21e82e5",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736205999&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     },
     "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736206392&num=1": {
@@ -93209,7 +95108,7 @@
       "contentType": "image/jpeg",
       "sha256": "9f3793a4be423b3f475bdbd7179dde973cd86342c99343edf656d0ab9504833c",
       "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736206392&num=1",
-      "checkedAt": "2026-12-29T18:02:53+00:00",
+      "checkedAt": "2026-12-29T18:05:33+00:00",
       "reviewMethod": "source-product-and-visual-match"
     }
   },
@@ -103224,6 +105123,276 @@
     },
     "Tomica Premium RS": {
       "text": "Tomica Premium RS",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ニッサン GT-R(シルバー)": {
+      "text": "Nissan GT-R (Silver)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "Tomica Cool Drive": {
+      "text": "Tomica Cool Drive",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ニッサン GT-R(レッド)": {
+      "text": "Nissan GT-R (Red)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "レッド": {
+      "text": "Red",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ニッサン GT-R(ブルー)": {
+      "text": "Nissan GT-R (Blue)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ブルー": {
+      "text": "Blue",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ニッサン ジューク(ブルー)": {
+      "text": "Nissan Juke (Blue)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ニッサン ジューク(レッド)": {
+      "text": "Nissan Juke (Red)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ホンダ ジャズ(オレンジ)": {
+      "text": "Honda Jazz (Orange)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ホンダ ジャズ(ブルー)": {
+      "text": "Honda Jazz (Blue)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ホンダ ジャズ(ホワイト)": {
+      "text": "Honda Jazz (White)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ホワイト": {
+      "text": "White",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ホンダ ブリオ(グリーン)": {
+      "text": "Honda Brio (Green)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "グリーン": {
+      "text": "Green",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "Honda BRIO(ホワイト)": {
+      "text": "Honda Brio (White)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トヨタ 86(レッド)": {
+      "text": "Toyota 86 (Red)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トヨタ 86(オレンジ)": {
+      "text": "Toyota 86 (Orange)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トヨタ アヴァンザ ヴェロッツ(ホワイト)": {
+      "text": "Toyota Avanza Veloz (White)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トヨタ アヴァンザ ヴェロッツ(ブラック)": {
+      "text": "Toyota Avanza Veloz (Black)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ブラック": {
+      "text": "Black",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ミツビシ ランサー エボX(レッド)": {
+      "text": "Mitsubishi Lancer Evolution X (Red)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ミツビシ ランサー エボX(ブルー)": {
+      "text": "Mitsubishi Lancer Evolution X (Blue)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ミツビシ ランサー エボX(ブラック)": {
+      "text": "Mitsubishi Lancer Evolution X (Black)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ミツビシ ミラージュ(イエロー)": {
+      "text": "Mitsubishi Mirage (Yellow)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "イエロー": {
+      "text": "Yellow",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ミツビシ ミラージュ(ブルー)": {
+      "text": "Mitsubishi Mirage (Blue)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "マツダ CX-5(レッド)": {
+      "text": "Mazda CX-5 (Red)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "マツダ CX-5(ホワイト)": {
+      "text": "Mazda CX-5 (White)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "スバル WRX STI(ブルー)": {
+      "text": "Subaru WRX STI (Blue)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "スバル WRX STI(レッド)": {
+      "text": "Subaru WRX STI (Red)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "スバル WRX STI(シルバー)": {
+      "text": "Subaru WRX STI (Silver)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ホンダ シビック Type R(ホワイト)": {
+      "text": "Honda Civic Type R (White)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ホンダ シビック Type R(ブラック)": {
+      "text": "Honda Civic Type R (Black)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "フェアレディ Z NISMO(レッド)": {
+      "text": "Nissan Fairlady Z NISMO (Red)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "フェアレディ Z NISMO(ブラック)": {
+      "text": "Nissan Fairlady Z NISMO (Black)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "フェアレディ Z NISMO(ホワイト)": {
+      "text": "Nissan Fairlady Z NISMO (White)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "フェアレディ Z NISMO(シルバー)": {
+      "text": "Nissan Fairlady Z NISMO (Silver)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トヨタ FJ クルーザー(ホワイト)": {
+      "text": "Toyota FJ Cruiser (White)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トヨタ FJ クルーザー(イエロー)": {
+      "text": "Toyota FJ Cruiser (Yellow)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トヨタ FJ クルーザー(ブルー)": {
+      "text": "Toyota FJ Cruiser (Blue)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "マツダ アテンザ(レッド)": {
+      "text": "Mazda Atenza (Red)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "マツダ アテンザ(ブルーグレー)": {
+      "text": "Mazda Atenza (Blue-Gray)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ブルーグレー": {
+      "text": "Blue-Gray",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "マツダ アテンザ(ダークブルー)": {
+      "text": "Mazda Atenza (Dark Blue)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ダークブルー": {
+      "text": "Dark Blue",
       "method": "editorial-review-2026-12-29",
       "reviewRequired": false,
       "residualPhrases": []

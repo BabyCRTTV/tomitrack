@@ -37,6 +37,12 @@
       "brand": "hot-wheels",
       "id": "2026-12-29-022",
       "limit": 11760
+    },
+    {
+      "input": "matchbox-archive",
+      "brand": "matchbox",
+      "id": "2026-12-29-023",
+      "limit": 403
     }
   ]
 }

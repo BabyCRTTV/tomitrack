@@ -29,7 +29,7 @@ test('Matchbox batch preserves the complete published 2000-photo subset and veri
 
 test('Matchbox batches add exactly 2015 high-resolution variant photos and keeps cited thumbnail evidence',()=>{
  const batch=JSON.parse(readFileSync('catalog/input/catalog-image-batch.json')),ids=batch.releaseIds.slice(2000,4015),overrides=JSON.parse(readFileSync('catalog/input/catalog-image-overrides.json')).images,original=JSON.parse(readFileSync('catalog/input/catalog-images.json')).images;
- assert.equal(ids.length,2015);assert.ok(ids.every(id=>overrides[id]));assert.equal(presentation.counts.matchbox.images,3155);
+ assert.equal(ids.length,2015);assert.ok(ids.every(id=>overrides[id]));assert.equal(presentation.counts.matchbox.images,3558);
  for(const id of ids){const r=data.releases.find(r=>r.id===id),photo=presentation.images[id],v=batch.verifiedAssets[photo.url];assert.equal(r.brandId,'matchbox');assert.equal(photo.kind,'release-reference');assert.equal(photo.sourceUrl,original[id].sourceUrl);assert.equal(photo.url,original[id].url.replace('/s_','/l_'));assert.ok(allowedCatalogImage(photo.url));assert.equal(v.sourceThumbnailUrl,original[id].url);assert.ok(v.thumbnailMeanError>=0&&v.thumbnailMeanError<=8);assert.ok(v.width>=500&&v.height>=300);}
 });
 

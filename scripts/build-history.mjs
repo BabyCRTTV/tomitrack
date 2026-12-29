@@ -100,7 +100,8 @@ export function appendHistory({castings,series,releases,sources,identifiers,add,
           if (miniCodes.has(code)) throw new Error('Duplicate MINI GT item code '+code);
           miniCodes.add(code);
         } else if (name !== 'tomica' || !r.brandId.startsWith('tomica') || !Number.isInteger(r.year) ||
-                   r.year<1970 || r.year>2026 || !proof || proof.name!==r.name ||
+                   r.year<1970 || r.year>2026 || !proof || proof.name!==r.name || proof.year!==r.year ||
+                   proof.releaseDate!==r.releaseDate || (!r.releaseDate && !proof.dateEvidence) ||
                    !sha(proof.sourcePageSha256) || !r.sourceRefs.some(s=>s.url===proof.sourceUrl)) {
           throw new Error('Check Japanese release source '+r.id);
         }
@@ -179,7 +180,16 @@ export function applyReviewedMedia(media,english,batch,rows) {
                  (spec.brand==='tomica-family' ? !row.brandId.startsWith('tomica') : row.brandId!==spec.brand)) {
         throw new Error('Image source mismatch '+id);
       }
-      if (spec.brand==='matchbox' && (row.year!==2026 || row.collectorNumber!==proof.catalogNumber ||
+      if (spec.input==='matchbox-archive' && (proof.year!==row.year ||
+          proof.manNumber!==row.manNumber || proof.catalogNumber!==row.collectorNumber ||
+          !sha(proof.variationPageSha256) || !sha(proof.sourceLineupSha256) ||
+          !proof.variationUrl.startsWith('https://www.bamca.org/id/') ||
+          proof.sourceThumbnailUrl!==asset.sourceThumbnailUrl ||
+          proof.sourceThumbnailUrl.replace('/s_','/l_')!==image.url ||
+          !sha(asset.thumbnailSha256) || !(asset.thumbnailMeanError>=0 && asset.thumbnailMeanError<=8))) {
+        throw new Error('Matchbox variation mismatch '+id);
+      }
+      if (spec.input==='matchbox-photos' && (row.year!==2026 || row.collectorNumber!==proof.catalogNumber ||
           row.manNumber!==proof.manNumber || proof.photoType!==3 || !proof.photoCredit ||
           !image.url.endsWith('_'+proof.photoId+'_3_'+proof.sourceRecordId+'.jpg') ||
           !image.sourceUrl.endsWith('_'+proof.sourceRecordId+'.html') ||

@@ -32,12 +32,17 @@ export function writeCatalog(catalog) {
     const rows = parts.get(name);
     const raw = JSON.stringify(rows)+'\n';
     writeFileSync('catalog/releases/'+name+'.json',raw);
-    writeFileSync('web/app/catalog/releases-'+name+'.js','export default '+raw.trimEnd()+';\n');
+    writeFileSync('web/app/catalog/releases-'+name+'.js','export default '+asJsonExpression(rows)+';\n');
     js.push("import part"+i+" from './releases-"+name+".js';");
     return {name, count:rows.length, sha256:hash(raw)};
   });
   writeFileSync('catalog/catalog.json', JSON.stringify({...header,releaseParts})+'\n');
   js.push('const releases = ['+buckets.map((_,i)=>'part'+i).join(',')+'].flat().sort((a,b)=>a.id.localeCompare(b.id));');
-  js.push('export default {...'+JSON.stringify(header)+',releases};');
+  js.push('export default {...'+asJsonExpression(header)+',releases};');
   writeFileSync('web/app/catalog/data.js',js.join('\n')+'\n');
+}
+
+// Parse large tables as JSON in WebView instead of compiling thousands of object literals.
+export function asJsonExpression(value) {
+  return "JSON.parse('" + JSON.stringify(value).replaceAll('\\','\\\\').replaceAll("'","\\'") + "')";
 }

@@ -10,7 +10,16 @@ export function createCatalog(dataset){
  const releases=dataset.releases.map(original=>{
    const extra=dataset.releaseDetails?.[original.id];
    const x=extra ? {...original,...extra} : original;
-   const casting=castings.get(x.castingId),set=series.get(x.seriesId),brand=brands.get(x.brandId);if(!casting||!set||!brand||set.brandId!==x.brandId||casting.brandId!==x.brandId||set.year!==x.year||releaseMap.has(x.id)||!(Number.isInteger(x.year)&&x.year>=(x.brandId==='matchbox'?1953:x.brandId==='hot-wheels'?1968:1970)&&x.year<=2100||x.brandId==='mini-gt'&&x.year===null&&x.releaseStatus==='Released'))throw new Error('Catalog reference check failed.');const r={...englishRelease({...x,name:x.name||casting.name},set.name),aliases:[x.name,set.name,x.color,...(casting.aliases||[]),...(x.aliases||[])],brand:brand.name};r._search=searchText([r.name,...r.aliases,r.brand,r.year,r.seriesName,r.productCode,r.collectorNumber,r.seriesNumber,r.manNumber,r.color,r.variant,...(r.tags||[]),CATEGORY_NAMES[r.categoryId]].join(' '));r._numbers=[r.collectorNumber,r.seriesNumber].flatMap(v=>String(v||'').match(/\d+/g)||[]).map(v=>String(Number(v)));r._nameSearch=searchText([r.name,...r.aliases].join(' '));releaseMap.set(r.id,r);return r});
+   const casting=castings.get(x.castingId),set=series.get(x.seriesId),brand=brands.get(x.brandId);if(!casting||!set||!brand||set.brandId!==x.brandId||casting.brandId!==x.brandId||set.year!==x.year||releaseMap.has(x.id)||!(Number.isInteger(x.year)&&x.year>=(x.brandId==='matchbox'?1953:x.brandId==='hot-wheels'?1968:1970)&&x.year<=2100||x.brandId==='mini-gt'&&x.year===null&&x.releaseStatus==='Released'))throw new Error('Catalog reference check failed.');const r=englishRelease(x,set.name);
+   r.name ||= casting.name;
+   r.brand=brand.name;
+   r.aliases=[x.name,set.name,x.color,...(casting.aliases||[]),...(x.aliases||[])];
+   r._nameSearch=searchText([r.name,...r.aliases].join(' '));
+   const details=searchText([r.brand,r.year,r.seriesName,r.productCode,r.collectorNumber,r.seriesNumber,
+     r.manNumber,r.color,r.variant,...(r.tags||[]),CATEGORY_NAMES[r.categoryId]].join(' '));
+   r._search=r._nameSearch+' '+details;
+   r._numbers=((r.collectorNumber+' '+r.seriesNumber).match(/\d+/g)||[]).map(v=>String(Number(v)));
+   releaseMap.set(r.id,r);return r});
  const compareNumber = new Intl.Collator(undefined,{numeric:true}).compare;
  releases.sort((a,b)=>b.year-a.year||(b.releaseDate||'').localeCompare(a.releaseDate||'')||a.brand.localeCompare(b.brand)||compareNumber(String(a.collectorNumber),String(b.collectorNumber))||a.name.localeCompare(b.name)||a.id.localeCompare(b.id));
  for(const entry of dataset.identifiers){const key=canonicalGtin(entry.value);if(!key)throw new Error('Invalid catalog barcode.');if(entry.scope==='release'&&(!entry.releaseIds?.length||entry.releaseIds.some(id=>!releaseMap.has(id))))throw new Error('Broken barcode link.');if(entry.scope==='assortment'&&(!brands.has(entry.brandId)||!entry.categoryId))throw new Error('Broken assortment link.');barcodeMap.set(key,[...(barcodeMap.get(key)||[]),entry])}
