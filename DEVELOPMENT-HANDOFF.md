@@ -1,4 +1,12 @@
-# TomiTrack 0.4.30 · release candidate · 2026-12-29
+# TomiTrack 0.4.30 · published and verified · 2026-12-29
+
+[Release v0.4.30](https://github.com/BabyCRTTV/tomitrack/releases/tag/v0.4.30) points to [2927674](https://github.com/BabyCRTTV/tomitrack/commit/2927674b091cba2e88f42de9e372629e2f5760ce) on main. Both [Pages](https://github.com/BabyCRTTV/tomitrack/actions/runs/52461822134) and [Build TomiTrack](https://github.com/BabyCRTTV/tomitrack/actions/runs/52461822131) succeeded. GitHub marked this release latest. Checkpoint branch `work/tomica-refresh-0.4.30` includes both catalog commits.
+
+- Compared all 38 live web files with the reviewed tree. A Chromium upgrade from 0.4.29 preserved both saved Firebird variants, ownership and wishlist status when reloaded offline after the new service worker activated.
+- Downloaded all five release assets and checked their digests, SHA256SUMS and the Android update manifest. The APK verified with the permanent certificate. The build checked package `com.tomiking.tomitrack`, version 0.4.30 and code 36. All 38 bundled web files matched exactly.
+- Inspected the Windows installer and unpacked Electron archive. All 40 web and desktop files matched after normalizing text line endings. The published SQLite database passed integrity, foreign key and search checks, with the same data as the local build in all 18 application tables. Native installations on physical devices remain untested.
+
+## Scope and local checks
 
 The owner requested Hot Wheels and Matchbox in this release. Tomica checkpoint [50ccbfc](https://github.com/BabyCRTTV/tomitrack/commit/50ccbfc1726eabd48b2d89bc46e500d378abd14f) is followed by 63 Hot Wheels and 22 Matchbox additions, 38 manufacturer UPCs and batch 017 with 90 photos. The catalog now holds 18,178 releases and 5,217 photo references. The five Hot Wheels collector number corrections apply by stable ID in the app and SQLite. Prior hashes remain enforced. The price snapshot and collection schema are unchanged.
 
