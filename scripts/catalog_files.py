@@ -13,7 +13,7 @@ def read_catalog():
         name = part['name']
         if not re.fullmatch('[a-z0-9-]+', name):
             raise ValueError('Invalid catalog part')
-        body = (root / 'releases' / (name + '.json')).read_bytes()
+        body = (root / 'releases' / (name + '.json')).read_bytes().replace(b'\r\n', b'\n')
         if hashlib.sha256(body).hexdigest() != part['sha256']:
             raise ValueError('Wrong catalog part version ' + name)
         rows = json.loads(body)

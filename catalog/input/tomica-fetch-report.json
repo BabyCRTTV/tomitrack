@@ -1,6 +1,6 @@
 {
   "cutoff": "2026-12-29",
-  "inputRecords": 4425,
+  "inputRecords": 5865,
   "undatedProducts": [
     {
       "name": "ダットサン ゴー",
@@ -1652,31 +1652,6 @@
       ]
     },
     {
-      "name": "LV-N155a 日野ブルーリボン 横浜市交通局",
-      "year": null,
-      "brandId": "tomica-limited-vintage",
-      "categoryId": "vintage-neo",
-      "seriesName": "Tomica Limited Vintage Neo",
-      "productCode": "LV-N155a",
-      "collectorNumber": "LV-N155a",
-      "seriesNumber": "LV-N155a",
-      "castingKey": "Tomica Limited Vintage Neo|LV-N155",
-      "releaseDate": "",
-      "scale": "1:64",
-      "jan": "4543736281986",
-      "tags": [
-        "Manufacturer catalog reference",
-        "Year unknown"
-      ],
-      "sourceRefs": [
-        {
-          "sourceId": "tomytec-catalog",
-          "url": "https://minicar.tomytec.co.jp/product/detail.html?id=164",
-          "evidence": "Product identifier is the jancode value supplied by the official catalog."
-        }
-      ]
-    },
-    {
       "name": "スカイラインRSシルエット",
       "year": null,
       "brandId": "tomica-limited-vintage",
@@ -1902,56 +1877,6 @@
       ]
     },
     {
-      "name": "LV-08b トヨタパブリカ",
-      "year": null,
-      "brandId": "tomica-limited-vintage",
-      "categoryId": "vintage",
-      "seriesName": "Tomica Limited Vintage",
-      "productCode": "LV-08b",
-      "collectorNumber": "LV-08b",
-      "seriesNumber": "LV-08b",
-      "castingKey": "Tomica Limited Vintage|LV-08",
-      "releaseDate": "",
-      "scale": "1:64",
-      "jan": "4543736205968",
-      "tags": [
-        "Manufacturer catalog reference",
-        "Year unknown"
-      ],
-      "sourceRefs": [
-        {
-          "sourceId": "tomytec-catalog",
-          "url": "https://minicar.tomytec.co.jp/product/detail.html?id=1088",
-          "evidence": "Product identifier is the jancode value supplied by the official catalog."
-        }
-      ]
-    },
-    {
-      "name": "LV-08a トヨタパブリカ",
-      "year": null,
-      "brandId": "tomica-limited-vintage",
-      "categoryId": "vintage",
-      "seriesName": "Tomica Limited Vintage",
-      "productCode": "LV-08a",
-      "collectorNumber": "LV-08a",
-      "seriesNumber": "LV-08a",
-      "castingKey": "Tomica Limited Vintage|LV-08",
-      "releaseDate": "",
-      "scale": "1:64",
-      "jan": "4543736205951",
-      "tags": [
-        "Manufacturer catalog reference",
-        "Year unknown"
-      ],
-      "sourceRefs": [
-        {
-          "sourceId": "tomytec-catalog",
-          "url": "https://minicar.tomytec.co.jp/product/detail.html?id=1087",
-          "evidence": "Product identifier is the jancode value supplied by the official catalog."
-        }
-      ]
-    },
-    {
       "name": "ハセミスポーツ エンドレスZ(Z33)",
       "year": null,
       "brandId": "tomica-limited-vintage",
@@ -1972,131 +1897,6 @@
         {
           "sourceId": "tomytec-catalog",
           "url": "https://minicar.tomytec.co.jp/product/detail.html?id=789",
-          "evidence": "Product identifier is the jancode value supplied by the official catalog."
-        }
-      ]
-    },
-    {
-      "name": "LV-10a いすゞベレット",
-      "year": null,
-      "brandId": "tomica-limited-vintage",
-      "categoryId": "vintage",
-      "seriesName": "Tomica Limited Vintage",
-      "productCode": "LV-10a",
-      "collectorNumber": "LV-10a",
-      "seriesNumber": "LV-10a",
-      "castingKey": "Tomica Limited Vintage|LV-10",
-      "releaseDate": "",
-      "scale": "1:64",
-      "jan": "4543736205999",
-      "tags": [
-        "Manufacturer catalog reference",
-        "Year unknown"
-      ],
-      "sourceRefs": [
-        {
-          "sourceId": "tomytec-catalog",
-          "url": "https://minicar.tomytec.co.jp/product/detail.html?id=1086",
-          "evidence": "Product identifier is the jancode value supplied by the official catalog."
-        }
-      ]
-    },
-    {
-      "name": "LV-09b 日野コンテッサ",
-      "year": null,
-      "brandId": "tomica-limited-vintage",
-      "categoryId": "vintage",
-      "seriesName": "Tomica Limited Vintage",
-      "productCode": "LV-09b",
-      "collectorNumber": "LV-09b",
-      "seriesNumber": "LV-09b",
-      "castingKey": "Tomica Limited Vintage|LV-09",
-      "releaseDate": "",
-      "scale": "1:64",
-      "jan": "4543736205982",
-      "tags": [
-        "Manufacturer catalog reference",
-        "Year unknown"
-      ],
-      "sourceRefs": [
-        {
-          "sourceId": "tomytec-catalog",
-          "url": "https://minicar.tomytec.co.jp/product/detail.html?id=1084",
-          "evidence": "Product identifier is the jancode value supplied by the official catalog."
-        }
-      ]
-    },
-    {
-      "name": "LV-09a 日野コンテッサ",
-      "year": null,
-      "brandId": "tomica-limited-vintage",
-      "categoryId": "vintage",
-      "seriesName": "Tomica Limited Vintage",
-      "productCode": "LV-09a",
-      "collectorNumber": "LV-09a",
-      "seriesNumber": "LV-09a",
-      "castingKey": "Tomica Limited Vintage|LV-09",
-      "releaseDate": "",
-      "scale": "1:64",
-      "jan": "4543736205975",
-      "tags": [
-        "Manufacturer catalog reference",
-        "Year unknown"
-      ],
-      "sourceRefs": [
-        {
-          "sourceId": "tomytec-catalog",
-          "url": "https://minicar.tomytec.co.jp/product/detail.html?id=1083",
-          "evidence": "Product identifier is the jancode value supplied by the official catalog."
-        }
-      ]
-    },
-    {
-      "name": "LV-12a ダイハツCO10T型オート三輪",
-      "year": null,
-      "brandId": "tomica-limited-vintage",
-      "categoryId": "vintage",
-      "seriesName": "Tomica Limited Vintage",
-      "productCode": "LV-12a",
-      "collectorNumber": "LV-12a",
-      "seriesNumber": "LV-12a",
-      "castingKey": "Tomica Limited Vintage|LV-12",
-      "releaseDate": "",
-      "scale": "1:64",
-      "jan": "4543736206392",
-      "tags": [
-        "Manufacturer catalog reference",
-        "Year unknown"
-      ],
-      "sourceRefs": [
-        {
-          "sourceId": "tomytec-catalog",
-          "url": "https://minicar.tomytec.co.jp/product/detail.html?id=1082",
-          "evidence": "Product identifier is the jancode value supplied by the official catalog."
-        }
-      ]
-    },
-    {
-      "name": "LV-11a いすゞベレット",
-      "year": null,
-      "brandId": "tomica-limited-vintage",
-      "categoryId": "vintage",
-      "seriesName": "Tomica Limited Vintage",
-      "productCode": "LV-11a",
-      "collectorNumber": "LV-11a",
-      "seriesNumber": "LV-11a",
-      "castingKey": "Tomica Limited Vintage|LV-11",
-      "releaseDate": "",
-      "scale": "1:64",
-      "jan": "4543736206019",
-      "tags": [
-        "Manufacturer catalog reference",
-        "Year unknown"
-      ],
-      "sourceRefs": [
-        {
-          "sourceId": "tomytec-catalog",
-          "url": "https://minicar.tomytec.co.jp/product/detail.html?id=1085",
           "evidence": "Product identifier is the jancode value supplied by the official catalog."
         }
       ]
@@ -4252,6 +4052,54 @@
       "releaseId": "tm-fe8c563bd1f4ad8bab4e",
       "year": 2014,
       "sourceUrl": "https://tomicadas.on.coocan.jp/c_as.htm"
+    },
+    {
+      "originalName": "LV-N155a 日野ブルーリボン 横浜市交通局",
+      "releaseId": "tm-8471011e9c9ec798697b",
+      "year": 2017,
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=164"
+    },
+    {
+      "originalName": "LV-08a トヨタパブリカ",
+      "releaseId": "tm-6b2be0be3fd2aab745e0",
+      "year": 2004,
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=1087"
+    },
+    {
+      "originalName": "LV-08b トヨタパブリカ",
+      "releaseId": "tm-9bfccb8d12698e1ad53c",
+      "year": 2004,
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=1088"
+    },
+    {
+      "originalName": "LV-09a 日野コンテッサ",
+      "releaseId": "tm-d23be7156f30cbe3b40d",
+      "year": 2005,
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=1083"
+    },
+    {
+      "originalName": "LV-09b 日野コンテッサ",
+      "releaseId": "tm-70abb64d10cea198628d",
+      "year": 2005,
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=1084"
+    },
+    {
+      "originalName": "LV-11a いすゞベレット",
+      "releaseId": "tm-5e882b85d96f67006a9c",
+      "year": 2005,
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=1085"
+    },
+    {
+      "originalName": "LV-10a いすゞベレット",
+      "releaseId": "tm-5af55e9228d8327e45bd",
+      "year": 2005,
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=1086"
+    },
+    {
+      "originalName": "LV-12a ダイハツCO10T型オート三輪",
+      "releaseId": "tm-18088aef3941fe821241",
+      "year": 2005,
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=1082"
     }
   ]
 }

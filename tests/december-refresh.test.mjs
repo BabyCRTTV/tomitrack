@@ -4,9 +4,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
-import data from '../web/app/catalog/data.js';
+import {data,presentation} from './published-030.mjs';
 import {canonicalGtin, catalogItem, createCatalog} from '../web/app/catalog.js';
-import {catalogPhoto, presentation} from '../web/app/catalog-presentation.js';
+import {catalogPhoto} from '../web/app/catalog-presentation.js';
 import {prepareGarageItem} from '../web/app/garage.js';
 import {validateBackup} from '../web/app/domain.js';
 

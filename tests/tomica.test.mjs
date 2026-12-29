@@ -1,3 +1,4 @@
+import {historyIds} from './published-030.mjs';
 import {mattel} from '../scripts/mattel-refresh.mjs';
 const mattelIds = new Set(mattel.newReleaseIds);
 import test from 'node:test';
@@ -14,7 +15,7 @@ const engine=createCatalog(dataset);
 const refresh=JSON.parse(readFileSync('catalog/input/release-refresh-2026-10-28.json'));
 const report=JSON.parse(readFileSync('catalog/input/tomica-fetch-report.json'));
 test('Tomica integration preserves all 13,652 recovered Mattel releases byte for byte',()=>{
- const rows=dataset.releases.filter(r=>['hot-wheels','matchbox'].includes(r.brandId)&&!refresh.newReleaseIds.includes(r.id)&&!mattelIds.has(r.id));
+ const rows=dataset.releases.filter(r=>!historyIds.has(r.id)&&['hot-wheels','matchbox'].includes(r.brandId)&&!refresh.newReleaseIds.includes(r.id)&&!mattelIds.has(r.id));
  assert.equal(rows.length,13652);
  assert.equal(createHash('sha256').update(JSON.stringify(rows)).digest('hex'),'699ea76a0b957cf24e1b5af58496b0539d2cccbe0b4d666f3ae37dfdd49950d5');
 });
@@ -37,7 +38,7 @@ test('official JAN links retain toy release year, variant code, scale and privat
  const truck=engine.releases.find(x=>x.name.startsWith('LV-N43-26a '));assert.equal(truck?.productCode,'LV-N43-26a');
 });
 test('unknown dates, unavailable archives and future announcements remain explicit research gaps',()=>{
- assert.ok(report.undatedProducts.length>100);assert.equal(report.unavailableMonthlyPages.length,72);
+ assert.equal(report.undatedProducts.length,dataset.researchGaps.tomica.undatedProducts);assert.equal(report.unavailableMonthlyPages.length,72);
  assert.ok(report.futureListingsExcluded.length>50);
  assert.ok(dataset.researchGaps.tomica.notes.some(x=>x.includes('Tomica Limited')));
  for(const r of engine.releases.filter(x=>x.brandId.startsWith('tomica'))){assert.ok(r.year>=1970&&r.year<=2026);if(r.releaseDate){assert.ok(r.releaseDate<=report.cutoff);if (r.releaseDate.length===7) assert.ok(r.releaseDate<report.cutoff.slice(0,7))}}

@@ -7,7 +7,7 @@ export function readCatalog() {
   const {releaseParts, ...header} = JSON.parse(readFileSync('catalog/catalog.json'));
   const releases = releaseParts.flatMap(({name, count, sha256}) => {
     if (!/^[a-z0-9-]+$/.test(name)) throw new Error('Invalid catalog part');
-    const bytes = readFileSync('catalog/releases/'+name+'.json');
+    const bytes = readFileSync('catalog/releases/'+name+'.json','utf8').replaceAll('\r\n','\n');
     if (hash(bytes)!==sha256) throw new Error('Mismatched catalog part '+name);
     const rows = JSON.parse(bytes);
     if (rows.length!==count) throw new Error('Missing releases in '+name);

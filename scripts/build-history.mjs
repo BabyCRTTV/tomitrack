@@ -119,7 +119,77 @@ export function appendHistory({castings,series,releases,sources,identifiers,add,
     }
     console.log('Added',releases.size-initial,'from',name);
   }
+  // A slash used to separate the finish from the model name is not part of the casting.
+  for (const r of releases.values()) {
+    if (r.brandId==='hot-wheels' && r.variant && r.name.endsWith(' /')) {
+      releaseDetails[r.id]={...releaseDetails[r.id], name:r.name.slice(0,-2), aliases:[...(r.aliases||[]),r.name]};
+    }
+  }
+  const details = input('matchbox-details');
+  const cards = input('../matchbox-2026-images');
+  for (const [id,patch] of Object.entries(details.corrections)) {
+    const r = releases.get(id), proof = details.reviews[id];
+    if (!prior.releases.has(id) || r.brandId!=='matchbox' || r.year!==2026 || r.manNumber ||
+        proof?.visualReview !== 'accepted' || !sha(proof.sourcePageSha256) ||
+        proof.url !== cards.images[id]?.url || proof.imageSha256 !== cards.reviews[id]?.sha256 ||
+        proof.catalogNumber!==r.collectorNumber || proof.manNumber!==patch.manNumber ||
+        !patch.sourceRefs.some(s=>sourceIds.has(s.sourceId) && s.url===proof.sourceUrl) ||
+        patch.name && !patch.aliases.includes(r.name)) throw new Error('Invalid Matchbox correction '+id);
+    releaseDetails[id] = {manNumber:patch.manNumber, aliases:[...(r.aliases||[]),...patch.aliases],
+      sourceRefs:[...r.sourceRefs,...patch.sourceRefs], tags:r.tags.filter(t=>t!=='Casting ID pending'),
+      ...(patch.name?{name:patch.name}:{})};
+  }
   const index = Object.fromEntries(Object.entries(maps).map(([key,map])=>
     [key,[...map.keys()].filter(id=>!prior[key].has(id)).sort()]));
   writeFileSync('catalog/history-index.json',JSON.stringify(index)+'\n');
+}
+
+// Archived reviews are local inputs. No image hosts are contacted by this build.
+export function applyReviewedMedia(media,english,batch,rows) {
+  const previous = new Set(batch.releaseIds.slice(0,baseline.hashes.images.count));
+  const published = new Map(rows.map(r=>[r.id,r]));
+  const supplements = new Map();
+  for (const [key,entry] of Object.entries(components.get('tomica').english)) {
+    english.translations[key] ??= entry;
+  }
+  for (const [i,spec] of history.photoBatches.entries()) {
+    const part = components.get(spec.input) || input(spec.input);
+    const archive = input('../catalog-image-batches/'+spec.id);
+    if (archive.brand!==spec.brand || batch.batches[i+17]?.id!==spec.id ||
+        JSON.stringify(archive.releaseIds)!==JSON.stringify(Object.keys(part.images))) {
+      throw new Error('Wrong photo archive '+spec.id);
+    }
+    for (const [id,image] of Object.entries(part.images)) {
+      const proof=part.reviews[id], row=published.get(id), asset=batch.verifiedAssets[image.url];
+      if (previous.has(id) || supplements.has(id) || !row || !image.credit ||
+          image.kind!=='release-reference' || proof?.visualReview!=='accepted' ||
+          !sha(proof.imageSha256) || asset?.sha256!==proof.imageSha256 ||
+          part.verifiedAssets[image.url]?.sha256!==asset.sha256 ||
+          archive.verifiedAssets[image.url]?.sha256!==asset.sha256 ||
+          !asset.ok || asset.width<500 || asset.height<300 || !asset.contentType.startsWith('image/')) {
+        throw new Error('Photo review failed '+id);
+      }
+      if (spec.brand==='hot-wheels') {
+        if (row.brandId!=='hot-wheels' || !row.sourceRefs.some(s=>s.sourceId==='hw-snapshot' && s.row===proof.sourceRow) ||
+            image.sourceUrl!=='https://hotwheels.fandom.com/wiki/File:'+image.url.split('/revision')[0].split('/').pop()) {
+          throw new Error('Wrong Hot Wheels image row '+id);
+        }
+      } else if (proof.sourceUrl!==image.sourceUrl || !sha(proof.sourcePageSha256) ||
+                 !row.sourceRefs.some(s=>s.url===image.sourceUrl) || proof.name!==row.name ||
+                 (spec.brand==='tomica-family' ? !row.brandId.startsWith('tomica') : row.brandId!==spec.brand)) {
+        throw new Error('Image source mismatch '+id);
+      }
+      if (spec.brand==='matchbox' && (row.year!==2026 || row.collectorNumber!==proof.catalogNumber ||
+          row.manNumber!==proof.manNumber || proof.photoType!==3 || !proof.photoCredit ||
+          !image.url.endsWith('_'+proof.photoId+'_3_'+proof.sourceRecordId+'.jpg') ||
+          !image.sourceUrl.endsWith('_'+proof.sourceRecordId+'.html') ||
+          proof.sourceThumbnailUrl!==asset.sourceThumbnailUrl || !sha(asset.thumbnailSha256) ||
+          !(asset.thumbnailMeanError>=0 && asset.thumbnailMeanError<=8))) {
+        throw new Error('Matchbox package mismatch '+id);
+      }
+      media.images[id]=image;
+      supplements.set(id,proof.imageSha256);
+    }
+  }
+  return previous;
 }

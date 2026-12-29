@@ -30,11 +30,27 @@ for rid, image in mattel['images'].items():
  media[rid] = image
 for row in data['releases']:
  row.update(data['releaseDetails'].get(row['id'], {}))
-total_photos = 5127 + len(mattel['images'])
+def history_input(name):
+ return json.loads((root/'catalog/input/history'/(name+'.json')).read_bytes())
+history_batches = history_input('index')['photoBatches']
+total_photos = 5127 + len(mattel['images']) + sum(b['limit'] for b in history_batches)
+for key,value in history_input('tomica')['english'].items():
+ english.setdefault(key,value)
 batch=json.loads((root/'catalog/input/catalog-image-batch.json').read_text());active_ids=set(batch['releaseIds']);assert batch['schema']==2 and batch['limit']==total_photos and len(active_ids)==len(batch['releaseIds'])==total_photos
-batch_ids=[rid for b in batch['batches']for rid in b['releaseIds']];assert len(batch['batches'])==17 and [b['limit']for b in batch['batches']]==[500,500,500,500,200,250,300,140,425,500,200,846,93,31,100,42,len(mattel['images'])] and all(b['limit']==len(b['releaseIds'])for b in batch['batches']);assert batch_ids==batch['releaseIds'] and len(set(batch_ids))==total_photos
+batch_ids=[rid for b in batch['batches']for rid in b['releaseIds']];assert len(batch['batches'])==17+len(history_batches) and [b['limit']for b in batch['batches']]==[500,500,500,500,200,250,300,140,425,500,200,846,93,31,100,42,len(mattel['images'])]+[b['limit'] for b in history_batches] and all(b['limit']==len(b['releaseIds'])for b in batch['batches']);assert batch_ids==batch['releaseIds'] and len(set(batch_ids))==total_photos
 for b in batch['batches']:
- assert b['id']in ['2026-10-17-001','2026-10-18-002','2026-10-18-003','2026-10-18-004','2026-10-18-005','2026-10-18-006','2026-10-23-007','2026-10-23-008','2026-10-23-009','2026-10-23-010','2026-10-23-011','2026-10-23-012','2026-10-28-013','2026-10-28-014','2026-10-28-015','2026-12-29-016','2026-12-29-017'];assert json.loads((root/'catalog/input/catalog-image-batches'/(b['id']+'.json')).read_text())['releaseIds']==b['releaseIds']
+ assert b['id']in ['2026-10-17-001','2026-10-18-002','2026-10-18-003','2026-10-18-004','2026-10-18-005','2026-10-18-006','2026-10-23-007','2026-10-23-008','2026-10-23-009','2026-10-23-010','2026-10-23-011','2026-10-23-012','2026-10-28-013','2026-10-28-014','2026-10-28-015','2026-12-29-016','2026-12-29-017']+[h['id'] for h in history_batches];assert json.loads((root/'catalog/input/catalog-image-batches'/(b['id']+'.json')).read_text())['releaseIds']==b['releaseIds']
+previous_ids=set(batch['releaseIds'][:5217])
+for spec,archive in zip(history_batches, batch['batches'][17:]):
+ part=history_input(spec['input'])
+ assert archive['id']==spec['id'] and list(part['images'])==archive['releaseIds']
+ for rid,image in part['images'].items():
+  review=part['reviews'][rid]
+  proof=batch['verifiedAssets'][image['url']]
+  assert rid not in previous_ids and image['kind']=='release-reference' and image['credit']
+  assert review['visualReview']=='accepted' and proof['sha256']==review['imageSha256']
+  assert proof['width']>=500 and proof['height']>=300 and proof['ok']
+  media[rid]=image
 rejected=json.loads((root/'catalog/input/catalog-image-rejections.json').read_text())['rejectedHashes'];assert all(batch['verifiedAssets'][media[rid]['url']]['sha256'] not in rejected for rid in active_ids)
 media={k:v for k,v in media.items()if k in active_ids};assert len(media)==total_photos and all(batch['verifiedAssets'].get(v['url'],{}).get('ok') for v in media.values())
 release_by_id={r['id']:r for r in data['releases']}
@@ -58,7 +74,7 @@ for rid,image in media.items():
  if rid in supplemental['images']:
   r=release_by_id[rid];proof=supplemental['reviews'][rid];v=batch['verifiedAssets'][image['url']]
   assert r['brandId']=='matchbox' and r['year']==2026 and image['kind']=='release-reference'
-  assert proof['catalogName']==r['name'] and proof['sourceYear']==r['year'] and int(proof['sourceNumber'].split('/')[0])==int(r['collectorNumber'].split('/')[0]) and proof['sourceNumber'].endswith('/125')
+  assert (proof['catalogName']==r['name'] or proof['catalogName'] in r.get('aliases',[])) and proof['sourceYear']==r['year'] and int(proof['sourceNumber'].split('/')[0])==int(r['collectorNumber'].split('/')[0]) and proof['sourceNumber'].endswith('/125')
   assert proof['sourceUrl']==image['sourceUrl'] and proof['url']==image['url'] and proof['sha256']==v['sha256'] and proof['sourceThumbnailUrl']==v['sourceThumbnailUrl']
   assert proof['photoType']==3 and proof['visualReview']=='accepted' and len(proof['sourcePageSha256'])==64 and image['credit']
   assert image['sourceUrl'].startswith('https://www.matchboyz.com/matchbox-by-year/2026/basic/') and image['sourceUrl'].endswith('_'+str(proof['sourceRecordId'])+'.html')

@@ -1,8 +1,8 @@
 {
   "version": "2026.12.29.3",
-  "total": 45268,
-  "castings": 11220,
-  "series": 4863,
+  "total": 46676,
+  "castings": 12551,
+  "series": 5012,
   "duplicatesMerged": 2199,
   "tomicaReferencesMerged": 130,
   "rejected": [
@@ -245,7 +245,7 @@
     {
       "brandId": "hot-wheels",
       "year": 1990,
-      "releases": 74,
+      "releases": 73,
       "seriesNumbers": 0,
       "colorKnown": 0,
       "status": "partial"
@@ -933,9 +933,9 @@
     {
       "brandId": "matchbox",
       "year": 2002,
-      "releases": 466,
+      "releases": 455,
       "seriesNumbers": 0,
-      "colorKnown": 418,
+      "colorKnown": 408,
       "status": "partial"
     },
     {
@@ -965,7 +965,7 @@
     {
       "brandId": "matchbox",
       "year": 2006,
-      "releases": 244,
+      "releases": 241,
       "seriesNumbers": 0,
       "colorKnown": 185,
       "status": "partial"
@@ -1013,7 +1013,7 @@
     {
       "brandId": "matchbox",
       "year": 2012,
-      "releases": 292,
+      "releases": 291,
       "seriesNumbers": 0,
       "colorKnown": 228,
       "status": "partial"
@@ -1021,7 +1021,7 @@
     {
       "brandId": "matchbox",
       "year": 2013,
-      "releases": 191,
+      "releases": 190,
       "seriesNumbers": 0,
       "colorKnown": 152,
       "status": "partial"
@@ -1029,7 +1029,7 @@
     {
       "brandId": "matchbox",
       "year": 2014,
-      "releases": 325,
+      "releases": 324,
       "seriesNumbers": 0,
       "colorKnown": 125,
       "status": "partial"
@@ -1069,7 +1069,7 @@
     {
       "brandId": "matchbox",
       "year": 2019,
-      "releases": 395,
+      "releases": 394,
       "seriesNumbers": 0,
       "colorKnown": 201,
       "status": "partial"
@@ -1093,7 +1093,7 @@
     {
       "brandId": "matchbox",
       "year": 2022,
-      "releases": 668,
+      "releases": 667,
       "seriesNumbers": 0,
       "colorKnown": 318,
       "status": "partial"
@@ -1101,15 +1101,15 @@
     {
       "brandId": "matchbox",
       "year": 2023,
-      "releases": 582,
+      "releases": 568,
       "seriesNumbers": 0,
-      "colorKnown": 268,
+      "colorKnown": 255,
       "status": "partial"
     },
     {
       "brandId": "matchbox",
       "year": 2024,
-      "releases": 624,
+      "releases": 623,
       "seriesNumbers": 0,
       "colorKnown": 287,
       "status": "partial"
@@ -1117,7 +1117,7 @@
     {
       "brandId": "matchbox",
       "year": 2025,
-      "releases": 592,
+      "releases": 587,
       "seriesNumbers": 0,
       "colorKnown": 320,
       "status": "partial"
@@ -1421,112 +1421,112 @@
     {
       "brandId": "tomica",
       "year": 2006,
-      "releases": 35,
-      "seriesNumbers": 35,
+      "releases": 140,
+      "seriesNumbers": 73,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2007,
-      "releases": 36,
-      "seriesNumbers": 36,
+      "releases": 129,
+      "seriesNumbers": 54,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2008,
-      "releases": 46,
-      "seriesNumbers": 46,
+      "releases": 188,
+      "seriesNumbers": 96,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2009,
-      "releases": 45,
-      "seriesNumbers": 45,
+      "releases": 134,
+      "seriesNumbers": 72,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2010,
-      "releases": 39,
-      "seriesNumbers": 39,
+      "releases": 110,
+      "seriesNumbers": 48,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2011,
-      "releases": 45,
-      "seriesNumbers": 45,
+      "releases": 104,
+      "seriesNumbers": 66,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2012,
-      "releases": 55,
-      "seriesNumbers": 55,
+      "releases": 148,
+      "seriesNumbers": 93,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2013,
-      "releases": 47,
-      "seriesNumbers": 47,
+      "releases": 117,
+      "seriesNumbers": 86,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2014,
-      "releases": 31,
-      "seriesNumbers": 31,
+      "releases": 150,
+      "seriesNumbers": 89,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2015,
-      "releases": 50,
-      "seriesNumbers": 50,
+      "releases": 222,
+      "seriesNumbers": 119,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2016,
-      "releases": 41,
-      "seriesNumbers": 41,
+      "releases": 199,
+      "seriesNumbers": 86,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2017,
-      "releases": 43,
-      "seriesNumbers": 43,
+      "releases": 157,
+      "seriesNumbers": 101,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2018,
-      "releases": 46,
-      "seriesNumbers": 46,
+      "releases": 114,
+      "seriesNumbers": 66,
       "colorKnown": 0,
       "status": "partial"
     },
     {
       "brandId": "tomica",
       "year": 2019,
-      "releases": 40,
-      "seriesNumbers": 40,
+      "releases": 127,
+      "seriesNumbers": 68,
       "colorKnown": 0,
       "status": "partial"
     },
@@ -1589,16 +1589,16 @@
     {
       "brandId": "tomica-limited-vintage",
       "year": 2004,
-      "releases": 26,
-      "seriesNumbers": 25,
+      "releases": 28,
+      "seriesNumbers": 27,
       "colorKnown": 6,
       "status": "partial"
     },
     {
       "brandId": "tomica-limited-vintage",
       "year": 2005,
-      "releases": 13,
-      "seriesNumbers": 11,
+      "releases": 18,
+      "seriesNumbers": 16,
       "colorKnown": 0,
       "status": "partial"
     },
@@ -1693,8 +1693,8 @@
     {
       "brandId": "tomica-limited-vintage",
       "year": 2017,
-      "releases": 77,
-      "seriesNumbers": 68,
+      "releases": 78,
+      "seriesNumbers": 69,
       "colorKnown": 43,
       "status": "partial"
     },

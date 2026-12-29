@@ -7,5 +7,36 @@
     "matchbox",
     "tomica"
   ],
-  "photoBatches": []
+  "photoBatches": [
+    {
+      "input": "mini-gt",
+      "brand": "mini-gt",
+      "id": "2026-12-29-018",
+      "limit": 1047
+    },
+    {
+      "input": "matchbox-photos",
+      "brand": "matchbox",
+      "id": "2026-12-29-019",
+      "limit": 165
+    },
+    {
+      "input": "tomica",
+      "brand": "tomica-family",
+      "id": "2026-12-29-020",
+      "limit": 45
+    },
+    {
+      "input": "prior-photos",
+      "brand": "tomica-family",
+      "id": "2026-12-29-021",
+      "limit": 1007
+    },
+    {
+      "input": "hot-wheels-photos",
+      "brand": "hot-wheels",
+      "id": "2026-12-29-022",
+      "limit": 11760
+    }
+  ]
 }
