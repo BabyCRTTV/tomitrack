@@ -1,0 +1,3771 @@
+{
+  "schema": 1,
+  "checkedAt": "2026-12-29T05:45:08+00:00",
+  "cutoff": "2026-12-29",
+  "tomica": {
+    "releases": [
+      {
+        "id": "tm-93de933489339a6f68e8",
+        "name": "LV-N292e 日野プロフィア 40ft海上コンテナトレーラ(東邦車輛TC36H1C34)(青)",
+        "brandId": "tomica-limited-vintage",
+        "castingId": "tm-c-a364bf15ed478e2c914a",
+        "seriesId": "tomica-limited-vintage-2026-9a9cfb57d18299f6064c",
+        "year": 2026,
+        "categoryId": "vintage-neo",
+        "productCode": "LV-N292e",
+        "manNumber": "",
+        "collectorNumber": "LV-N292e",
+        "seriesNumber": "LV-N292e",
+        "color": "青",
+        "variant": "",
+        "aliases": [
+          "LV-N292e Hino Profia with 40 ft Container Trailer (Toho Car TC36H1C34) (Blue)"
+        ],
+        "releaseDate": "2026-10",
+        "scale": "1:64",
+        "tags": [
+          "Manufacturer catalog reference"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "tomytec-catalog",
+            "url": "https://minicar.tomytec.co.jp/product/detail.html?id=2126",
+            "evidence": "Official product detail lists the release month and scale. The primary product image identifies the JAN."
+          }
+        ]
+      },
+      {
+        "id": "tm-82dcadb4370b71bf3312",
+        "name": "LV-N379a 日産 PAO(アクアグレー)1989年式",
+        "brandId": "tomica-limited-vintage",
+        "castingId": "tm-c-076313c81c633569147f",
+        "seriesId": "tomica-limited-vintage-2026-9a9cfb57d18299f6064c",
+        "year": 2026,
+        "categoryId": "vintage-neo",
+        "productCode": "LV-N379a",
+        "manNumber": "",
+        "collectorNumber": "LV-N379a",
+        "seriesNumber": "LV-N379a",
+        "color": "アクアグレー",
+        "variant": "",
+        "aliases": [
+          "LV-N379a Nissan PAO (Aqua Gray) 1989"
+        ],
+        "releaseDate": "2026-10",
+        "scale": "1:64",
+        "tags": [
+          "Manufacturer catalog reference"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "tomytec-catalog",
+            "url": "https://minicar.tomytec.co.jp/product/detail.html?id=2129",
+            "evidence": "Official product detail lists the release month and scale. The primary product image identifies the JAN."
+          }
+        ]
+      },
+      {
+        "id": "tm-9849a0881ffbeeedd81b",
+        "name": "LV-N379b 日産 PAO(テラコッタ)1989年式",
+        "brandId": "tomica-limited-vintage",
+        "castingId": "tm-c-076313c81c633569147f",
+        "seriesId": "tomica-limited-vintage-2026-9a9cfb57d18299f6064c",
+        "year": 2026,
+        "categoryId": "vintage-neo",
+        "productCode": "LV-N379b",
+        "manNumber": "",
+        "collectorNumber": "LV-N379b",
+        "seriesNumber": "LV-N379b",
+        "color": "テラコッタ",
+        "variant": "",
+        "aliases": [
+          "LV-N379b Nissan PAO (Terracotta) 1989"
+        ],
+        "releaseDate": "2026-10",
+        "scale": "1:64",
+        "tags": [
+          "Manufacturer catalog reference"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "tomytec-catalog",
+            "url": "https://minicar.tomytec.co.jp/product/detail.html?id=2130",
+            "evidence": "Official product detail lists the release month and scale. The primary product image identifies the JAN."
+          }
+        ]
+      },
+      {
+        "id": "tm-401e483440d6c660c533",
+        "name": "LV-N275c ランチア テーマ 8.32 フェーズII(赤)",
+        "brandId": "tomica-limited-vintage",
+        "castingId": "tm-c-4cac67e0291b5334c3f2",
+        "seriesId": "tomica-limited-vintage-2026-9a9cfb57d18299f6064c",
+        "year": 2026,
+        "categoryId": "vintage-neo",
+        "productCode": "LV-N275c",
+        "manNumber": "",
+        "collectorNumber": "LV-N275c",
+        "seriesNumber": "LV-N275c",
+        "color": "赤",
+        "variant": "",
+        "aliases": [
+          "LV-N275c Lancia Thema 8.32 Phase II (Red)"
+        ],
+        "releaseDate": "2026-10",
+        "scale": "1:64",
+        "tags": [
+          "Manufacturer catalog reference"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "tomytec-catalog",
+            "url": "https://minicar.tomytec.co.jp/product/detail.html?id=2131",
+            "evidence": "Official product detail lists the release month and scale. The primary product image identifies the JAN."
+          }
+        ]
+      },
+      {
+        "id": "tm-d2f7cccfecf89d3b4639",
+        "name": "LV-N277c ランチア テーマ 8.32 フェーズI(黒)",
+        "brandId": "tomica-limited-vintage",
+        "castingId": "tm-c-3046926c4c177d90f446",
+        "seriesId": "tomica-limited-vintage-2026-9a9cfb57d18299f6064c",
+        "year": 2026,
+        "categoryId": "vintage-neo",
+        "productCode": "LV-N277c",
+        "manNumber": "",
+        "collectorNumber": "LV-N277c",
+        "seriesNumber": "LV-N277c",
+        "color": "黒",
+        "variant": "",
+        "aliases": [
+          "LV-N277c Lancia Thema 8.32 Phase I (Black)"
+        ],
+        "releaseDate": "2026-10",
+        "scale": "1:64",
+        "tags": [
+          "Manufacturer catalog reference"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "tomytec-catalog",
+            "url": "https://minicar.tomytec.co.jp/product/detail.html?id=2132",
+            "evidence": "Official product detail lists the release month and scale. The primary product image identifies the JAN."
+          }
+        ]
+      },
+      {
+        "id": "tm-56bb7706d1bb00b172ea",
+        "name": "LV-N378a トヨタ クラウンエステート ロイヤルサルーン (白/銀)2000年式",
+        "brandId": "tomica-limited-vintage",
+        "castingId": "tm-c-d4d2f7fbe9b96ad452de",
+        "seriesId": "tomica-limited-vintage-2026-9a9cfb57d18299f6064c",
+        "year": 2026,
+        "categoryId": "vintage-neo",
+        "productCode": "LV-N378a",
+        "manNumber": "",
+        "collectorNumber": "LV-N378a",
+        "seriesNumber": "LV-N378a",
+        "color": "白/銀",
+        "variant": "",
+        "aliases": [
+          "LV-N378a Toyota Crown Estate Royal Saloon (White / Silver) 2000"
+        ],
+        "releaseDate": "2026-10",
+        "scale": "1:64",
+        "tags": [
+          "Manufacturer catalog reference"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "tomytec-catalog",
+            "url": "https://minicar.tomytec.co.jp/product/detail.html?id=2133",
+            "evidence": "Official product detail lists the release month and scale. The primary product image identifies the JAN."
+          }
+        ]
+      },
+      {
+        "id": "tm-d86b19c03abca8daf587",
+        "name": "LV-N378b トヨタ クラウンエステート ロイヤルサルーン(紺)2000年式",
+        "brandId": "tomica-limited-vintage",
+        "castingId": "tm-c-d4d2f7fbe9b96ad452de",
+        "seriesId": "tomica-limited-vintage-2026-9a9cfb57d18299f6064c",
+        "year": 2026,
+        "categoryId": "vintage-neo",
+        "productCode": "LV-N378b",
+        "manNumber": "",
+        "collectorNumber": "LV-N378b",
+        "seriesNumber": "LV-N378b",
+        "color": "紺",
+        "variant": "",
+        "aliases": [
+          "LV-N378b Toyota Crown Estate Royal Saloon (Navy Blue) 2000"
+        ],
+        "releaseDate": "2026-10",
+        "scale": "1:64",
+        "tags": [
+          "Manufacturer catalog reference"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "tomytec-catalog",
+            "url": "https://minicar.tomytec.co.jp/product/detail.html?id=2134",
+            "evidence": "Official product detail lists the release month and scale. The primary product image identifies the JAN."
+          }
+        ]
+      },
+      {
+        "id": "tm-4557d3f9a682db736d08",
+        "name": "LV-N380a 日産 スカイライン ハードトップ 2000GT-R RSワタナベホイール装着車(白)72年式",
+        "brandId": "tomica-limited-vintage",
+        "castingId": "tm-c-63ea998d0249c01ac8fe",
+        "seriesId": "tomica-limited-vintage-2026-9a9cfb57d18299f6064c",
+        "year": 2026,
+        "categoryId": "vintage-neo",
+        "productCode": "LV-N380a",
+        "manNumber": "",
+        "collectorNumber": "LV-N380a",
+        "seriesNumber": "LV-N380a",
+        "color": "白",
+        "variant": "",
+        "aliases": [
+          "LV-N380a Nissan Skyline Hardtop 2000GT-R with RS Watanabe Wheels (White) 1972"
+        ],
+        "releaseDate": "2026-10",
+        "scale": "1:64",
+        "tags": [
+          "Manufacturer catalog reference"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "tomytec-catalog",
+            "url": "https://minicar.tomytec.co.jp/product/detail.html?id=2135",
+            "evidence": "Official product detail lists the release month and scale. The primary product image identifies the JAN."
+          }
+        ]
+      },
+      {
+        "id": "tm-5232cfcc1c01c4040d31",
+        "name": "LV-N 荻窪魂Vol.11 日産 スカイライン ハードトップ 2000GT-R(銀)1972年式",
+        "brandId": "tomica-limited-vintage",
+        "castingId": "tm-c-cc0d9d7ce6545f994227",
+        "seriesId": "tomica-limited-vintage-2026-9a9cfb57d18299f6064c",
+        "year": 2026,
+        "categoryId": "vintage-neo",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "銀",
+        "variant": "",
+        "aliases": [
+          "LV-N Ogikubo Spirit Vol. 11 Nissan Skyline Hardtop 2000GT-R (Silver) 1972"
+        ],
+        "releaseDate": "2026-10",
+        "scale": "1:64",
+        "tags": [
+          "Manufacturer catalog reference"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "tomytec-catalog",
+            "url": "https://minicar.tomytec.co.jp/product/detail.html?id=2136",
+            "evidence": "Official product detail lists the release month and scale. The primary product image identifies the JAN."
+          }
+        ]
+      },
+      {
+        "id": "tm-c29f0ce76fe50a5b124f",
+        "name": "トミカラマ ヴィンテージ14a 大黒パーキングエリア マットC(日産 スカイライン GT-R カスタムホイール仕様 付属)",
+        "brandId": "tomica-limited-vintage",
+        "castingId": "tm-c-37a7c26b52cd4eef466f",
+        "seriesId": "tomica-limited-vintage-2026-796ac7135420095406bf",
+        "year": 2026,
+        "categoryId": "vintage-special",
+        "productCode": "14a",
+        "manNumber": "",
+        "collectorNumber": "14a",
+        "seriesNumber": "14a",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Tomicarama Vintage 14a Daikoku Parking Area Mat C with Nissan Skyline GT-R (Custom Wheels)"
+        ],
+        "releaseDate": "2026-10",
+        "scale": "1:64",
+        "tags": [
+          "Manufacturer catalog reference"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "tomytec-catalog",
+            "url": "https://minicar.tomytec.co.jp/product/detail.html?id=2137",
+            "evidence": "Official product detail lists the release month and scale. The primary product image identifies the JAN."
+          }
+        ]
+      },
+      {
+        "id": "tm-438d4cdbc60d7abc2f4d",
+        "name": "トミカラマ ヴィンテージ15a 大黒パーキングエリア マットD(ホンダ シビック タイプR カスタム仕様 付属)",
+        "brandId": "tomica-limited-vintage",
+        "castingId": "tm-c-c087e3fbd6a9bb7a023b",
+        "seriesId": "tomica-limited-vintage-2026-796ac7135420095406bf",
+        "year": 2026,
+        "categoryId": "vintage-special",
+        "productCode": "15a",
+        "manNumber": "",
+        "collectorNumber": "15a",
+        "seriesNumber": "15a",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Tomicarama Vintage 15a Daikoku Parking Area Mat D with Custom Honda Civic Type R"
+        ],
+        "releaseDate": "2026-10",
+        "scale": "1:64",
+        "tags": [
+          "Manufacturer catalog reference"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "tomytec-catalog",
+            "url": "https://minicar.tomytec.co.jp/product/detail.html?id=2138",
+            "evidence": "Official product detail lists the release month and scale. The primary product image identifies the JAN."
+          }
+        ]
+      },
+      {
+        "id": "tm-749d0994943b808c56cc",
+        "name": "LV-216b トヨタ救急車 FS55V型(本田消防署)",
+        "brandId": "tomica-limited-vintage",
+        "castingId": "tm-c-0d08fefdf75c07282fad",
+        "seriesId": "tomica-limited-vintage-2026-7e16166b0e324370c2a3",
+        "year": 2026,
+        "categoryId": "vintage",
+        "productCode": "LV-216b",
+        "manNumber": "",
+        "collectorNumber": "LV-216b",
+        "seriesNumber": "LV-216b",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "LV-216b Toyota Ambulance FS55V (Honden Fire Station)"
+        ],
+        "releaseDate": "2026-10",
+        "scale": "1:64",
+        "tags": [
+          "Manufacturer catalog reference"
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "tomytec-catalog",
+            "url": "https://minicar.tomytec.co.jp/product/detail.html?id=2140",
+            "evidence": "Official product detail lists the release month and scale. The primary product image identifies the JAN."
+          }
+        ]
+      },
+      {
+        "id": "tm-47e725a4ea9678931fdd",
+        "name": "スバル フォレスター",
+        "brandId": "tomica",
+        "castingId": "tm-c-69689ce4b33ab4d8b45a",
+        "seriesId": "tomica-2026-b7b20866bac4ca6a0b8f",
+        "year": 2026,
+        "categoryId": "mainline",
+        "productCode": "85",
+        "manNumber": "",
+        "collectorNumber": "85",
+        "seriesNumber": "85",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Subaru Forester"
+        ],
+        "releaseDate": "2026-11-21",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 1
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810092421/"
+          }
+        ]
+      },
+      {
+        "id": "tm-5506e6be4e2a42001086",
+        "name": "植木屋さんトラック",
+        "brandId": "tomica",
+        "castingId": "tm-c-6ff7eb8f9bcaf5d98d8e",
+        "seriesId": "tomica-2026-b7b20866bac4ca6a0b8f",
+        "year": 2026,
+        "categoryId": "mainline",
+        "productCode": "114",
+        "manNumber": "",
+        "collectorNumber": "114",
+        "seriesNumber": "114",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Gardener’s Truck",
+          "Landscaper Truck",
+          "Gardener Truck"
+        ],
+        "releaseDate": "2026-11-21",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 2
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810224082/"
+          }
+        ]
+      },
+      {
+        "id": "tm-de0f866c3876b288a317",
+        "name": "トミカ クロスレスキュー クロスレスキュー ドラゴン&タイガーチーム トミカセット",
+        "brandId": "tomica",
+        "castingId": "tm-c-1097197b21b8aa08e4cc",
+        "seriesId": "tomica-2026-e0457707e6f43735331d",
+        "year": 2026,
+        "categoryId": "playsets",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Tomica Cross Rescue Dragon & Tiger Team Set",
+          "Tomica Xross Rescue Dragon & Tiger Team Set"
+        ],
+        "releaseDate": "2026-11-21",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 3
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810062486/"
+          }
+        ]
+      },
+      {
+        "id": "tm-e0cc656453f391982631",
+        "name": "トミカ クロスレスキュー クロスレスキュー タイガーチーム トミカセット",
+        "brandId": "tomica",
+        "castingId": "tm-c-ab38fb023e966dffc982",
+        "seriesId": "tomica-2026-e0457707e6f43735331d",
+        "year": 2026,
+        "categoryId": "playsets",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Tomica Cross Rescue Tiger Team Set",
+          "Tomica Xross Rescue Tiger Team Set"
+        ],
+        "releaseDate": "2026-11-21",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 4
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810062479/"
+          }
+        ]
+      },
+      {
+        "id": "tm-2908654d330d2f6b012f",
+        "name": "トミカ クロスレスキュー クロスコプター",
+        "brandId": "tomica",
+        "castingId": "tm-c-71d02549fdb03f2b3806",
+        "seriesId": "tomica-2026-2679a3302a7e9e7bbdb0",
+        "year": 2026,
+        "categoryId": "other",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Tomica Cross Rescue Cross Copter",
+          "Tomica Xross Rescue Xross Copter"
+        ],
+        "releaseDate": "2026-11-21",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 5
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810062318/"
+          }
+        ]
+      },
+      {
+        "id": "tm-4710432d4c43c032f906",
+        "name": "トミカ クロスレスキュー クロスグリッター",
+        "brandId": "tomica",
+        "castingId": "tm-c-2eece807ad0b936a639d",
+        "seriesId": "tomica-2026-2679a3302a7e9e7bbdb0",
+        "year": 2026,
+        "categoryId": "other",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Tomica Cross Rescue Cross Glitter",
+          "Tomica Xross Rescue Xross Glitter"
+        ],
+        "releaseDate": "2026-11-21",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 6
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810062059/"
+          }
+        ]
+      },
+      {
+        "id": "tm-f19b5e0c17d5f118010f",
+        "name": "トミカ クロスレスキュー クロスドクター",
+        "brandId": "tomica",
+        "castingId": "tm-c-409edb51a050256291bd",
+        "seriesId": "tomica-2026-2679a3302a7e9e7bbdb0",
+        "year": 2026,
+        "categoryId": "other",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Tomica Cross Rescue Cross Doctor",
+          "Tomica Xross Rescue Xross Doctor"
+        ],
+        "releaseDate": "2026-11-21",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 7
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810062042/"
+          }
+        ]
+      },
+      {
+        "id": "tm-07da047c50303f86d9bc",
+        "name": "トミカ・プラレールブロック フリースタイル ショベルカーセット",
+        "brandId": "tomica",
+        "castingId": "tm-c-5d2efe7f324e9394f34a",
+        "seriesId": "tomica-2026-a6b1ac7d10adbfe1003e",
+        "year": 2026,
+        "categoryId": "playsets",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Tomica Plarail Block Freestyle Excavator Set"
+        ],
+        "releaseDate": "2026-11-07",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 8
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810080206/"
+          }
+        ]
+      },
+      {
+        "id": "tm-1ca9c051a88301e114a0",
+        "name": "トミカ・プラレールブロック フリースタイル モンスタートラックセット",
+        "brandId": "tomica",
+        "castingId": "tm-c-7126f079841998e5ab09",
+        "seriesId": "tomica-2026-a6b1ac7d10adbfe1003e",
+        "year": 2026,
+        "categoryId": "playsets",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Tomica Plarail Block Freestyle Monster Truck Set"
+        ],
+        "releaseDate": "2026-11-21",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 9
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810059929/"
+          }
+        ]
+      },
+      {
+        "id": "tm-d6cd200729bc20bf4bba",
+        "name": "トミカ・プラレールブロック フリースタイル エアプレインセット",
+        "brandId": "tomica",
+        "castingId": "tm-c-21fcd3b1b70f22ebd574",
+        "seriesId": "tomica-2026-a6b1ac7d10adbfe1003e",
+        "year": 2026,
+        "categoryId": "playsets",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Tomica Plarail Block Freestyle Airplane Set"
+        ],
+        "releaseDate": "2026-11-21",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 10
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810059912/"
+          }
+        ]
+      },
+      {
+        "id": "tm-5e5e5360be486974e66a",
+        "name": "ディズニートミカパレード SP ミッキーマウス(クリスマスエディション2026)",
+        "brandId": "tomica",
+        "castingId": "tm-c-8c4feb8c675a54be1062",
+        "seriesId": "tomica-2026-333402231d9b7d12c6e1",
+        "year": 2026,
+        "categoryId": "character",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Disney Tomica Parade SP Mickey Mouse (Christmas Edition 2026)"
+        ],
+        "releaseDate": "2026-11-07",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 11
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810067757/"
+          }
+        ]
+      },
+      {
+        "id": "tm-9f448a3dbc9333caa865",
+        "name": "ディズニートミカパレード SP ドナルドダック(クリスマスエディション2026)",
+        "brandId": "tomica",
+        "castingId": "tm-c-99ddfd5aa4f842ef981e",
+        "seriesId": "tomica-2026-333402231d9b7d12c6e1",
+        "year": 2026,
+        "categoryId": "character",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Disney Tomica Parade SP Donald Duck (Christmas Edition 2026)"
+        ],
+        "releaseDate": "2026-11-07",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 12
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810067764/"
+          }
+        ]
+      },
+      {
+        "id": "tm-120c587197c88511df0d",
+        "name": "トーマストミカ えほんパーシー",
+        "brandId": "tomica",
+        "castingId": "tm-c-ec7247dfeb27f5885d9a",
+        "seriesId": "tomica-2026-23220abfc0428cdce821",
+        "year": 2026,
+        "categoryId": "character",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Thomas Tomica Storybook Percy"
+        ],
+        "releaseDate": "2026-11-21",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 13
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810072102/"
+          }
+        ]
+      },
+      {
+        "id": "tm-6c56397fa11880b96b71",
+        "name": "カーズ トミカ 洗車場",
+        "brandId": "tomica",
+        "castingId": "tm-c-fc2e3c610a65ebf1f64c",
+        "seriesId": "tomica-2026-72e786a9ae5ab2c9fd68",
+        "year": 2026,
+        "categoryId": "character",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Cars Tomica Car Wash"
+        ],
+        "releaseDate": "2026-12-12",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 14
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810086215/"
+          }
+        ]
+      },
+      {
+        "id": "tm-bc06b39dc77aed0a6f2b",
+        "name": "ホンダ S660",
+        "brandId": "tomica",
+        "castingId": "tm-c-778397f62c1a39376317",
+        "seriesId": "tomica-2026-df5d6354f034613ea0c3",
+        "year": 2026,
+        "categoryId": "premium",
+        "productCode": "29",
+        "manNumber": "",
+        "collectorNumber": "29",
+        "seriesNumber": "29",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Honda S660"
+        ],
+        "releaseDate": "2026-12-19",
+        "scale": "1:54",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 15
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810072072/"
+          }
+        ]
+      },
+      {
+        "id": "tm-c93e39087eb3702a9ce9",
+        "name": "トミカプレミアムRacing #23 MOTUL AUTECH GT-R",
+        "brandId": "tomica",
+        "castingId": "tm-c-2f0e1968cc71a8c84d69",
+        "seriesId": "tomica-2026-7605477f313411b3029b",
+        "year": 2026,
+        "categoryId": "premium",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Tomica Premium Racing #23 MOTUL AUTECH GT-R"
+        ],
+        "releaseDate": "2026-11-21",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 16
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810070795/"
+          }
+        ]
+      },
+      {
+        "id": "tm-8338580dc6643850ad0f",
+        "name": "トミカプレミアムRacing カストロール トムス スープラ 36号車",
+        "brandId": "tomica",
+        "castingId": "tm-c-649606458c488c270132",
+        "seriesId": "tomica-2026-7605477f313411b3029b",
+        "year": 2026,
+        "categoryId": "premium",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Tomica Premium Racing Castrol TOM’S Supra #36"
+        ],
+        "releaseDate": "2026-11-21",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 17
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810097815/"
+          }
+        ]
+      },
+      {
+        "id": "tm-9897f3fcdfedfcd27058",
+        "name": "tomicaトランスポーター レイブリッグ NSX-GT",
+        "brandId": "tomica",
+        "castingId": "tm-c-8a6885197dec7d9ca6c8",
+        "seriesId": "tomica-2026-69fda8dfbf676ba3d570",
+        "year": 2026,
+        "categoryId": "premium",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Tomica Transporter RAYBRIG NSX-GT"
+        ],
+        "releaseDate": "2026-11-21",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 18
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810058007/"
+          }
+        ]
+      },
+      {
+        "id": "tm-81ee8688fa1d09deef38",
+        "name": "タカラトミーモールオリジナル クリスマスギフトセット",
+        "brandId": "tomica",
+        "castingId": "tm-c-93142d5bebd76624c60e",
+        "seriesId": "tomica-2026-50be2676837a19d4f4c5",
+        "year": 2026,
+        "categoryId": "multipack",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Takara Tomy Mall Christmas Gift Set 2026"
+        ],
+        "releaseDate": "2026-11-28",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 19
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810077992/"
+          }
+        ]
+      },
+      {
+        "id": "tm-6e5f93fadb41b3e515fa",
+        "name": "タカラトミーモールオリジナル 復刻版 トミカプレミアム 日産 スカイライン 2000 ターボ GT-E·S",
+        "brandId": "tomica",
+        "castingId": "tm-c-6473f3897f44e2367ce8",
+        "seriesId": "tomica-2026-ca792f8ff9666a89202b",
+        "year": 2026,
+        "categoryId": "exclusive",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Takara Tomy Mall Reissue Tomica Premium Nissan Skyline 2000 Turbo GT-E·S"
+        ],
+        "releaseDate": "2026-11-28",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 20
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810064527/"
+          }
+        ]
+      },
+      {
+        "id": "tm-408df54ac2477584bbcc",
+        "name": "タカラトミーモールオリジナル トミカプレミアムRacing #3 CRAFTSPORTS MOTUL GT-R",
+        "brandId": "tomica",
+        "castingId": "tm-c-b829f8595c4bb34662bc",
+        "seriesId": "tomica-2026-7605477f313411b3029b",
+        "year": 2026,
+        "categoryId": "premium",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Takara Tomy Mall Tomica Premium Racing #3 CRAFTSPORTS MOTUL GT-R"
+        ],
+        "releaseDate": "2026-11-28",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 21
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810070788/"
+          }
+        ]
+      },
+      {
+        "id": "tm-e7b47f3b5d4789d66c76",
+        "name": "タカラトミーモールオリジナル トミカREBORN 三菱 パジェロ メタルトップ",
+        "brandId": "tomica",
+        "castingId": "tm-c-1812637cb53273fc3caa",
+        "seriesId": "tomica-2026-ea3221d29e137bc8d153",
+        "year": 2026,
+        "categoryId": "other",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "Takara Tomy Mall Original",
+        "aliases": [
+          "Takara Tomy Mall Tomica Reborn Mitsubishi Pajero Metal Top"
+        ],
+        "releaseDate": "2026-11-28",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 22
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810079262/"
+          }
+        ]
+      },
+      {
+        "id": "tm-94d531fb028d575cafb6",
+        "name": "miffy style オリジナル ドリームトミカ ミッフィー(レッド)",
+        "brandId": "tomica",
+        "castingId": "tm-c-9deebdfca7b9a3660d39",
+        "seriesId": "tomica-2026-ca792f8ff9666a89202b",
+        "year": 2026,
+        "categoryId": "exclusive",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Miffy Style Original Dream Tomica Miffy (Red)"
+        ],
+        "releaseDate": "2026-11-07",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 23
+          }
+        ]
+      },
+      {
+        "id": "tm-c8fb662bd5184daf28a3",
+        "name": "エディオンオリジナル 日産 シルビア(S15)",
+        "brandId": "tomica",
+        "castingId": "tm-c-fd9ab51535ed5f23049a",
+        "seriesId": "tomica-2026-ca792f8ff9666a89202b",
+        "year": 2026,
+        "categoryId": "exclusive",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Edion Original Nissan Silvia (S15)"
+        ],
+        "releaseDate": "2026-11-21",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 24
+          }
+        ]
+      },
+      {
+        "id": "tm-599fede2b45b86280792",
+        "name": "ジョーシンオリジナル トヨタ プリウスPHV GR SPORT",
+        "brandId": "tomica",
+        "castingId": "tm-c-5af9015015ec860d89c5",
+        "seriesId": "tomica-2026-ca792f8ff9666a89202b",
+        "year": 2026,
+        "categoryId": "exclusive",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Joshin Original Toyota Prius PHV GR Sport"
+        ],
+        "releaseDate": "2026-11-28",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 25
+          }
+        ]
+      },
+      {
+        "id": "tm-6b21bd0795cae0e92a7f",
+        "name": "AEON NO.89 マツダ3 メキシコ警察パトロールカーデザイン仕様",
+        "brandId": "tomica",
+        "castingId": "tm-c-02d89453c730161b0414",
+        "seriesId": "tomica-2026-ca792f8ff9666a89202b",
+        "year": 2026,
+        "categoryId": "exclusive",
+        "productCode": "",
+        "manNumber": "",
+        "collectorNumber": "",
+        "seriesNumber": "",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "AEON No.89 Mazda3 Mexican Police Patrol Car"
+        ],
+        "releaseDate": "2026-11-28",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 26
+          }
+        ]
+      },
+      {
+        "id": "tm-1513fab29551f831e5a0",
+        "name": "スバル フォレスター(初回特別仕様)",
+        "brandId": "tomica",
+        "castingId": "tm-c-69689ce4b33ab4d8b45a",
+        "seriesId": "tomica-2026-b7b20866bac4ca6a0b8f",
+        "year": 2026,
+        "categoryId": "mainline",
+        "productCode": "85",
+        "manNumber": "",
+        "collectorNumber": "85",
+        "seriesNumber": "85",
+        "color": "",
+        "variant": "First Special Edition",
+        "aliases": [
+          "Subaru Forester (First Special Edition)"
+        ],
+        "releaseDate": "2026-11-21",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 1
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810092155/"
+          }
+        ]
+      },
+      {
+        "id": "tm-84476739a5aa0444ce97",
+        "name": "ホンダ S660(トミカプレミアム発売記念仕様)",
+        "brandId": "tomica",
+        "castingId": "tm-c-778397f62c1a39376317",
+        "seriesId": "tomica-2026-df5d6354f034613ea0c3",
+        "year": 2026,
+        "categoryId": "premium",
+        "productCode": "29",
+        "manNumber": "",
+        "collectorNumber": "29",
+        "seriesNumber": "29",
+        "color": "",
+        "variant": "Launch Edition",
+        "aliases": [
+          "Honda S660 (Launch Edition)",
+          "Honda S660 Release Commemorative Edition"
+        ],
+        "releaseDate": "2026-12-19",
+        "scale": "1:54",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+            "row": 15
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810064626/"
+          }
+        ]
+      },
+      {
+        "id": "tm-ebd64f808953320e04c3",
+        "name": "三菱 デリカミニ",
+        "brandId": "tomica",
+        "castingId": "tm-c-d8fe8d6b9b1aab4315d9",
+        "seriesId": "tomica-2026-b7b20866bac4ca6a0b8f",
+        "year": 2026,
+        "categoryId": "mainline",
+        "productCode": "30",
+        "manNumber": "",
+        "collectorNumber": "30",
+        "seriesNumber": "30",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Mitsubishi Delica Mini"
+        ],
+        "releaseDate": "2026-11-28",
+        "scale": "",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2610.htm",
+            "row": 1
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810092445/"
+          }
+        ]
+      },
+      {
+        "id": "tm-b473456f9eb8f6f46625",
+        "name": "トヨタ ハイエース",
+        "brandId": "tomica",
+        "castingId": "tm-c-70bb0f0606978642b93a",
+        "seriesId": "tomica-2026-df5d6354f034613ea0c3",
+        "year": 2026,
+        "categoryId": "premium",
+        "productCode": "15",
+        "manNumber": "",
+        "collectorNumber": "15",
+        "seriesNumber": "15",
+        "color": "",
+        "variant": "",
+        "aliases": [
+          "Toyota Hiace"
+        ],
+        "releaseDate": "2026-11-28",
+        "scale": "1:64",
+        "tags": [
+          "Manufacturer release date verified. Local availability varies."
+        ],
+        "regions": [],
+        "sourceRefs": [
+          {
+            "sourceId": "takara-tomica-new",
+            "url": "https://www.takaratomy.co.jp/products/tomica/new/2610.htm",
+            "row": 14
+          },
+          {
+            "sourceId": "takara-tomica-mall",
+            "url": "https://takaratomymall.jp/shop/g/g4904810072065/"
+          }
+        ]
+      }
+    ],
+    "castings": [
+      {
+        "id": "tm-c-076313c81c633569147f",
+        "brandId": "tomica-limited-vintage",
+        "name": "LV-N379a 日産 PAO(アクアグレー)1989年式",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-d4d2f7fbe9b96ad452de",
+        "brandId": "tomica-limited-vintage",
+        "name": "LV-N378a トヨタ クラウンエステート ロイヤルサルーン (白/銀)2000年式",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-63ea998d0249c01ac8fe",
+        "brandId": "tomica-limited-vintage",
+        "name": "LV-N380a 日産 スカイライン ハードトップ 2000GT-R RSワタナベホイール装着車(白)72年式",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-cc0d9d7ce6545f994227",
+        "brandId": "tomica-limited-vintage",
+        "name": "LV-N 荻窪魂Vol.11 日産 スカイライン ハードトップ 2000GT-R(銀)1972年式",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-37a7c26b52cd4eef466f",
+        "brandId": "tomica-limited-vintage",
+        "name": "トミカラマ ヴィンテージ14a 大黒パーキングエリア マットC(日産 スカイライン GT-R カスタムホイール仕様 付属)",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-c087e3fbd6a9bb7a023b",
+        "brandId": "tomica-limited-vintage",
+        "name": "トミカラマ ヴィンテージ15a 大黒パーキングエリア マットD(ホンダ シビック タイプR カスタム仕様 付属)",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-69689ce4b33ab4d8b45a",
+        "brandId": "tomica",
+        "name": "スバル フォレスター",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-6ff7eb8f9bcaf5d98d8e",
+        "brandId": "tomica",
+        "name": "植木屋さんトラック",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-1097197b21b8aa08e4cc",
+        "brandId": "tomica",
+        "name": "トミカ クロスレスキュー クロスレスキュー ドラゴン&タイガーチーム トミカセット",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-ab38fb023e966dffc982",
+        "brandId": "tomica",
+        "name": "トミカ クロスレスキュー クロスレスキュー タイガーチーム トミカセット",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-71d02549fdb03f2b3806",
+        "brandId": "tomica",
+        "name": "トミカ クロスレスキュー クロスコプター",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-2eece807ad0b936a639d",
+        "brandId": "tomica",
+        "name": "トミカ クロスレスキュー クロスグリッター",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-409edb51a050256291bd",
+        "brandId": "tomica",
+        "name": "トミカ クロスレスキュー クロスドクター",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-5d2efe7f324e9394f34a",
+        "brandId": "tomica",
+        "name": "トミカ・プラレールブロック フリースタイル ショベルカーセット",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-7126f079841998e5ab09",
+        "brandId": "tomica",
+        "name": "トミカ・プラレールブロック フリースタイル モンスタートラックセット",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-21fcd3b1b70f22ebd574",
+        "brandId": "tomica",
+        "name": "トミカ・プラレールブロック フリースタイル エアプレインセット",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-8c4feb8c675a54be1062",
+        "brandId": "tomica",
+        "name": "ディズニートミカパレード SP ミッキーマウス(クリスマスエディション2026)",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-99ddfd5aa4f842ef981e",
+        "brandId": "tomica",
+        "name": "ディズニートミカパレード SP ドナルドダック(クリスマスエディション2026)",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-ec7247dfeb27f5885d9a",
+        "brandId": "tomica",
+        "name": "トーマストミカ えほんパーシー",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-fc2e3c610a65ebf1f64c",
+        "brandId": "tomica",
+        "name": "カーズ トミカ 洗車場",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-778397f62c1a39376317",
+        "brandId": "tomica",
+        "name": "ホンダ S660",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-2f0e1968cc71a8c84d69",
+        "brandId": "tomica",
+        "name": "トミカプレミアムRacing #23 MOTUL AUTECH GT-R",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-649606458c488c270132",
+        "brandId": "tomica",
+        "name": "トミカプレミアムRacing カストロール トムス スープラ 36号車",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-8a6885197dec7d9ca6c8",
+        "brandId": "tomica",
+        "name": "tomicaトランスポーター レイブリッグ NSX-GT",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-93142d5bebd76624c60e",
+        "brandId": "tomica",
+        "name": "タカラトミーモールオリジナル クリスマスギフトセット",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-6473f3897f44e2367ce8",
+        "brandId": "tomica",
+        "name": "タカラトミーモールオリジナル 復刻版 トミカプレミアム 日産 スカイライン 2000 ターボ GT-E·S",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-b829f8595c4bb34662bc",
+        "brandId": "tomica",
+        "name": "タカラトミーモールオリジナル トミカプレミアムRacing #3 CRAFTSPORTS MOTUL GT-R",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-9deebdfca7b9a3660d39",
+        "brandId": "tomica",
+        "name": "miffy style オリジナル ドリームトミカ ミッフィー(レッド)",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-fd9ab51535ed5f23049a",
+        "brandId": "tomica",
+        "name": "エディオンオリジナル 日産 シルビア(S15)",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-5af9015015ec860d89c5",
+        "brandId": "tomica",
+        "name": "ジョーシンオリジナル トヨタ プリウスPHV GR SPORT",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-02d89453c730161b0414",
+        "brandId": "tomica",
+        "name": "AEON NO.89 マツダ3 メキシコ警察パトロールカーデザイン仕様",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-d8fe8d6b9b1aab4315d9",
+        "brandId": "tomica",
+        "name": "三菱 デリカミニ",
+        "aliases": []
+      },
+      {
+        "id": "tm-c-70bb0f0606978642b93a",
+        "brandId": "tomica",
+        "name": "トヨタ ハイエース",
+        "aliases": []
+      }
+    ],
+    "series": [
+      {
+        "id": "tomica-limited-vintage-2026-796ac7135420095406bf",
+        "brandId": "tomica-limited-vintage",
+        "year": 2026,
+        "categoryId": "vintage-special",
+        "name": "トミカラマヴィンテージ",
+        "family": "トミカラマヴィンテージ"
+      },
+      {
+        "id": "tomica-2026-a6b1ac7d10adbfe1003e",
+        "brandId": "tomica",
+        "year": 2026,
+        "categoryId": "playsets",
+        "name": "Tomica Plarail Block",
+        "family": "tomica plarail block"
+      },
+      {
+        "id": "tomica-2026-23220abfc0428cdce821",
+        "brandId": "tomica",
+        "year": 2026,
+        "categoryId": "character",
+        "name": "Thomas Tomica",
+        "family": "thomas tomica"
+      },
+      {
+        "id": "tomica-2026-7605477f313411b3029b",
+        "brandId": "tomica",
+        "year": 2026,
+        "categoryId": "premium",
+        "name": "Tomica Premium Racing",
+        "family": "tomica premium racing"
+      },
+      {
+        "id": "tomica-2026-69fda8dfbf676ba3d570",
+        "brandId": "tomica",
+        "year": 2026,
+        "categoryId": "premium",
+        "name": "Tomica Transporter",
+        "family": "tomica transporter"
+      }
+    ],
+    "identifiers": [
+      {
+        "value": "4543736339441",
+        "scope": "release",
+        "brandId": "tomica-limited-vintage",
+        "releaseIds": [
+          "tm-93de933489339a6f68e8"
+        ],
+        "sourceId": "tomytec-catalog",
+        "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2126",
+        "note": "JAN supplied by the official product catalog image identifier; check digit verified. Confirm package variant."
+      },
+      {
+        "value": "4543736340027",
+        "scope": "release",
+        "brandId": "tomica-limited-vintage",
+        "releaseIds": [
+          "tm-82dcadb4370b71bf3312"
+        ],
+        "sourceId": "tomytec-catalog",
+        "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2129",
+        "note": "JAN supplied by the official product catalog image identifier; check digit verified. Confirm package variant."
+      },
+      {
+        "value": "4543736340034",
+        "scope": "release",
+        "brandId": "tomica-limited-vintage",
+        "releaseIds": [
+          "tm-9849a0881ffbeeedd81b"
+        ],
+        "sourceId": "tomytec-catalog",
+        "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2130",
+        "note": "JAN supplied by the official product catalog image identifier; check digit verified. Confirm package variant."
+      },
+      {
+        "value": "4543736340003",
+        "scope": "release",
+        "brandId": "tomica-limited-vintage",
+        "releaseIds": [
+          "tm-401e483440d6c660c533"
+        ],
+        "sourceId": "tomytec-catalog",
+        "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2131",
+        "note": "JAN supplied by the official product catalog image identifier; check digit verified. Confirm package variant."
+      },
+      {
+        "value": "4543736340010",
+        "scope": "release",
+        "brandId": "tomica-limited-vintage",
+        "releaseIds": [
+          "tm-d2f7cccfecf89d3b4639"
+        ],
+        "sourceId": "tomytec-catalog",
+        "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2132",
+        "note": "JAN supplied by the official product catalog image identifier; check digit verified. Confirm package variant."
+      },
+      {
+        "value": "4543736340119",
+        "scope": "release",
+        "brandId": "tomica-limited-vintage",
+        "releaseIds": [
+          "tm-56bb7706d1bb00b172ea"
+        ],
+        "sourceId": "tomytec-catalog",
+        "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2133",
+        "note": "JAN supplied by the official product catalog image identifier; check digit verified. Confirm package variant."
+      },
+      {
+        "value": "4543736340126",
+        "scope": "release",
+        "brandId": "tomica-limited-vintage",
+        "releaseIds": [
+          "tm-d86b19c03abca8daf587"
+        ],
+        "sourceId": "tomytec-catalog",
+        "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2134",
+        "note": "JAN supplied by the official product catalog image identifier; check digit verified. Confirm package variant."
+      },
+      {
+        "value": "4543736336709",
+        "scope": "release",
+        "brandId": "tomica-limited-vintage",
+        "releaseIds": [
+          "tm-4557d3f9a682db736d08"
+        ],
+        "sourceId": "tomytec-catalog",
+        "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2135",
+        "note": "JAN supplied by the official product catalog image identifier; check digit verified. Confirm package variant."
+      },
+      {
+        "value": "4543736336501",
+        "scope": "release",
+        "brandId": "tomica-limited-vintage",
+        "releaseIds": [
+          "tm-5232cfcc1c01c4040d31"
+        ],
+        "sourceId": "tomytec-catalog",
+        "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2136",
+        "note": "JAN supplied by the official product catalog image identifier; check digit verified. Confirm package variant."
+      },
+      {
+        "value": "4543736339670",
+        "scope": "release",
+        "brandId": "tomica-limited-vintage",
+        "releaseIds": [
+          "tm-c29f0ce76fe50a5b124f"
+        ],
+        "sourceId": "tomytec-catalog",
+        "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2137",
+        "note": "JAN supplied by the official product catalog image identifier; check digit verified. Confirm package variant."
+      },
+      {
+        "value": "4543736339687",
+        "scope": "release",
+        "brandId": "tomica-limited-vintage",
+        "releaseIds": [
+          "tm-438d4cdbc60d7abc2f4d"
+        ],
+        "sourceId": "tomytec-catalog",
+        "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2138",
+        "note": "JAN supplied by the official product catalog image identifier; check digit verified. Confirm package variant."
+      },
+      {
+        "value": "4543736339243",
+        "scope": "release",
+        "brandId": "tomica-limited-vintage",
+        "releaseIds": [
+          "tm-749d0994943b808c56cc"
+        ],
+        "sourceId": "tomytec-catalog",
+        "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2140",
+        "note": "JAN supplied by the official product catalog image identifier; check digit verified. Confirm package variant."
+      },
+      {
+        "value": "4904810092421",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-47e725a4ea9678931fdd"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810092421/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810224082",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-5506e6be4e2a42001086"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810224082/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810062486",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-de0f866c3876b288a317"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810062486/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810062479",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-e0cc656453f391982631"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810062479/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810062318",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-2908654d330d2f6b012f"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810062318/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810062059",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-4710432d4c43c032f906"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810062059/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810062042",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-f19b5e0c17d5f118010f"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810062042/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810080206",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-07da047c50303f86d9bc"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810080206/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810059929",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-1ca9c051a88301e114a0"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810059929/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810059912",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-d6cd200729bc20bf4bba"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810059912/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810067757",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-5e5e5360be486974e66a"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810067757/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810067764",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-9f448a3dbc9333caa865"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810067764/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810072102",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-120c587197c88511df0d"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810072102/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810086215",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-6c56397fa11880b96b71"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810086215/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810072072",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-bc06b39dc77aed0a6f2b"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810072072/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810070795",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-c93e39087eb3702a9ce9"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810070795/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810097815",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-8338580dc6643850ad0f"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810097815/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810058007",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-9897f3fcdfedfcd27058"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810058007/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810077992",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-81ee8688fa1d09deef38"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810077992/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810064527",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-6e5f93fadb41b3e515fa"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810064527/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810070788",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-408df54ac2477584bbcc"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810070788/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810079262",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-e7b47f3b5d4789d66c76"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810079262/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810092155",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-1513fab29551f831e5a0"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810092155/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810064626",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-84476739a5aa0444ce97"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810064626/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810092445",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-ebd64f808953320e04c3"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810092445/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      },
+      {
+        "value": "4904810072065",
+        "scope": "release",
+        "brandId": "tomica",
+        "releaseIds": [
+          "tm-b473456f9eb8f6f46625"
+        ],
+        "sourceId": "takara-tomica-mall",
+        "sourceUrl": "https://takaratomymall.jp/shop/g/g4904810072065/",
+        "note": "Official store product number and release date checked against the manufacturer announcement."
+      }
+    ]
+  },
+  "english": {
+    "LV-N292e 日野プロフィア 40ft海上コンテナトレーラ(東邦車輛TC36H1C34)(青)": {
+      "text": "LV-N292e Hino Profia with 40 ft Container Trailer (Toho Car TC36H1C34) (Blue)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "アクアグレー": {
+      "text": "Aqua Gray",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "LV-N379a 日産 PAO(アクアグレー)1989年式": {
+      "text": "LV-N379a Nissan PAO (Aqua Gray) 1989",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "テラコッタ": {
+      "text": "Terracotta",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "LV-N379b 日産 PAO(テラコッタ)1989年式": {
+      "text": "LV-N379b Nissan PAO (Terracotta) 1989",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "LV-N275c ランチア テーマ 8.32 フェーズII(赤)": {
+      "text": "LV-N275c Lancia Thema 8.32 Phase II (Red)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "LV-N277c ランチア テーマ 8.32 フェーズI(黒)": {
+      "text": "LV-N277c Lancia Thema 8.32 Phase I (Black)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "LV-N378a トヨタ クラウンエステート ロイヤルサルーン (白/銀)2000年式": {
+      "text": "LV-N378a Toyota Crown Estate Royal Saloon (White / Silver) 2000",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "LV-N378b トヨタ クラウンエステート ロイヤルサルーン(紺)2000年式": {
+      "text": "LV-N378b Toyota Crown Estate Royal Saloon (Navy Blue) 2000",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "LV-N380a 日産 スカイライン ハードトップ 2000GT-R RSワタナベホイール装着車(白)72年式": {
+      "text": "LV-N380a Nissan Skyline Hardtop 2000GT-R with RS Watanabe Wheels (White) 1972",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "LV-N 荻窪魂Vol.11 日産 スカイライン ハードトップ 2000GT-R(銀)1972年式": {
+      "text": "LV-N Ogikubo Spirit Vol. 11 Nissan Skyline Hardtop 2000GT-R (Silver) 1972",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トミカラマ ヴィンテージ14a 大黒パーキングエリア マットC(日産 スカイライン GT-R カスタムホイール仕様 付属)": {
+      "text": "Tomicarama Vintage 14a Daikoku Parking Area Mat C with Nissan Skyline GT-R (Custom Wheels)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トミカラマ ヴィンテージ15a 大黒パーキングエリア マットD(ホンダ シビック タイプR カスタム仕様 付属)": {
+      "text": "Tomicarama Vintage 15a Daikoku Parking Area Mat D with Custom Honda Civic Type R",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "LV-216b トヨタ救急車 FS55V型(本田消防署)": {
+      "text": "LV-216b Toyota Ambulance FS55V (Honden Fire Station)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "Tomica Plarail Block": {
+      "text": "Tomica Plarail Block",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "Thomas Tomica": {
+      "text": "Thomas Tomica",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "Tomica Premium Racing": {
+      "text": "Tomica Premium Racing",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "Tomica Transporter": {
+      "text": "Tomica Transporter",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "スバル フォレスター": {
+      "text": "Subaru Forester",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "植木屋さんトラック": {
+      "text": "Gardener’s Truck",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トミカ クロスレスキュー クロスレスキュー ドラゴン&タイガーチーム トミカセット": {
+      "text": "Tomica Cross Rescue Dragon & Tiger Team Set",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トミカ クロスレスキュー クロスレスキュー タイガーチーム トミカセット": {
+      "text": "Tomica Cross Rescue Tiger Team Set",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トミカ クロスレスキュー クロスコプター": {
+      "text": "Tomica Cross Rescue Cross Copter",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トミカ クロスレスキュー クロスグリッター": {
+      "text": "Tomica Cross Rescue Cross Glitter",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トミカ クロスレスキュー クロスドクター": {
+      "text": "Tomica Cross Rescue Cross Doctor",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トミカ・プラレールブロック フリースタイル ショベルカーセット": {
+      "text": "Tomica Plarail Block Freestyle Excavator Set",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トミカ・プラレールブロック フリースタイル モンスタートラックセット": {
+      "text": "Tomica Plarail Block Freestyle Monster Truck Set",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トミカ・プラレールブロック フリースタイル エアプレインセット": {
+      "text": "Tomica Plarail Block Freestyle Airplane Set",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ディズニートミカパレード SP ミッキーマウス(クリスマスエディション2026)": {
+      "text": "Disney Tomica Parade SP Mickey Mouse (Christmas Edition 2026)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ディズニートミカパレード SP ドナルドダック(クリスマスエディション2026)": {
+      "text": "Disney Tomica Parade SP Donald Duck (Christmas Edition 2026)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トーマストミカ えほんパーシー": {
+      "text": "Thomas Tomica Storybook Percy",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "カーズ トミカ 洗車場": {
+      "text": "Cars Tomica Car Wash",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ホンダ S660": {
+      "text": "Honda S660",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トミカプレミアムRacing #23 MOTUL AUTECH GT-R": {
+      "text": "Tomica Premium Racing #23 MOTUL AUTECH GT-R",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トミカプレミアムRacing カストロール トムス スープラ 36号車": {
+      "text": "Tomica Premium Racing Castrol TOM’S Supra #36",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "tomicaトランスポーター レイブリッグ NSX-GT": {
+      "text": "Tomica Transporter RAYBRIG NSX-GT",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "タカラトミーモールオリジナル クリスマスギフトセット": {
+      "text": "Takara Tomy Mall Christmas Gift Set 2026",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "タカラトミーモールオリジナル 復刻版 トミカプレミアム 日産 スカイライン 2000 ターボ GT-E·S": {
+      "text": "Takara Tomy Mall Reissue Tomica Premium Nissan Skyline 2000 Turbo GT-E·S",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "タカラトミーモールオリジナル トミカプレミアムRacing #3 CRAFTSPORTS MOTUL GT-R": {
+      "text": "Takara Tomy Mall Tomica Premium Racing #3 CRAFTSPORTS MOTUL GT-R",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "タカラトミーモールオリジナル トミカREBORN 三菱 パジェロ メタルトップ": {
+      "text": "Takara Tomy Mall Tomica Reborn Mitsubishi Pajero Metal Top",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "miffy style オリジナル ドリームトミカ ミッフィー(レッド)": {
+      "text": "Miffy Style Original Dream Tomica Miffy (Red)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "エディオンオリジナル 日産 シルビア(S15)": {
+      "text": "Edion Original Nissan Silvia (S15)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ジョーシンオリジナル トヨタ プリウスPHV GR SPORT": {
+      "text": "Joshin Original Toyota Prius PHV GR Sport",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "AEON NO.89 マツダ3 メキシコ警察パトロールカーデザイン仕様": {
+      "text": "AEON No.89 Mazda3 Mexican Police Patrol Car",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "スバル フォレスター(初回特別仕様)": {
+      "text": "Subaru Forester (First Special Edition)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "ホンダ S660(トミカプレミアム発売記念仕様)": {
+      "text": "Honda S660 (Launch Edition)",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "三菱 デリカミニ": {
+      "text": "Mitsubishi Delica Mini",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    },
+    "トヨタ ハイエース": {
+      "text": "Toyota Hiace",
+      "method": "editorial-review-2026-12-29",
+      "reviewRequired": false,
+      "residualPhrases": []
+    }
+  },
+  "reviews": {
+    "tm-93de933489339a6f68e8": {
+      "brandId": "tomica-limited-vintage",
+      "name": "LV-N292e 日野プロフィア 40ft海上コンテナトレーラ(東邦車輛TC36H1C34)(青)",
+      "originalName": "LV-N292e 日野プロフィア 40ft海上コンテナトレーラ（東邦車輛TC36H1C34）（青）",
+      "year": 2026,
+      "releaseDate": "2026-10",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2126",
+      "sourcePageSha256": "43ae60d3e275a4baeaecdd6d7997fd44b63d24e48a3403da7fd78695fef3753e",
+      "jan": "4543736339441",
+      "visualReview": "accepted",
+      "dateEvidence": "Official TOMYTEC product detail, elapsed release month. Day not published.",
+      "imageSha256": "c6bbe6ba598fb7877f6ac05501c8295ecde90b5525a127498fa4b4a16ba59aac",
+      "row": 2126
+    },
+    "tm-82dcadb4370b71bf3312": {
+      "brandId": "tomica-limited-vintage",
+      "name": "LV-N379a 日産 PAO(アクアグレー)1989年式",
+      "originalName": "LV-N379a 日産 PAO（アクアグレー）1989年式",
+      "year": 2026,
+      "releaseDate": "2026-10",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2129",
+      "sourcePageSha256": "468da9c30e2866753f2c7232cc858ebae84411260b4c6ef94729bcc995ae0dcc",
+      "jan": "4543736340027",
+      "visualReview": "accepted",
+      "dateEvidence": "Official TOMYTEC product detail, elapsed release month. Day not published.",
+      "imageSha256": "1e0932472c92cb6501ef3db68fc707195893414aeb09f95c508960046a8dc8bf",
+      "row": 2129
+    },
+    "tm-9849a0881ffbeeedd81b": {
+      "brandId": "tomica-limited-vintage",
+      "name": "LV-N379b 日産 PAO(テラコッタ)1989年式",
+      "originalName": "LV-N379b 日産 PAO（テラコッタ）1989年式",
+      "year": 2026,
+      "releaseDate": "2026-10",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2130",
+      "sourcePageSha256": "219e4f91e030ba8828a23f8d1d379e8d6b0b98aed1f7671c0ab6765483faff7e",
+      "jan": "4543736340034",
+      "visualReview": "accepted",
+      "dateEvidence": "Official TOMYTEC product detail, elapsed release month. Day not published.",
+      "imageSha256": "75550d3191e6a13310824853f432964bcb0a0eb5c14a0ddca24c5dbc78062335",
+      "row": 2130
+    },
+    "tm-401e483440d6c660c533": {
+      "brandId": "tomica-limited-vintage",
+      "name": "LV-N275c ランチア テーマ 8.32 フェーズII(赤)",
+      "originalName": "LV-N275c ランチア テーマ 8.32 フェーズII（赤）",
+      "year": 2026,
+      "releaseDate": "2026-10",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2131",
+      "sourcePageSha256": "4b83fcf5d4acf636066bb8b0be24b507bc5f40c2f0f25cc0d4de0006c7048858",
+      "jan": "4543736340003",
+      "visualReview": "accepted",
+      "dateEvidence": "Official TOMYTEC product detail, elapsed release month. Day not published.",
+      "imageSha256": "b1ee7f111208fa362bf35b8035f5debc871fcc17e36ec710023c6972458882d1",
+      "row": 2131
+    },
+    "tm-d2f7cccfecf89d3b4639": {
+      "brandId": "tomica-limited-vintage",
+      "name": "LV-N277c ランチア テーマ 8.32 フェーズI(黒)",
+      "originalName": "LV-N277c ランチア テーマ 8.32 フェーズI（黒）",
+      "year": 2026,
+      "releaseDate": "2026-10",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2132",
+      "sourcePageSha256": "c5e7e3e490b9f58e268c71edd9243e60d98d69cf8a03872fe221ea4ce73395bf",
+      "jan": "4543736340010",
+      "visualReview": "accepted",
+      "dateEvidence": "Official TOMYTEC product detail, elapsed release month. Day not published.",
+      "imageSha256": "9ef76248fc7bc958f7817bb0a2d31a59cac55f38fb32d34bda6e6f481247c21f",
+      "row": 2132
+    },
+    "tm-56bb7706d1bb00b172ea": {
+      "brandId": "tomica-limited-vintage",
+      "name": "LV-N378a トヨタ クラウンエステート ロイヤルサルーン (白/銀)2000年式",
+      "originalName": "LV-N378a トヨタ クラウンエステート ロイヤルサルーン （白／銀）2000年式",
+      "year": 2026,
+      "releaseDate": "2026-10",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2133",
+      "sourcePageSha256": "70c3eb5c5b8243d9a4d60d8e4769892a26dd65e50130a6054c201fdd9600f81e",
+      "jan": "4543736340119",
+      "visualReview": "accepted",
+      "dateEvidence": "Official TOMYTEC product detail, elapsed release month. Day not published.",
+      "imageSha256": "f9b529ef9d50836bd7084d8bd76ab2575d0b00c092a3f749bf050178f967bf59",
+      "row": 2133
+    },
+    "tm-d86b19c03abca8daf587": {
+      "brandId": "tomica-limited-vintage",
+      "name": "LV-N378b トヨタ クラウンエステート ロイヤルサルーン(紺)2000年式",
+      "originalName": "LV-N378b トヨタ クラウンエステート ロイヤルサルーン（紺）2000年式",
+      "year": 2026,
+      "releaseDate": "2026-10",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2134",
+      "sourcePageSha256": "58759a956c1704d615f015c5b6c47d823325bd4550869ffc9f683eb2ffd42aa2",
+      "jan": "4543736340126",
+      "visualReview": "accepted",
+      "dateEvidence": "Official TOMYTEC product detail, elapsed release month. Day not published.",
+      "imageSha256": "8d52eb670b60e9bdf76bbcb5b5a1e901075a69a8d63a4837c5de15264cdde97a",
+      "row": 2134
+    },
+    "tm-4557d3f9a682db736d08": {
+      "brandId": "tomica-limited-vintage",
+      "name": "LV-N380a 日産 スカイライン ハードトップ 2000GT-R RSワタナベホイール装着車(白)72年式",
+      "originalName": "LV-N380a 日産 スカイライン ハードトップ 2000GT-R RSワタナベホイール装着車（白）72年式",
+      "year": 2026,
+      "releaseDate": "2026-10",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2135",
+      "sourcePageSha256": "a52f186a13e97665eb815e38cfa98693116c521e3aa873501292e7766fd40d53",
+      "jan": "4543736336709",
+      "visualReview": "accepted",
+      "dateEvidence": "Official TOMYTEC product detail, elapsed release month. Day not published.",
+      "imageSha256": "51c1afd8cb76d273a5622504702fd2d97873190bf82d9397cdfc91661b19c699",
+      "row": 2135
+    },
+    "tm-5232cfcc1c01c4040d31": {
+      "brandId": "tomica-limited-vintage",
+      "name": "LV-N 荻窪魂Vol.11 日産 スカイライン ハードトップ 2000GT-R(銀)1972年式",
+      "originalName": "LV-N 荻窪魂Vol.11 日産 スカイライン ハードトップ 2000GT-R（銀）1972年式",
+      "year": 2026,
+      "releaseDate": "2026-10",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2136",
+      "sourcePageSha256": "d10c0837a37b2866e34e12e8d193d050c7c8f690c2e38ffd114d82314969b9fe",
+      "jan": "4543736336501",
+      "visualReview": "accepted",
+      "dateEvidence": "Official TOMYTEC product detail, elapsed release month. Day not published.",
+      "imageSha256": "9c8a3227a2416ef3f9ef894b68e01163d00d5a18047659a8fbb0523e801b65cf",
+      "row": 2136
+    },
+    "tm-c29f0ce76fe50a5b124f": {
+      "brandId": "tomica-limited-vintage",
+      "name": "トミカラマ ヴィンテージ14a 大黒パーキングエリア マットC(日産 スカイライン GT-R カスタムホイール仕様 付属)",
+      "originalName": "トミカラマ ヴィンテージ14a 大黒パーキングエリア マットC（日産 スカイライン GT-R カスタムホイール仕様 付属）",
+      "year": 2026,
+      "releaseDate": "2026-10",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2137",
+      "sourcePageSha256": "8472ea1510a418b2f61664ce8b1364d0dcae964d3059ec454e241df25ee99075",
+      "jan": "4543736339670",
+      "visualReview": "accepted",
+      "dateEvidence": "Official TOMYTEC product detail, elapsed release month. Day not published.",
+      "imageSha256": "65099c4ef1b93800bc9d33bd29f7beeb831fe495338fff0ebeeb33bb0fec4981",
+      "row": 2137
+    },
+    "tm-438d4cdbc60d7abc2f4d": {
+      "brandId": "tomica-limited-vintage",
+      "name": "トミカラマ ヴィンテージ15a 大黒パーキングエリア マットD(ホンダ シビック タイプR カスタム仕様 付属)",
+      "originalName": "トミカラマ ヴィンテージ15a 大黒パーキングエリア マットD（ホンダ  シビック タイプR カスタム仕様 付属）",
+      "year": 2026,
+      "releaseDate": "2026-10",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2138",
+      "sourcePageSha256": "5bc9f9de18aa9358d2b04e7f61a4ea6745262844bae2df246450a65ade83e805",
+      "jan": "4543736339687",
+      "visualReview": "accepted",
+      "dateEvidence": "Official TOMYTEC product detail, elapsed release month. Day not published.",
+      "imageSha256": "47db53c8a25b52d5eaa2b0524cfd28c67d749d4082861aecbb0dc69934a0aa48",
+      "row": 2138
+    },
+    "tm-749d0994943b808c56cc": {
+      "brandId": "tomica-limited-vintage",
+      "name": "LV-216b トヨタ救急車 FS55V型(本田消防署)",
+      "originalName": "LV-216b トヨタ救急車 FS55V型（本田消防署）",
+      "year": 2026,
+      "releaseDate": "2026-10",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2140",
+      "sourcePageSha256": "d42daaca0662fa92e3f70a73a53c9cff01038986f20be0a480fc53bf0f7794b3",
+      "jan": "4543736339243",
+      "visualReview": "accepted",
+      "dateEvidence": "Official TOMYTEC product detail, elapsed release month. Day not published.",
+      "imageSha256": "f953a844508d81ac5775c2c1b78c5232999e7db89fab89214169f79f36b9634e",
+      "row": 2140
+    },
+    "tm-47e725a4ea9678931fdd": {
+      "brandId": "tomica",
+      "name": "スバル フォレスター",
+      "originalName": "No.85 スバル フォレスター",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810092421",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 1,
+      "imageSha256": "1bd2ca6075458d01faee307055a3b9714b0f9c7d7abd4b4b7a161c9700b3dc3c",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810092421/"
+    },
+    "tm-5506e6be4e2a42001086": {
+      "brandId": "tomica",
+      "name": "植木屋さんトラック",
+      "originalName": "No.114 植木屋さんトラック",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810224082",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 2,
+      "imageSha256": "b24e04899190088effdda9633993d1f57b592dfcade945ea9a56e00747304a2b",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810224082/"
+    },
+    "tm-de0f866c3876b288a317": {
+      "brandId": "tomica",
+      "name": "トミカ クロスレスキュー クロスレスキュー ドラゴン&タイガーチーム トミカセット",
+      "originalName": "トミカ クロスレスキュー クロスレスキュー ドラゴン＆タイガーチーム トミカセット",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810062486",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 3,
+      "imageSha256": "76b92816ef84c2418c282e68ad70cad7d49ba9f38cda8d9d265de2aebe080e1e",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810062486/"
+    },
+    "tm-e0cc656453f391982631": {
+      "brandId": "tomica",
+      "name": "トミカ クロスレスキュー クロスレスキュー タイガーチーム トミカセット",
+      "originalName": "トミカ クロスレスキュー クロスレスキュー タイガーチーム トミカセット",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810062479",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 4,
+      "imageSha256": "40bf156547119fd04e5696a08a1b4cb4399c12f5eb9b60a400e330d1a9195355",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810062479/"
+    },
+    "tm-2908654d330d2f6b012f": {
+      "brandId": "tomica",
+      "name": "トミカ クロスレスキュー クロスコプター",
+      "originalName": "トミカ クロスレスキュー クロスコプター",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810062318",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 5,
+      "imageSha256": "2270c3b2e4cba160db13f4c867817a10c46b9a2a23d039615f4d2063e624e247",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810062318/"
+    },
+    "tm-4710432d4c43c032f906": {
+      "brandId": "tomica",
+      "name": "トミカ クロスレスキュー クロスグリッター",
+      "originalName": "トミカ クロスレスキュー クロスグリッター",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810062059",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 6,
+      "imageSha256": "73abcdd24ab1b3c5574aa8a8293c63a53663365f5df5f5f51f11d80593817fd0",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810062059/"
+    },
+    "tm-f19b5e0c17d5f118010f": {
+      "brandId": "tomica",
+      "name": "トミカ クロスレスキュー クロスドクター",
+      "originalName": "トミカ クロスレスキュー クロスドクター",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810062042",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 7,
+      "imageSha256": "4e45c307728add26b8bedd09c20679b9fcd58fbe4affc7359b6d9a03a301cc0d",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810062042/"
+    },
+    "tm-07da047c50303f86d9bc": {
+      "brandId": "tomica",
+      "name": "トミカ・プラレールブロック フリースタイル ショベルカーセット",
+      "originalName": "トミカ・プラレールブロック フリースタイル ショベルカーセット",
+      "year": 2026,
+      "releaseDate": "2026-11-07",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810080206",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 8,
+      "imageSha256": "027b78824f6a75381f6b45eed808357937b92f121fd07822f665160828ba2d45",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810080206/"
+    },
+    "tm-1ca9c051a88301e114a0": {
+      "brandId": "tomica",
+      "name": "トミカ・プラレールブロック フリースタイル モンスタートラックセット",
+      "originalName": "トミカ・プラレールブロック フリースタイル モンスタートラックセット",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810059929",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 9,
+      "imageSha256": "786cf1fbe2cd6ec7d2611cbbc0e8514c92d197cd3d458b163283e259950ce97c",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810059929/"
+    },
+    "tm-d6cd200729bc20bf4bba": {
+      "brandId": "tomica",
+      "name": "トミカ・プラレールブロック フリースタイル エアプレインセット",
+      "originalName": "トミカ・プラレールブロック フリースタイル エアプレインセット",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810059912",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 10,
+      "imageSha256": "f2f46514f2b2a595e39888df4dad31a8e237d3f41b68dc14d2c4e52da29e7e00",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810059912/"
+    },
+    "tm-5e5e5360be486974e66a": {
+      "brandId": "tomica",
+      "name": "ディズニートミカパレード SP ミッキーマウス(クリスマスエディション2026)",
+      "originalName": "ディズニートミカパレード SP ミッキーマウス（クリスマスエディション2026）",
+      "year": 2026,
+      "releaseDate": "2026-11-07",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810067757",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 11,
+      "imageSha256": "b5c995b317d56f33504e16a615e52c582dc7e9141e7a2486652613d05a65f6d7",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810067757/"
+    },
+    "tm-9f448a3dbc9333caa865": {
+      "brandId": "tomica",
+      "name": "ディズニートミカパレード SP ドナルドダック(クリスマスエディション2026)",
+      "originalName": "ディズニートミカパレード SP ドナルドダック（クリスマスエディション2026）",
+      "year": 2026,
+      "releaseDate": "2026-11-07",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810067764",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 12,
+      "imageSha256": "a7a6ab5c1b852495cbe5a7013bc32a789a3dafc62adf1012ade1831363df0992",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810067764/"
+    },
+    "tm-120c587197c88511df0d": {
+      "brandId": "tomica",
+      "name": "トーマストミカ えほんパーシー",
+      "originalName": "トーマストミカ えほんパーシー",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810072102",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 13,
+      "imageSha256": "04643c2f8f4e3814b534a7c0cd592e083191563811eebb939ee3571bc897ebd1",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810072102/"
+    },
+    "tm-6c56397fa11880b96b71": {
+      "brandId": "tomica",
+      "name": "カーズ トミカ 洗車場",
+      "originalName": "カーズ トミカ 洗車場",
+      "year": 2026,
+      "releaseDate": "2026-12-12",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810086215",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 14,
+      "imageSha256": "6189d4cb0177e73af34d38fc14b0c4a89aa6d4d23bd73dfbc9e64d3fef99cd54",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810086215/"
+    },
+    "tm-bc06b39dc77aed0a6f2b": {
+      "brandId": "tomica",
+      "name": "ホンダ S660",
+      "originalName": "29 ホンダ S660",
+      "year": 2026,
+      "releaseDate": "2026-12-19",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810072072",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 15,
+      "imageSha256": "dc1ed24f885ae3787fad359786da4a9cd495cae7c3f96d4519bfbb8ee4687caf",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810072072/",
+      "correctionUrl": "https://www.takaratomy.co.jp/products/tomica/pdf/20261110.pdf",
+      "correctionSha256": "cf49db3175eeab3a1ca2d8c82ff1b49858d661d812aa606188b11761826e626e"
+    },
+    "tm-c93e39087eb3702a9ce9": {
+      "brandId": "tomica",
+      "name": "トミカプレミアムRacing #23 MOTUL AUTECH GT-R",
+      "originalName": "トミカプレミアムＲａｃｉｎｇ #23 MOTUL AUTECH GT-R",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810070795",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 16,
+      "imageSha256": "a15d1ec4d8fae74f96230a1041d179660bcb424369e55d78fe8f3a0a2d45c4f8",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810070795/"
+    },
+    "tm-8338580dc6643850ad0f": {
+      "brandId": "tomica",
+      "name": "トミカプレミアムRacing カストロール トムス スープラ 36号車",
+      "originalName": "トミカプレミアムＲａｃｉｎｇ カストロール トムス スープラ 36号車",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810097815",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 17,
+      "imageSha256": "21591da227098b32b945483bc705c328b8aa848a95b4dc442864a3fce135085b",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810097815/"
+    },
+    "tm-9897f3fcdfedfcd27058": {
+      "brandId": "tomica",
+      "name": "tomicaトランスポーター レイブリッグ NSX-GT",
+      "originalName": "ｔｏｍｉｃａトランスポーター レイブリッグ NSX-GT",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810058007",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 18,
+      "imageSha256": "4f5f10736857a88601e1b5b9df25e5b39635fc861494c92a414914bbe622a5ad",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810058007/"
+    },
+    "tm-81ee8688fa1d09deef38": {
+      "brandId": "tomica",
+      "name": "タカラトミーモールオリジナル クリスマスギフトセット",
+      "originalName": "タカラトミーモールオリジナル クリスマスギフトセット",
+      "year": 2026,
+      "releaseDate": "2026-11-28",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810077992",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 19,
+      "imageSha256": "a7a59227ec69af2035d68531036c7abaf5e101eeb5648f784c52fd14e26de1ae",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810077992/"
+    },
+    "tm-6e5f93fadb41b3e515fa": {
+      "brandId": "tomica",
+      "name": "タカラトミーモールオリジナル 復刻版 トミカプレミアム 日産 スカイライン 2000 ターボ GT-E·S",
+      "originalName": "タカラトミーモールオリジナル 復刻版 トミカプレミアム 日産 スカイライン 2000 ターボ GT-E·S",
+      "year": 2026,
+      "releaseDate": "2026-11-28",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810064527",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 20,
+      "imageSha256": "4dff99b436cc22aebf95258d5da8b015bc82ca769119ce5e75e1855be2460139",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810064527/"
+    },
+    "tm-408df54ac2477584bbcc": {
+      "brandId": "tomica",
+      "name": "タカラトミーモールオリジナル トミカプレミアムRacing #3 CRAFTSPORTS MOTUL GT-R",
+      "originalName": "タカラトミーモールオリジナル トミカプレミアムＲａｃｉｎｇ #3 CRAFTSPORTS MOTUL GT-R",
+      "year": 2026,
+      "releaseDate": "2026-11-28",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810070788",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 21,
+      "imageSha256": "baf8c4032a7227acb271268282fb346f9c72aa9aac2726f3d133de603f566379",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810070788/"
+    },
+    "tm-e7b47f3b5d4789d66c76": {
+      "brandId": "tomica",
+      "name": "タカラトミーモールオリジナル トミカREBORN 三菱 パジェロ メタルトップ",
+      "originalName": "タカラトミーモールオリジナル トミカＲＥＢＯＲＮ 三菱 パジェロ メタルトップ",
+      "year": 2026,
+      "releaseDate": "2026-11-28",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810079262",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 22,
+      "imageSha256": "839af7419ddd4f56c792affb7ee03279731e4ef7c19b16121dd0dd8b9ae814e8",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810079262/"
+    },
+    "tm-94d531fb028d575cafb6": {
+      "brandId": "tomica",
+      "name": "miffy style オリジナル ドリームトミカ ミッフィー(レッド)",
+      "originalName": "miffy style オリジナル ドリームトミカ ミッフィー（レッド）",
+      "year": 2026,
+      "releaseDate": "2026-11-07",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "",
+      "visualReview": "accepted",
+      "dateEvidence": "Exact day from official retail exclusive announcement",
+      "row": 23,
+      "imageSha256": "9936dc218b34ce9240c38ab91ec2afe93dcdca98a74ac13d88d420685a638199"
+    },
+    "tm-c8fb662bd5184daf28a3": {
+      "brandId": "tomica",
+      "name": "エディオンオリジナル 日産 シルビア(S15)",
+      "originalName": "エディオンオリジナル 日産 シルビア（S15）",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "",
+      "visualReview": "accepted",
+      "dateEvidence": "Exact day from official retail exclusive announcement",
+      "row": 24,
+      "imageSha256": "8ad6fc2cd0918ad43f31f204c107a74a6b6647d38089b1f7195f6aee0792be47"
+    },
+    "tm-599fede2b45b86280792": {
+      "brandId": "tomica",
+      "name": "ジョーシンオリジナル トヨタ プリウスPHV GR SPORT",
+      "originalName": "ジョーシンオリジナル トヨタ プリウスPHV GR SPORT",
+      "year": 2026,
+      "releaseDate": "2026-11-28",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "",
+      "visualReview": "accepted",
+      "dateEvidence": "Exact day from official retail exclusive announcement",
+      "row": 25,
+      "imageSha256": "93296dd749cc8b6d7a27f7ef6733bdddba0b7843d7a4d2edd75f7ec8a472ac52"
+    },
+    "tm-6b21bd0795cae0e92a7f": {
+      "brandId": "tomica",
+      "name": "AEON NO.89 マツダ3 メキシコ警察パトロールカーデザイン仕様",
+      "originalName": "AEON NO.89 マツダ3 メキシコ警察パトロールカーデザイン仕様",
+      "year": 2026,
+      "releaseDate": "2026-11-28",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "",
+      "visualReview": "accepted",
+      "dateEvidence": "Exact day from official retail exclusive announcement",
+      "row": 26,
+      "imageSha256": "2ae8ce94f810becd988f31d8a51a2b54eaa6a6e430f7e374e33042d5f738f3e6"
+    },
+    "tm-1513fab29551f831e5a0": {
+      "brandId": "tomica",
+      "name": "スバル フォレスター(初回特別仕様)",
+      "originalName": "No.85 スバル フォレスター(初回特別仕様)",
+      "year": 2026,
+      "releaseDate": "2026-11-21",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810092155",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 1,
+      "imageSha256": "07a4e825c0898cab7165f5e80c38e470bf5cc53caf624c9de90b29885e980435",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810092155/"
+    },
+    "tm-84476739a5aa0444ce97": {
+      "brandId": "tomica",
+      "name": "ホンダ S660(トミカプレミアム発売記念仕様)",
+      "originalName": "29 ホンダ S660(トミカプレミアム発売記念仕様)",
+      "year": 2026,
+      "releaseDate": "2026-12-19",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "sourcePageSha256": "ba985167276d753b97d6fada55b1812abd78b3c1f401a7c86fc408aab3365140",
+      "jan": "4904810064626",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 15,
+      "imageSha256": "2c096ef9e04b030df13abd163f54b98f5af6be2598d442eb316ce646788023e3",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810064626/",
+      "correctionUrl": "https://www.takaratomy.co.jp/products/tomica/pdf/20261110.pdf",
+      "correctionSha256": "cf49db3175eeab3a1ca2d8c82ff1b49858d661d812aa606188b11761826e626e"
+    },
+    "tm-ebd64f808953320e04c3": {
+      "brandId": "tomica",
+      "name": "三菱 デリカミニ",
+      "originalName": "No.30 三菱 デリカミニ",
+      "year": 2026,
+      "releaseDate": "2026-11-28",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2610.htm",
+      "sourcePageSha256": "d4f64152cc76eb0b7ead4b81170080fff9a3ed7f48326f160cca78efc2ed97ee",
+      "jan": "4904810092445",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 1,
+      "imageSha256": "610cabe21123a01031ee067bf5bc7263773ea72a223ae6f71b01aa2a02801060",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810092445/",
+      "correctionUrl": "https://www.takaratomy.co.jp/products/tomica/pdf/20261009.pdf",
+      "correctionSha256": "19b98b28a9967629ae6d913171034e06474a36d7614140ccddbb888f96aaffc2"
+    },
+    "tm-b473456f9eb8f6f46625": {
+      "brandId": "tomica",
+      "name": "トヨタ ハイエース",
+      "originalName": "15 トヨタ ハイエース",
+      "year": 2026,
+      "releaseDate": "2026-11-28",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2610.htm",
+      "sourcePageSha256": "d4f64152cc76eb0b7ead4b81170080fff9a3ed7f48326f160cca78efc2ed97ee",
+      "jan": "4904810072065",
+      "visualReview": "accepted",
+      "dateEvidence": "Official store product listing",
+      "row": 14,
+      "imageSha256": "41dd0d7c8e176ceb7db0b9bad333b9f3b77b92ed8ba80f3ab23f0a3b7865455e",
+      "storeUrl": "https://takaratomymall.jp/shop/g/g4904810072065/",
+      "correctionUrl": "https://www.takaratomy.co.jp/products/tomica/pdf/20261009.pdf",
+      "correctionSha256": "19b98b28a9967629ae6d913171034e06474a36d7614140ccddbb888f96aaffc2"
+    }
+  },
+  "images": {
+    "tm-93de933489339a6f68e8": {
+      "url": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339441&num=1",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2126",
+      "credit": "TOMYTEC · manufacturer product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Original image rights remain with the credited source/photographer; no reuse license asserted."
+    },
+    "tm-82dcadb4370b71bf3312": {
+      "url": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340027&num=1",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2129",
+      "credit": "TOMYTEC · manufacturer product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Original image rights remain with the credited source/photographer; no reuse license asserted."
+    },
+    "tm-9849a0881ffbeeedd81b": {
+      "url": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340034&num=1",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2130",
+      "credit": "TOMYTEC · manufacturer product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Original image rights remain with the credited source/photographer; no reuse license asserted."
+    },
+    "tm-401e483440d6c660c533": {
+      "url": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340003&num=1",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2131",
+      "credit": "TOMYTEC · manufacturer product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Original image rights remain with the credited source/photographer; no reuse license asserted."
+    },
+    "tm-d2f7cccfecf89d3b4639": {
+      "url": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340010&num=1",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2132",
+      "credit": "TOMYTEC · manufacturer product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Original image rights remain with the credited source/photographer; no reuse license asserted."
+    },
+    "tm-56bb7706d1bb00b172ea": {
+      "url": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340119&num=1",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2133",
+      "credit": "TOMYTEC · manufacturer product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Original image rights remain with the credited source/photographer; no reuse license asserted."
+    },
+    "tm-d86b19c03abca8daf587": {
+      "url": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340126&num=1",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2134",
+      "credit": "TOMYTEC · manufacturer product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Original image rights remain with the credited source/photographer; no reuse license asserted."
+    },
+    "tm-4557d3f9a682db736d08": {
+      "url": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736336709&num=1",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2135",
+      "credit": "TOMYTEC · manufacturer product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Original image rights remain with the credited source/photographer; no reuse license asserted."
+    },
+    "tm-5232cfcc1c01c4040d31": {
+      "url": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736336501&num=1",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2136",
+      "credit": "TOMYTEC · manufacturer product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Original image rights remain with the credited source/photographer; no reuse license asserted."
+    },
+    "tm-c29f0ce76fe50a5b124f": {
+      "url": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339670&num=1",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2137",
+      "credit": "TOMYTEC · manufacturer product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Original image rights remain with the credited source/photographer; no reuse license asserted."
+    },
+    "tm-438d4cdbc60d7abc2f4d": {
+      "url": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339687&num=1",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2138",
+      "credit": "TOMYTEC · manufacturer product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Original image rights remain with the credited source/photographer; no reuse license asserted."
+    },
+    "tm-749d0994943b808c56cc": {
+      "url": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339243&num=1",
+      "sourceUrl": "https://minicar.tomytec.co.jp/product/detail.html?id=2140",
+      "credit": "TOMYTEC · manufacturer product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Original image rights remain with the credited source/photographer; no reuse license asserted."
+    },
+    "tm-47e725a4ea9678931fdd": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_085_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · standard Forester shown in the main image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-5506e6be4e2a42001086": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_114_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-de0f866c3876b288a317": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cr_dragontiger_tomica_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-e0cc656453f391982631": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cr_tiger_tomica_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-2908654d330d2f6b012f": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cr_coputa_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-4710432d4c43c032f906": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cr_glitter_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-f19b5e0c17d5f118010f": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cr_doctor_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-07da047c50303f86d9bc": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpblock_fs_excavatorset_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-1ca9c051a88301e114a0": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpblock_fs_monstertruckset_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-d6cd200729bc20bf4bba": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpblock_fs_airplaneset_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-5e5e5360be486974e66a": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_disney_sp_mickey_xmas2026_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-9f448a3dbc9333caa865": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_disney_sp_donald_xmas2026_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-120c587197c88511df0d": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_thomas_ehon_percy_2026_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-6c56397fa11880b96b71": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cars_carwash_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-bc06b39dc77aed0a6f2b": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tp_29_honda_s660_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · standard S660 shown in the main image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-c93e39087eb3702a9ce9": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpracing_23_motul_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-8338580dc6643850ad0f": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpracing_castrol_toms_supra36_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-9897f3fcdfedfcd27058": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tp_tp_raybrig_nsxgt_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-81ee8688fa1d09deef38": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_mall_xmasgiftset2026_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-6e5f93fadb41b3e515fa": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_mall_tp_skyline_200turbo_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-408df54ac2477584bbcc": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_mall_tpracing_craft_motul_gtr_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-e7b47f3b5d4789d66c76": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_mall_reborn_pajero_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-94d531fb028d575cafb6": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_so_miffy_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-c8fb662bd5184daf28a3": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_so_edion_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-599fede2b45b86280792": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_so_joshin_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-6b21bd0795cae0e92a7f": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_so_aeon_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-1513fab29551f831e5a0": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_085_02.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · first special Forester shown in the gray inset",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-84476739a5aa0444ce97": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tp_29_honda_s660_06.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2611.htm",
+      "credit": "Takara Tomy · launch edition package",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-ebd64f808953320e04c3": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2610/pic_030_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2610.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    },
+    "tm-b473456f9eb8f6f46625": {
+      "url": "https://www.takaratomy.co.jp/products/tomica/new/images/2610/pic_tp_15_toyota_hiace_01.webp",
+      "sourceUrl": "https://www.takaratomy.co.jp/products/tomica/new/2610.htm",
+      "credit": "Takara Tomy · official product image",
+      "kind": "release-reference",
+      "rights": "Source-hosted reference. Image rights remain with the credited source."
+    }
+  },
+  "verifiedAssets": {
+    "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339441&num=1": {
+      "ok": true,
+      "width": 600,
+      "height": 400,
+      "contentType": "image/jpeg",
+      "sha256": "c6bbe6ba598fb7877f6ac05501c8295ecde90b5525a127498fa4b4a16ba59aac",
+      "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339441&num=1",
+      "checkedAt": "2026-12-29T05:41:11+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340027&num=1": {
+      "ok": true,
+      "width": 600,
+      "height": 400,
+      "contentType": "image/jpeg",
+      "sha256": "1e0932472c92cb6501ef3db68fc707195893414aeb09f95c508960046a8dc8bf",
+      "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340027&num=1",
+      "checkedAt": "2026-12-29T05:41:12+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340034&num=1": {
+      "ok": true,
+      "width": 600,
+      "height": 400,
+      "contentType": "image/jpeg",
+      "sha256": "75550d3191e6a13310824853f432964bcb0a0eb5c14a0ddca24c5dbc78062335",
+      "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340034&num=1",
+      "checkedAt": "2026-12-29T05:41:13+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340003&num=1": {
+      "ok": true,
+      "width": 600,
+      "height": 400,
+      "contentType": "image/jpeg",
+      "sha256": "b1ee7f111208fa362bf35b8035f5debc871fcc17e36ec710023c6972458882d1",
+      "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340003&num=1",
+      "checkedAt": "2026-12-29T05:41:13+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340010&num=1": {
+      "ok": true,
+      "width": 600,
+      "height": 400,
+      "contentType": "image/jpeg",
+      "sha256": "9ef76248fc7bc958f7817bb0a2d31a59cac55f38fb32d34bda6e6f481247c21f",
+      "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340010&num=1",
+      "checkedAt": "2026-12-29T05:41:14+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340119&num=1": {
+      "ok": true,
+      "width": 600,
+      "height": 400,
+      "contentType": "image/jpeg",
+      "sha256": "f9b529ef9d50836bd7084d8bd76ab2575d0b00c092a3f749bf050178f967bf59",
+      "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340119&num=1",
+      "checkedAt": "2026-12-29T05:41:14+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340126&num=1": {
+      "ok": true,
+      "width": 600,
+      "height": 400,
+      "contentType": "image/jpeg",
+      "sha256": "8d52eb670b60e9bdf76bbcb5b5a1e901075a69a8d63a4837c5de15264cdde97a",
+      "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340126&num=1",
+      "checkedAt": "2026-12-29T05:41:14+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736336709&num=1": {
+      "ok": true,
+      "width": 600,
+      "height": 400,
+      "contentType": "image/jpeg",
+      "sha256": "51c1afd8cb76d273a5622504702fd2d97873190bf82d9397cdfc91661b19c699",
+      "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736336709&num=1",
+      "checkedAt": "2026-12-29T05:41:14+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736336501&num=1": {
+      "ok": true,
+      "width": 600,
+      "height": 400,
+      "contentType": "image/jpeg",
+      "sha256": "9c8a3227a2416ef3f9ef894b68e01163d00d5a18047659a8fbb0523e801b65cf",
+      "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736336501&num=1",
+      "checkedAt": "2026-12-29T05:41:16+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339670&num=1": {
+      "ok": true,
+      "width": 600,
+      "height": 400,
+      "contentType": "image/jpeg",
+      "sha256": "65099c4ef1b93800bc9d33bd29f7beeb831fe495338fff0ebeeb33bb0fec4981",
+      "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339670&num=1",
+      "checkedAt": "2026-12-29T05:41:17+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339687&num=1": {
+      "ok": true,
+      "width": 600,
+      "height": 400,
+      "contentType": "image/jpeg",
+      "sha256": "47db53c8a25b52d5eaa2b0524cfd28c67d749d4082861aecbb0dc69934a0aa48",
+      "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339687&num=1",
+      "checkedAt": "2026-12-29T05:41:16+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339243&num=1": {
+      "ok": true,
+      "width": 600,
+      "height": 400,
+      "contentType": "image/jpeg",
+      "sha256": "f953a844508d81ac5775c2c1b78c5232999e7db89fab89214169f79f36b9634e",
+      "finalUrl": "https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736339243&num=1",
+      "checkedAt": "2026-12-29T05:41:16+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_085_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 440,
+      "contentType": "image/webp",
+      "sha256": "1bd2ca6075458d01faee307055a3b9714b0f9c7d7abd4b4b7a161c9700b3dc3c",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_085_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_114_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "b24e04899190088effdda9633993d1f57b592dfcade945ea9a56e00747304a2b",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_114_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cr_dragontiger_tomica_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "76b92816ef84c2418c282e68ad70cad7d49ba9f38cda8d9d265de2aebe080e1e",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cr_dragontiger_tomica_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cr_tiger_tomica_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "40bf156547119fd04e5696a08a1b4cb4399c12f5eb9b60a400e330d1a9195355",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cr_tiger_tomica_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cr_coputa_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "2270c3b2e4cba160db13f4c867817a10c46b9a2a23d039615f4d2063e624e247",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cr_coputa_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cr_glitter_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "73abcdd24ab1b3c5574aa8a8293c63a53663365f5df5f5f51f11d80593817fd0",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cr_glitter_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cr_doctor_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "4e45c307728add26b8bedd09c20679b9fcd58fbe4affc7359b6d9a03a301cc0d",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cr_doctor_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpblock_fs_excavatorset_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "027b78824f6a75381f6b45eed808357937b92f121fd07822f665160828ba2d45",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpblock_fs_excavatorset_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpblock_fs_monstertruckset_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "786cf1fbe2cd6ec7d2611cbbc0e8514c92d197cd3d458b163283e259950ce97c",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpblock_fs_monstertruckset_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpblock_fs_airplaneset_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "f2f46514f2b2a595e39888df4dad31a8e237d3f41b68dc14d2c4e52da29e7e00",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpblock_fs_airplaneset_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_disney_sp_mickey_xmas2026_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "b5c995b317d56f33504e16a615e52c582dc7e9141e7a2486652613d05a65f6d7",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_disney_sp_mickey_xmas2026_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_disney_sp_donald_xmas2026_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "a7a6ab5c1b852495cbe5a7013bc32a789a3dafc62adf1012ade1831363df0992",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_disney_sp_donald_xmas2026_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_thomas_ehon_percy_2026_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "04643c2f8f4e3814b534a7c0cd592e083191563811eebb939ee3571bc897ebd1",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_thomas_ehon_percy_2026_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cars_carwash_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "6189d4cb0177e73af34d38fc14b0c4a89aa6d4d23bd73dfbc9e64d3fef99cd54",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_cars_carwash_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tp_29_honda_s660_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 440,
+      "contentType": "image/webp",
+      "sha256": "dc1ed24f885ae3787fad359786da4a9cd495cae7c3f96d4519bfbb8ee4687caf",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tp_29_honda_s660_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpracing_23_motul_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "a15d1ec4d8fae74f96230a1041d179660bcb424369e55d78fe8f3a0a2d45c4f8",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpracing_23_motul_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpracing_castrol_toms_supra36_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "21591da227098b32b945483bc705c328b8aa848a95b4dc442864a3fce135085b",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tpracing_castrol_toms_supra36_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tp_tp_raybrig_nsxgt_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "4f5f10736857a88601e1b5b9df25e5b39635fc861494c92a414914bbe622a5ad",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tp_tp_raybrig_nsxgt_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_mall_xmasgiftset2026_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "a7a59227ec69af2035d68531036c7abaf5e101eeb5648f784c52fd14e26de1ae",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_mall_xmasgiftset2026_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_mall_tp_skyline_200turbo_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "4dff99b436cc22aebf95258d5da8b015bc82ca769119ce5e75e1855be2460139",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_mall_tp_skyline_200turbo_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_mall_tpracing_craft_motul_gtr_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "baf8c4032a7227acb271268282fb346f9c72aa9aac2726f3d133de603f566379",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_mall_tpracing_craft_motul_gtr_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_mall_reborn_pajero_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "839af7419ddd4f56c792affb7ee03279731e4ef7c19b16121dd0dd8b9ae814e8",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_mall_reborn_pajero_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_so_miffy_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "9936dc218b34ce9240c38ab91ec2afe93dcdca98a74ac13d88d420685a638199",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_so_miffy_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_so_edion_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "8ad6fc2cd0918ad43f31f204c107a74a6b6647d38089b1f7195f6aee0792be47",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_so_edion_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_so_joshin_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "93296dd749cc8b6d7a27f7ef6733bdddba0b7843d7a4d2edd75f7ec8a472ac52",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_so_joshin_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_so_aeon_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "2ae8ce94f810becd988f31d8a51a2b54eaa6a6e430f7e374e33042d5f738f3e6",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_so_aeon_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_085_02.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 440,
+      "contentType": "image/webp",
+      "sha256": "07a4e825c0898cab7165f5e80c38e470bf5cc53caf624c9de90b29885e980435",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_085_02.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tp_29_honda_s660_06.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 440,
+      "contentType": "image/webp",
+      "sha256": "2c096ef9e04b030df13abd163f54b98f5af6be2598d442eb316ce646788023e3",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2611/pic_tp_29_honda_s660_06.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2610/pic_030_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "610cabe21123a01031ee067bf5bc7263773ea72a223ae6f71b01aa2a02801060",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2610/pic_030_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    },
+    "https://www.takaratomy.co.jp/products/tomica/new/images/2610/pic_tp_15_toyota_hiace_01.webp": {
+      "ok": true,
+      "width": 640,
+      "height": 360,
+      "contentType": "image/webp",
+      "sha256": "41dd0d7c8e176ceb7db0b9bad333b9f3b77b92ed8ba80f3ab23f0a3b7865455e",
+      "finalUrl": "https://www.takaratomy.co.jp/products/tomica/new/images/2610/pic_tp_15_toyota_hiace_01.webp",
+      "checkedAt": "2026-12-29T05:45:08+00:00",
+      "reviewMethod": "source-product-and-visual-match"
+    }
+  },
+  "newReleaseIds": [
+    "tm-93de933489339a6f68e8",
+    "tm-82dcadb4370b71bf3312",
+    "tm-9849a0881ffbeeedd81b",
+    "tm-401e483440d6c660c533",
+    "tm-d2f7cccfecf89d3b4639",
+    "tm-56bb7706d1bb00b172ea",
+    "tm-d86b19c03abca8daf587",
+    "tm-4557d3f9a682db736d08",
+    "tm-5232cfcc1c01c4040d31",
+    "tm-c29f0ce76fe50a5b124f",
+    "tm-438d4cdbc60d7abc2f4d",
+    "tm-749d0994943b808c56cc",
+    "tm-47e725a4ea9678931fdd",
+    "tm-5506e6be4e2a42001086",
+    "tm-de0f866c3876b288a317",
+    "tm-e0cc656453f391982631",
+    "tm-2908654d330d2f6b012f",
+    "tm-4710432d4c43c032f906",
+    "tm-f19b5e0c17d5f118010f",
+    "tm-07da047c50303f86d9bc",
+    "tm-1ca9c051a88301e114a0",
+    "tm-d6cd200729bc20bf4bba",
+    "tm-5e5e5360be486974e66a",
+    "tm-9f448a3dbc9333caa865",
+    "tm-120c587197c88511df0d",
+    "tm-6c56397fa11880b96b71",
+    "tm-bc06b39dc77aed0a6f2b",
+    "tm-c93e39087eb3702a9ce9",
+    "tm-8338580dc6643850ad0f",
+    "tm-9897f3fcdfedfcd27058",
+    "tm-81ee8688fa1d09deef38",
+    "tm-6e5f93fadb41b3e515fa",
+    "tm-408df54ac2477584bbcc",
+    "tm-e7b47f3b5d4789d66c76",
+    "tm-94d531fb028d575cafb6",
+    "tm-c8fb662bd5184daf28a3",
+    "tm-599fede2b45b86280792",
+    "tm-6b21bd0795cae0e92a7f",
+    "tm-1513fab29551f831e5a0",
+    "tm-84476739a5aa0444ce97",
+    "tm-ebd64f808953320e04c3",
+    "tm-b473456f9eb8f6f46625"
+  ],
+  "baselineCommit": "01b3867d84d2eb4609915be220705cbd09ef05d1",
+  "baselineHashes": {
+    "releases": "0f95bcaea44bc2af07a6afc3654ad3faa9df39bf28776bd3be0df2e7d6f2557b",
+    "castings": "551128490625e39c2374f3065b81f13387c742e51ca3b8270f826901c9133f4c",
+    "series": "baa490b0ca2bb5aae8f3b9c4c0943fff12d9e3f7e358727d096adfb00e1c03d5",
+    "identifiers": "27167f4c0e420f7f6a2572f75a2563e36026f5935be1be71f7d962f597a1f2dc",
+    "translations": "4117e7ee047dc86afc3dab84e48f2c7848b627e26223b8504c32b82842b3e64d",
+    "images": "61714624a37c190c33065bd223fa1b3ddf17272c0e4530bde0d72fdb91f8b31b"
+  },
+  "scope": "Reviewed October TLV and October/November Tomica listings including delayed releases. Partial catalog. Month-only dates retain month precision. No price changes."
+}

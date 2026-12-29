@@ -1,5 +1,5 @@
 import{miniGT}from'./build-mini-gt.mjs';
-import{releaseRefresh}from'./release-refresh.mjs';
+import{releaseRefresh,decemberRefresh}from'./release-refresh.mjs';
 import {readFileSync,writeFileSync} from 'node:fs';
 import {allowedCatalogImage} from '../web/app/catalog-image-policy.js';
 const read=p=>JSON.parse(readFileSync(p,'utf8'));
@@ -10,9 +10,16 @@ for(const[id,image]of Object.entries(supplemental.images)){if(media.images[id])t
 for(const[id,image]of Object.entries(releaseRefresh.images)){if(media.images[id])throw new Error('New photo replaces queued source '+id);media.images[id]=image;}
 Object.assign(english.translations,Object.fromEntries(Object.entries(releaseRefresh.english).filter(([key])=>!english.translations[key])));
 for(const[id,image]of Object.entries(miniGT.images)){if(media.images[id])throw new Error('MINI GT photo replaces an existing source '+id);media.images[id]=image;}
-const expectedSizes=[500,500,500,500,200,250,300,140,425,500,200,846,93,31,100];
+for (const [id, image] of Object.entries(decemberRefresh.images)) {
+  if (media.images[id]) throw new Error('December image collision ' + id);
+  media.images[id] = image;
+}
+for (const [key, value] of Object.entries(decemberRefresh.english)) {
+  english.translations[key] ??= value;
+}
+const expectedSizes=[500,500,500,500,200,250,300,140,425,500,200,846,93,31,100,42];
 const batch=read('catalog/input/catalog-image-batch.json'),activeIds=new Set(batch.releaseIds);
-if(batch.schema!==2||batch.limit!==5085||activeIds.size!==5085||batch.releaseIds.length!==5085||batch.batches?.length!==15)throw new Error('Expected fifteen reviewed photo batches including 100 MINI GT products');
+if(batch.schema!==2||batch.limit!==5127||activeIds.size!==5127||batch.releaseIds.length!==5127||batch.batches?.length!==16)throw new Error('Expected sixteen reviewed photo batches');
 const batchedIds=batch.batches.flatMap((b,i)=>{if(b.limit!==expectedSizes[i]||b.releaseIds.length!==b.limit||!/^\d{4}-\d{2}-\d{2}-\d{3}$/.test(b.id))throw new Error('Invalid image batch');const archive=read('catalog/input/catalog-image-batches/'+b.id+'.json');if(i>=4&&i<13&&archive.brand!=='matchbox')throw new Error('Expected Matchbox photo batch');if(JSON.stringify(archive.releaseIds)!==JSON.stringify(b.releaseIds))throw new Error('Archived image batch differs');return b.releaseIds});
 if(batchedIds.length!==new Set(batchedIds).size||JSON.stringify(batchedIds)!==JSON.stringify(batch.releaseIds))throw new Error('Image batches overlap or change prior order');
 const rejected=read('catalog/input/catalog-image-rejections.json').rejectedHashes,releaseById=new Map(catalog.releases.map(r=>[r.id,r]));
@@ -35,6 +42,14 @@ for(const [id,image]of Object.entries(media.images)){
  if(!batch.verifiedAssets[image.url]?.ok)throw new Error('Unverified batch photo '+id);
  if(!ids.has(id)||!allowedCatalogImage(image.url)||image.originalUrl&&!allowedCatalogImage(image.originalUrl)||image.fallbackUrl&&!allowedCatalogImage(image.fallbackUrl))throw new Error('Invalid image reference '+id);
  if(!['release-reference','casting-reference'].includes(image.kind)||image.referenceReleaseId&&!ids.has(image.referenceReleaseId))throw new Error('Invalid image match '+id);
+ if (decemberRefresh.images[id]) {
+   const row = releaseById.get(id), proof = decemberRefresh.reviews[id];
+   const verified = batch.verifiedAssets[image.url];
+   if (!decemberRefresh.newReleaseIds.includes(id) || proof?.visualReview !== 'accepted' ||
+       image.kind !== 'release-reference' || !image.credit || image.sourceUrl !== proof.sourceUrl ||
+       !row.sourceRefs.some(ref => ref.url === image.sourceUrl) || verified.sha256 !== proof.imageSha256 ||
+       verified.width < 500 || verified.height < 300) throw new Error('Invalid December photo ' + id);
+ }
  if(miniGT.images[id]){
   const r=releaseById.get(id),p=miniGT.reviews[id],v=batch.verifiedAssets[image.url];
   if(!p||r.brandId!=='mini-gt'||r.productCode!==p.productCode||r.name!==p.name||r.releaseStatus!=='Released'||r.year!==null||p.visualReview!=='accepted'||image.kind!=='release-reference'||image.sourceUrl!==p.sourceUrl||!r.sourceRefs.some(s=>s.url===image.sourceUrl)||v.sha256!==p.imageSha256||v.width<500||v.height<300)throw new Error('Invalid MINI GT photo provenance '+id);
@@ -52,6 +67,6 @@ for(const [id,image]of Object.entries(media.images)){
  images[id]={url:image.url,sourceUrl:image.sourceUrl,credit:image.credit,kind:image.kind,...(image.originalUrl?{originalUrl:image.originalUrl}:{}),...(image.fallbackUrl?{fallbackUrl:image.fallbackUrl}:{}),...(image.referenceReleaseId?{referenceReleaseId:image.referenceReleaseId}:{})};
 }
 if(Object.keys(images).length!==activeIds.size)throw new Error('Missing reviewed image references');
-const result={schema:1,version:'2026.10.28.3',translations,images,counts:Object.fromEntries(catalog.brands.map(b=>[b.id,{total:catalog.releases.filter(r=>r.brandId===b.id).length,images:catalog.releases.filter(r=>r.brandId===b.id&&images[r.id]).length}])),batchId:batch.id};
+const result={schema:1,version:'2026.12.29.1',translations,images,counts:Object.fromEntries(catalog.brands.map(b=>[b.id,{total:catalog.releases.filter(r=>r.brandId===b.id).length,images:catalog.releases.filter(r=>r.brandId===b.id&&images[r.id]).length}])),batchId:batch.id};
 writeFileSync('web/app/catalog/presentation-data.js','// Generated by npm run catalog:build; source facts and IDs are unchanged.\nexport default '+JSON.stringify(result)+';\n');
 console.log(`Presentation: ${Object.keys(translations).length} English releases, ${Object.keys(images).length} image references.`);

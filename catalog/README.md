@@ -1,3 +1,13 @@
+# Tomica and Limited Vintage · 0.4.30 · 2026-12-29
+
+The catalog contains 18,093 releases, 6,958 casting or product records, 2,322 series groups and 5,127 photo references. Batch `2026-12-29-016` adds 30 Takara Tomy products and 12 TOMYTEC products with 42 source-hosted photos. Coverage remains partial.
+
+The [October](https://www.takaratomy.co.jp/products/tomica/new/2610.htm) and [November](https://www.takaratomy.co.jp/products/tomica/new/2611.htm) announcements identify products and original images. Official store listings confirm 26 JANs and exact dates. Four retail exclusives have published dates but no reviewed JAN. The [October correction](https://www.takaratomy.co.jp/products/tomica/pdf/20261009.pdf) and [November correction](https://www.takaratomy.co.jp/products/tomica/pdf/20261110.pdf) supersede the original release dates. The first special Forester appears in the inset of the manufacturer's image. The red S660 package identifies the launch edition.
+
+TOMYTEC detail pages confirm 12 October 2026 products with 1:64 scale and distinct JANs. The catalog preserves month precision. The fetch report moves 14 records out of the pending list, leaving 11 November TLV entries awaiting individual review, 13 December month-only entries and 34 future entries. The counts describe the tracked sources only.
+
+`input/release-refresh-2026-12-29.json` carries the source links, monthly or detail page digests, photo verification and English text. The offline builders and tests preserve all previous releases, casting and series records, identifiers, English text and image links. Old snapshots below retain their original counts.
+
 # MINI GT starter catalog · app 0.4.27
 
 Add **100 official Released MINI GT product references and 100 source photos** from MINI GT / TSM-Model. This is a deliberately limited starter subset, selected from reviewed Full Collection pages 28–44, sorted by manufacturer item code. Pre-orders, non-MGT codes, Kaido House and sets are excluded. Every imported record preserves its exact published MGT code and cited product detail page; manufacturer categories and vehicle/race years remain source text. No release year is inferred from titles or filenames.

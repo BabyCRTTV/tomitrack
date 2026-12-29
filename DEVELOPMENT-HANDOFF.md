@@ -1,3 +1,11 @@
+# TomiTrack 0.4.30 · development branch · 2026-12-29
+
+The current production release at resumption was [v0.4.29](https://github.com/BabyCRTTV/tomitrack/releases/tag/v0.4.29) at `26b2a6a`. The Android updater fix and newest-first sorting had shipped. Pages and scheduled pricing runs succeeded through the December 27 price snapshot on `01b3867`. The reviewed November additions had not reached main. The latest published Android and Windows installers at that point were still 0.4.29.
+
+On `work/tomica-refresh-0.4.30`, rechecked the manufacturer sources, completed 30 Tomica and 12 TLV additions and verified every new photo. The December refresh file records the prior hashes and sources. Batch 016 brings the totals to 18,093 releases and 5,127 photos. Outstanding items include eleven November TLV records and another thirteen December records that need either exact dates or a completed month. Keep price discovery separate. The price snapshot is unchanged.
+
+Shared app and cache 0.4.30, Android code 36. Repeated offline builds produced byte-identical catalog files and SQLite. All 106 Node tests, syntax checks, SQLite integrity and foreign keys passed. Chromium tested a 344 px dark viewport and a 1280 px light viewport, covering newest-first search, wishlist, collection, reload, JSON export and offline search. Browser image requests used local copies of source images. Android asset preparation matched the web directory. This is a development checkpoint. A signed build, Windows installer, deployment and physical device testing are separate from these local checks.
+
 # TomiTrack 0.4.29
 
 Review update now opens the installation controls directly. Android checks the published APK manifest with a fallback to the release API, and official downloads open in the system browser.

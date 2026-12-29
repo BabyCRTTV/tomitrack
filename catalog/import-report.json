@@ -1,8 +1,8 @@
 {
-  "version": "2026.10.28.2",
-  "total": 18051,
-  "castings": 6925,
-  "series": 2317,
+  "version": "2026.12.29.1",
+  "total": 18093,
+  "castings": 6958,
+  "series": 2322,
   "duplicatesMerged": 2110,
   "tomicaReferencesMerged": 130,
   "rejected": [
@@ -805,8 +805,8 @@
     {
       "brandId": "tomica",
       "year": 2026,
-      "releases": 206,
-      "seriesNumbers": 35,
+      "releases": 236,
+      "seriesNumbers": 42,
       "colorKnown": 0,
       "status": "partial"
     },
@@ -989,9 +989,9 @@
     {
       "brandId": "tomica-limited-vintage",
       "year": 2026,
-      "releases": 80,
-      "seriesNumbers": 63,
-      "colorKnown": 40,
+      "releases": 92,
+      "seriesNumbers": 74,
+      "colorKnown": 49,
       "status": "partial"
     },
     {

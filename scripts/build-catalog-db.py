@@ -17,14 +17,26 @@ for key,value in refresh['english'].items():english.setdefault(key,value)
 mini_gt=json.loads((root/'catalog/input/mini-gt.json').read_text())
 for rid,image in mini_gt['images'].items():
  assert rid not in media;media[rid]=image
-batch=json.loads((root/'catalog/input/catalog-image-batch.json').read_text());active_ids=set(batch['releaseIds']);assert batch['schema']==2 and batch['limit']==5085 and len(active_ids)==len(batch['releaseIds'])==5085
-batch_ids=[rid for b in batch['batches']for rid in b['releaseIds']];assert len(batch['batches'])==15 and [b['limit']for b in batch['batches']]==[500,500,500,500,200,250,300,140,425,500,200,846,93,31,100] and all(b['limit']==len(b['releaseIds'])for b in batch['batches']);assert batch_ids==batch['releaseIds'] and len(set(batch_ids))==5085
+december = json.loads((root/'catalog/input/release-refresh-2026-12-29.json').read_text())
+for rid, image in december['images'].items():
+ assert rid not in media
+ media[rid] = image
+for key, value in december['english'].items():
+ english.setdefault(key, value)
+batch=json.loads((root/'catalog/input/catalog-image-batch.json').read_text());active_ids=set(batch['releaseIds']);assert batch['schema']==2 and batch['limit']==5127 and len(active_ids)==len(batch['releaseIds'])==5127
+batch_ids=[rid for b in batch['batches']for rid in b['releaseIds']];assert len(batch['batches'])==16 and [b['limit']for b in batch['batches']]==[500,500,500,500,200,250,300,140,425,500,200,846,93,31,100,42] and all(b['limit']==len(b['releaseIds'])for b in batch['batches']);assert batch_ids==batch['releaseIds'] and len(set(batch_ids))==5127
 for b in batch['batches']:
- assert b['id']in ['2026-10-17-001','2026-10-18-002','2026-10-18-003','2026-10-18-004','2026-10-18-005','2026-10-18-006','2026-10-23-007','2026-10-23-008','2026-10-23-009','2026-10-23-010','2026-10-23-011','2026-10-23-012','2026-10-28-013','2026-10-28-014','2026-10-28-015'];assert json.loads((root/'catalog/input/catalog-image-batches'/(b['id']+'.json')).read_text())['releaseIds']==b['releaseIds']
+ assert b['id']in ['2026-10-17-001','2026-10-18-002','2026-10-18-003','2026-10-18-004','2026-10-18-005','2026-10-18-006','2026-10-23-007','2026-10-23-008','2026-10-23-009','2026-10-23-010','2026-10-23-011','2026-10-23-012','2026-10-28-013','2026-10-28-014','2026-10-28-015','2026-12-29-016'];assert json.loads((root/'catalog/input/catalog-image-batches'/(b['id']+'.json')).read_text())['releaseIds']==b['releaseIds']
 rejected=json.loads((root/'catalog/input/catalog-image-rejections.json').read_text())['rejectedHashes'];assert all(batch['verifiedAssets'][media[rid]['url']]['sha256'] not in rejected for rid in active_ids)
-media={k:v for k,v in media.items()if k in active_ids};assert len(media)==5085 and all(batch['verifiedAssets'].get(v['url'],{}).get('ok') for v in media.values())
+media={k:v for k,v in media.items()if k in active_ids};assert len(media)==5127 and all(batch['verifiedAssets'].get(v['url'],{}).get('ok') for v in media.values())
 release_by_id={r['id']:r for r in data['releases']}
 for rid,image in media.items():
+ if rid in december['images']:
+  proof, asset = december['reviews'][rid], batch['verifiedAssets'][image['url']]
+  assert rid in december['newReleaseIds'] and proof['visualReview'] == 'accepted'
+  assert image['kind'] == 'release-reference' and image['credit'] and image['sourceUrl'] == proof['sourceUrl']
+  assert any(ref['url'] == image['sourceUrl'] for ref in release_by_id[rid]['sourceRefs'])
+  assert asset['sha256'] == proof['imageSha256'] and asset['width'] >= 500 and asset['height'] >= 300
  if rid in mini_gt['images']:
   r=release_by_id[rid];p=mini_gt['reviews'][rid];v=batch['verifiedAssets'][image['url']]
   assert r['brandId']=='mini-gt' and r['year']is None and r['releaseStatus']=='Released' and r['productCode']==p['productCode'] and r['name']==p['name']

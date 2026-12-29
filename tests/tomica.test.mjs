@@ -38,8 +38,13 @@ test('unknown dates, unavailable archives and future announcements remain explic
  assert.ok(report.undatedProducts.length>100);assert.equal(report.unavailableMonthlyPages.length,72);
  assert.ok(report.futureListingsExcluded.length>50);
  assert.ok(dataset.researchGaps.tomica.notes.some(x=>x.includes('Tomica Limited')));
- for(const r of engine.releases.filter(x=>x.brandId.startsWith('tomica'))){assert.ok(r.year>=1970&&r.year<=2026);if(r.releaseDate){assert.ok(r.releaseDate<=refresh.cutoff);assert.notEqual(r.releaseDate,'2026-10')}}
- assert.ok(!engine.releases.some(x=>x.name.includes('デリカミニ')&&x.sourceRefs.some(ref=>ref.url?.endsWith('/2610.htm'))));
+ for(const r of engine.releases.filter(x=>x.brandId.startsWith('tomica'))){assert.ok(r.year>=1970&&r.year<=2026);if(r.releaseDate){assert.ok(r.releaseDate<=report.cutoff);if (r.releaseDate.length===7) assert.ok(r.releaseDate<report.cutoff.slice(0,7))}}
+ for (const jan of ['4904810092445', '4904810072065']) {
+  const result = engine.search({query: jan});
+  assert.equal(result.total, 1);
+  assert.equal(result.items[0].release.releaseDate, '2026-11-28');
+  assert.ok(result.items[0].release.sourceRefs.some(ref => ref.url?.endsWith('/2610.htm')));
+ }
  const sources=JSON.parse(readFileSync('catalog/input/tomica-sources.json'));assert.ok(sources.length>80);assert.ok(sources.every(x=>/^[a-f0-9]{64}$/.test(x.sha256)));
 });
 test('SQLite full text search includes English aliases and retains new public metadata',()=>{
