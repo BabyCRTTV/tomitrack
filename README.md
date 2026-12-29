@@ -1,6 +1,6 @@
 # TomiTrack by TomiKing
 
-A diecast collection tracker for Android, Windows and the web. Version 0.4.30 is a local-first early-access foundation.
+A diecast collection tracker for Android, Windows and the web. Version 0.4.31 is a local-first early-access foundation.
 
 ## Use it
 
@@ -20,23 +20,21 @@ Android 0.2.1 introduces in-app update checks, verified downloads and the Androi
 
 Search by name, series, release year, product/toy code, collector number, series position, Matchbox MAN number and known UPC/EAN. Filter by brand, year, category, series and ownership. Select a release to review its sources, add to your collection or wishlist, and browse related releases of the casting. Stable catalog IDs and release metadata survive edits and JSON backups.
 
-Barcode coverage includes 43 specifically cited Mattel UPCs, 1,689 checksum-valid TOMYTEC JAN links, 41 Takara Tomy Mall JAN links, and two shared basic-car assortment codes. Shared codes produce candidates and never claim to identify a unique model. Missing facts remain unknown. The public catalog is bundled offline with native apps, and a searchable SQLite download is included in releases. See `catalog/README.md` for provenance, counts, coverage and maintenance.
+Version 0.4.31 includes **46,712 catalog references** with **19,644 reviewed photo links**. The bundled catalog works offline and each release includes a portable SQLite database. There are 43 cited Hot Wheels UPCs, 1,714 Limited Vintage-family JANs, 62 Tomica JANs and two shared assortment codes. A shared code returns candidate releases. See [Catalog documentation](catalog/README.md) for source coverage.
 
-## Matchbox photo coverage
+## Coverage by brand
 
-All **2,990 existing Matchbox catalog references** now have a photo, including the 93 remaining 2026 entries added in 0.4.25. The latest batch uses 600×600 source-hosted package photographs from Matchboyz with individual photographer attribution. Earlier casting references remain labeled; global release/variant coverage is still partial. Across all brands, 5,217 entries have photos. Private photos take priority, and source photos require connectivity.
+| Brand | References | Photos | Release years |
+| --- | ---: | ---: | --- |
+| Hot Wheels | 16,943 | 11,828 | 1968–2026 |
+| Matchbox | 22,587 | 3,558 | 1953–2026 |
+| Tomica | 4,314 | 1,467 | 1970–2026 |
+| Tomica Limited Vintage | 1,721 | 1,644 | 2004–2026 |
+| MINI GT | 1,147 | 1,147 | Year not recorded |
 
-## MINI GT starter catalog
+For 2026, Hot Wheels includes 440 mainline variants across all 250 numbers. Matchbox includes all 125 Basic numbers, four separate Super Chases and 397 other references. Additional regional, specialty and packaging variants remain to be documented across all brands.
 
-MINI GT now has a dedicated catalog brand tile with **100 official manufacturer product references and photos**. Search by exact MGT code, collector number, model name or source category, then add a linked copy to your garage or wishlist. The source marks each selected product Released and publishes its 1:64 scale. Launch dates/years are not consistently supplied and stay unrecorded; vehicle/race years and image timestamps are never treated as toy release years. The year filter includes Year not recorded.
-
-Photos retain their original 900×600 or 1500×1000 resolution and load from MINI GT / TSM-Model with attribution. They may show samples or one LHD/RHD/packaging configuration. No unseen SKU suffixes, UPCs, exact color fields, quantities or automatic market/MSRP prices are invented. Product-level casting links do not imply reviewed cross-edition relationships. Coverage is partial and excludes pre-orders, Kaido House and sets from this first batch. Existing collections and portable v1 backups are preserved.
-
-## Latest reviewed releases
-
-Version 0.4.30 adds 63 Hot Wheels and 22 Matchbox releases. The 440 Hot Wheels mainline variants cover 250 numbered slots in 2026. All 125 numbered 2026 Matchbox Basic cars and four Super Chases have individual references. The catalog also adds 38 manufacturer UPCs for Hot Wheels collector releases. Nine new photos show another edition of the same casting and are labeled accordingly.
-
-The same update adds 30 Tomica and 12 Tomica Limited Vintage references with 42 manufacturer photos. Search 38 new JANs or look up a release by its English or Japanese name. The Subaru Forester and Honda S660 each have separate standard and special editions. The Delica Mini, Premium Hiace and both S660s use the revised dates. Twelve TOMYTEC products retain their October 2026 release month. These additions have no automatic pricing data yet.
+MINI GT includes manufacturer-listed Released products. Search the exact item code, name or series. Product photos may show a sample or one steering or packaging configuration. Dates in names can refer to the full-size car or race. Source-hosted images require an internet connection. Personal photos take priority.
 
 ## Market prices
 
@@ -77,7 +75,6 @@ TomiTrack branding, custom icon and generated hero artwork were created for this
 
 ## Historical Tomica catalog
 
-Version 0.4.30 integrates 2,631 Tomica and 1,696 Limited Vintage-family references. Japanese names are retained; reviewed English search aliases support discovery. Official Takara Tomy monthly announcements and TOMYTEC product records are prioritized; older numbered editions are separately labeled collector references. All coverage is partial. Tomica Limited awaits reviewed release dates; 283 undated products, 72 unavailable monthly pages and 58 pending listings are tracked as research gaps. See catalog/README.md.
-
+The app retains Japanese names and displays reviewed English names. Official Takara Tomy and TOMYTEC records are supplemented with dated collector references, including the numbered Tomica Limited chronology. The research log identifies 53 undated products, 72 unavailable manufacturer monthlies and 67 future or unresolved date listings.
 
 Public pricing refresh runs on a separate GitHub Actions schedule targeting every 48 hours (elapsed-time gating across month boundaries; scheduler delays are possible). It refreshes dated ECB USD conversion and exact known manufacturer evidence; changed/ambiguous Tomica pages retain prior evidence pending review. It does not infer new sales from retail stock or sold counters. The app checks the published snapshot every 48 hours while online/on resume, persists its last successful check, and backs off six hours after failure. Manual Sync price data remains available. New independent sold observations still require verifiable variant, condition, final price and exact date; no bulk eBay/Mercari feed is connected. Private collections never leave the device. Price-only snapshot refreshes redeploy Pages without repackaging installers; installed apps download the new overlay.

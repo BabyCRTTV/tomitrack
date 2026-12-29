@@ -1,3 +1,14 @@
+# TomiTrack 0.4.31 · 2026-12-29
+
+## Development and release scope
+
+The prior production version was 0.4.30. Main had advanced to `0075138` via the independent price refresh. Its public price snapshot is preserved. The owner requested all five existing brands. The catalog remains open to additional documented releases and regional variants.
+
+- Preserved the source tables in [bc4811a](https://github.com/BabyCRTTV/tomitrack/commit/bc4811a2d7e0650e54e302e10debf2dd5b125964), reviewed media in [7b666e7](https://github.com/BabyCRTTV/tomitrack/commit/7b666e758e598a99fbd66a9837a0b27da549b676) and the final catalog in [84e8435](https://github.com/BabyCRTTV/tomitrack/commit/84e84354b2aab20d13b8ad8f483b4b87c1a18804).
+- Added 28,534 release references and 14,427 photo links. The new totals are 46,712 and 19,644. See [catalog documentation](catalog/README.md) for dates, sources and exclusions. Keep the six release parts, manifest and bundled modules synchronized.
+- The 18,178 original releases, 5,217 prior photos, previous translations, identifiers, castings, series and earlier corrections pass their published preservation digests. The 92 MAN details and the Ford GT correction use existing IDs. Photos are source-hosted. The 48-hour pricing workflow remains separate.
+- Local verification covered the offline catalog build, SQLite integrity and foreign keys, 119 automated tests, Android asset parity, all 19,644 image URLs against the Android policy, plus 344px dark and 1280px light Chromium checks with offline saves and export. A 0.4.30 upgrade preserved a garage entry and wishlist entry including their release and casting IDs. Wait for the service worker controller change before testing offline. No physical Android or Windows device was used.
+
 # TomiTrack 0.4.30 · published and verified · 2026-12-29
 
 [Release v0.4.30](https://github.com/BabyCRTTV/tomitrack/releases/tag/v0.4.30) points to [2927674](https://github.com/BabyCRTTV/tomitrack/commit/2927674b091cba2e88f42de9e372629e2f5760ce) on main. Both [Pages](https://github.com/BabyCRTTV/tomitrack/actions/runs/52461822134) and [Build TomiTrack](https://github.com/BabyCRTTV/tomitrack/actions/runs/52461822131) succeeded. GitHub marked this release latest. Checkpoint branch `work/tomica-refresh-0.4.30` includes both catalog commits.

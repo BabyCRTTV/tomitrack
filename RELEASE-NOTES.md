@@ -1,9 +1,10 @@
-# TomiTrack 0.4.30
+# TomiTrack 0.4.31
 
-- Browse 127 new releases across Hot Wheels, Matchbox, Tomica and Tomica Limited Vintage. The catalog now has 18,178 entries.
-- Hot Wheels adds 25 mainline variants and 38 collector releases. All 250 numbered 2026 mainline slots are represented. Five previously unnumbered cars now show their collector and series numbers.
-- Matchbox adds 21 Basic cars and the fourth Super Chase. Find the Subaru SVX at 105/125 and the 1968 Ford Mustang Fastback at 4/4.
-- Tomica adds 30 releases and Limited Vintage adds 12. The Forester and Honda S660 each have separate standard and special editions.
-- Search 38 more Hot Wheels UPCs and 38 more Tomica-family JANs. Of 132 added photo references, nine show another version of the same casting and carry a label.
-- Android now offers a fresh download if a saved update goes missing or is incomplete. You can reopen the installer after canceling a valid download.
-- Existing collections, wishlists, saved prices and backups remain compatible. New entries accept manual values.
+Search 46,712 catalog entries across all five brands, up from 18,178. This update adds 14,427 reviewed photo references and 46 Japanese barcodes.
+
+- **Hot Wheels** now spans 1968–2026. Search the original 16, earlier mainlines and additional collector, premium and multipack entries.
+- **Matchbox** now spans 1953–2026, including early Lesney releases, regional lineups, Moving Parts, Collectors and Working Rigs. Search 92 more casting numbers. The 2005 Ford GT at 93/125 retains its old search name.
+- **Tomica and Tomica Limited Vintage** add 1,708 entries, including 156 numbered Tomica Limited models. Search by English or original Japanese name.
+- **MINI GT** now includes 1,147 products marked Released by the manufacturer. Every entry has a product photo. Where the manufacturer gives no launch year, use the Year not recorded filter.
+
+The catalog works offline after the web app has cached it. Source photos require internet access. Your garage, wishlist, saved photos and backups keep their existing links. Coverage varies by line, region and package. Unknown details and unverified prices stay blank.

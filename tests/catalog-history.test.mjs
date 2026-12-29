@@ -91,8 +91,11 @@ test('six installed release parts and the presentation table are in the versione
   const handlers={};
   let precached;
   const sw=readFileSync('web/app/sw.js','utf8');
-  runInNewContext(sw,{self:{addEventListener:(k,fn)=>handlers[k]=fn,skipWaiting(){}},
-    caches:{open:async()=>({addAll:x=>{precached=x;}})},URL});
+  runInNewContext(sw,{self:{location:{href:'https://example.org/app/sw.js'},addEventListener:(k,fn)=>handlers[k]=fn,skipWaiting(){}},
+    caches:{open:async()=>({addAll:requests=>{
+      assert.ok(requests.every(request=>request.cache==='reload'));
+      precached=requests.map(request=>request.url.replace('https://example.org/app/','./'));
+    }})},URL,Request});
   let installed;
   handlers.install({waitUntil:p=>installed=p});
   await installed;

@@ -1,3 +1,36 @@
+# All five brands · 0.4.31 · 2026-12-29
+
+Snapshot `2026.12.29.3` contains 46,712 references, 12,565 casting or product records, 5,010 active series groups, 1,819 exact barcode links, two shared assortment codes and 19,644 photo references. Four prior series IDs are retained for compatibility. The previous release and earlier work are documented below as historical snapshots.
+
+| Brand | New entries | Total | With photo | Years |
+| --- | ---: | ---: | ---: | --- |
+| Hot Wheels | 6,182 | 16,943 | 11,828 | 1968–2026 |
+| Matchbox | 19,597 | 22,587 | 3,558 | 1953–2026 |
+| Tomica | 1,683 | 4,314 | 1,467 | 1970–2026 |
+| Tomica Limited Vintage | 25 | 1,721 | 1,644 | 2004–2026 |
+| MINI GT | 1,047 | 1,147 | 1,147 | Launch years unknown |
+
+Every year in each listed range is represented. This counts documented release references. Variants, regional packages, sets and individual pack contents have different source coverage. No year is labeled complete.
+
+## Source and review boundaries
+
+- The [pinned Hot Wheels data](https://github.com/rkpacheco/hotwheels-database/blob/04f57210dcba971bd9bdd8a5364493b9214c7b9c/HW_DB.json) is joined by source row to annual and specialty checklists. The 16 originals and 34 entries for 1973 are included. Names in the 1973 file were checked against Redline guides. Unresolved dates, product codes, planned releases, duplicates and conflicts are tracked in `input/history/hot-wheels.json`. Display corrections remove a trailing separator from 170 older variant names and retain the old aliases.
+- [BAMCA](https://www.bamca.org/) and [Matchboyz](https://www.matchboyz.com/) support regional mainlines, specialty series and individual pack contents. Japan and worldwide numbers stay distinct. Corrections to early Superfast and Regular Wheels titles follow the exact casting rather than ambiguous cross-links. The 2026 package review adds 92 MAN numbers to existing releases. The Turf Hauler II number remains disputed. The 2005 Ford GT at 93/125 retains its original release and casting IDs, photo and search alias.
+- [Takara Tomy](https://www.takaratomy.co.jp/products/tomica/new/), [TOMYTEC](https://minicar.tomytec.co.jp/) and dated collector records support new releases, retailer exclusives, first editions, sets, motorized products and the 156 numbered Tomica Limited records. The new inputs carry per-record sources, date evidence and reviewed English. Year-only evidence on 29 records is kept at that precision. No toy year comes from the vehicle name. See `input/tomica-fetch-report.json` for 53 undated products, 72 unavailable monthly pages and 67 held date listings.
+- [MINI GT](https://minigt.tsm-models.com/) entries retain original item codes, Released status and product evidence. See `research/mini-gt-audit-2026-12-29.json` for reviewed listings and exclusions. Non-vehicle products and pre-orders are held. Scale is shown only when recorded. Product photography may show a sample, package or one steering option.
+
+## Photos and preservation
+
+Batches 018–023 add 1,047 MINI GT photos, 165 Matchbox package photos, 45 new and 1,007 existing Tomica-family photos, 11,760 Hot Wheels references and 403 historic Matchbox photos. These are attributed source links. Image rights remain with the original owners. The build validates release associations and hashes with a 500×300 minimum for these batches. Historic Matchbox proofs include variant guide and thumbnail comparisons. Lower-resolution, unavailable and ambiguous photos stay out of the active selection. Existing photos and the first 17 archives are retained.
+
+The offline build reads `input/history/index.json`. The saved hashes in `input/history/baseline.json` protect the 0.4.30 records and presentation. Raw published IDs remain stable, and reviewed changes to existing records are applied in `releaseDetails`. The catalog index identifies additions independently of private copies. No new valuations are inferred. The separate price refresh retains its 48-hour schedule.
+
+## Build and distribution
+
+Run `npm run catalog:build`, `npm run check` and `npm test`. Use `readCatalog()` in `scripts/catalog-files.mjs` or `read_catalog()` in `scripts/catalog_files.py` to load the full catalog. The `catalog.json` header lists six release tables in `releases/` with counts and SHA-256 digests. The application imports the equivalent six JavaScript tables. All are installed with the service worker, Android and Electron. SQLite is still one self-contained file. Release builds need no live research access.
+
+---
+
 # Hot Wheels and Matchbox · 0.4.30 · 2026-12-29
 
 Snapshot `2026.12.29.2` contains 18,178 releases, 7,000 casting or product records, 2,324 active series groups and 5,217 photo references. Four additional historical series records have no remaining releases after five cards received their confirmed series numbers. Keep the original rows unchanged. The browser and SQLite export apply `releaseDetails` to the five affected records by stable ID. The history of private collection entries stays intact.
