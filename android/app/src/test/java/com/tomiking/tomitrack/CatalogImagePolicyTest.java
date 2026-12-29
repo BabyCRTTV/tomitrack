@@ -21,6 +21,13 @@ public class CatalogImagePolicyTest {
   assertTrue(CatalogImagePolicy.allows("https://minigt.tsm-models.com/upload/picfile_list/abc12320250101120000123.JPG"));
   for(String u:new String[]{"https://minigt.tsm-models.com/index.php?action=product-detail&id=100","https://minigt.tsm-models.com/upload/picfile_list/car.jpg?redirect=1","https://minigt.tsm-models.com.evil.test/upload/picfile_list/car.jpg","https://user@minigt.tsm-models.com/upload/picfile_list/car.jpg","https://minigt.tsm-models.com/upload/picfile_list/%2e%2e/car.jpg"})assertFalse(u,CatalogImagePolicy.allows(u));
  }
+ @Test public void allowsOnlyReviewedMattelPhotoPaths(){
+  String url="https://creations.mattel.com/cdn/shop/files/wbwnwlbssevkuyl8gngc_1024x.jpg?v=1795624532";
+  assertTrue(CatalogImagePolicy.allows(url));
+  for(String u:new String[]{url.replace("mattel.com","mattel.com.evil.test"),url.replace("1024x","160x"),
+    url.replace("/files/","/products/"),url.replace("?v=","?other="),url+"&redirect=1",url.replace("https:","http:")})
+   assertFalse(u,CatalogImagePolicy.allows(u));
+ }
  @Test public void rejectsOtherNetworkAccess(){
   for(String u:new String[]{"http://www.bamca.org/pic/man/var/a.jpg","https://www.bamca.org/cgi-bin/lineup.cgi","https://www.bamca.org.evil.test/pic/man/var/a.jpg","https://user@www.bamca.org/pic/man/var/a.jpg","https://www.bamca.org:8443/pic/man/var/a.jpg","https://minicar.tomytec.co.jp/common/api/image.php?jancode=4543736340195&num=1&redirect=https://evil.test","https://www.takaratomy.co.jp/products/tomica/new/images/%2e%2e/a.jpg","javascript:alert(1)"})assertFalse(u,CatalogImagePolicy.allows(u));
  }

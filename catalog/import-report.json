@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.29.1",
-  "total": 18093,
-  "castings": 6958,
-  "series": 2322,
+  "version": "2026.12.29.2",
+  "total": 18178,
+  "castings": 7000,
+  "series": 2328,
   "duplicatesMerged": 2110,
   "tomicaReferencesMerged": 130,
   "rejected": [
@@ -205,9 +205,9 @@
     {
       "brandId": "hot-wheels",
       "year": 2026,
-      "releases": 729,
-      "seriesNumbers": 0,
-      "colorKnown": 0,
+      "releases": 792,
+      "seriesNumbers": 30,
+      "colorKnown": 57,
       "status": "partial"
     },
     {
@@ -349,9 +349,9 @@
     {
       "brandId": "matchbox",
       "year": 2026,
-      "releases": 107,
+      "releases": 129,
       "seriesNumbers": 0,
-      "colorKnown": 0,
+      "colorKnown": 22,
       "status": "partial"
     },
     {

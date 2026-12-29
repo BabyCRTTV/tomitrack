@@ -1,3 +1,5 @@
+import {mattel} from '../scripts/mattel-refresh.mjs';
+const mattelIds = new Set(mattel.newReleaseIds);
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -16,21 +18,22 @@ const engine = createCatalog(data);
 const hash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 
 test('December adds 42 products without changing the previous catalog, identifiers or display data', () => {
-  assert.equal(data.releases.length, 18093);
+  assert.equal(data.releases.length, 18178);
   assert.equal(ids.size, 42);
   assert.equal(added.length, 42);
   assert.equal(added.filter(r => r.brandId === 'tomica').length, 30);
   assert.equal(added.filter(r => r.brandId === 'tomica-limited-vintage').length, 12);
   for (const key of ['releases', 'castings', 'series']) {
-    const newIds = new Set(refresh.tomica[key].map(r => r.id));
+    const laterIds = {releases:mattel.newReleaseIds, castings:mattel.newCastingIds, series:mattel.newSeriesIds};
+    const newIds = new Set([...refresh.tomica[key].map(r => r.id), ...laterIds[key]]);
     const previous = data[key].filter(r => !newIds.has(r.id));
     assert.equal(hash(previous), refresh.baselineHashes[key], key);
     assert.equal(previous.length + newIds.size, data[key].length);
   }
-  const previousCodes = data.identifiers.filter(x => !x.releaseIds?.some(id => ids.has(id)));
+  const previousCodes = data.identifiers.filter(x => !x.releaseIds?.some(id => ids.has(id) || mattelIds.has(id)));
   assert.equal(hash(previousCodes), refresh.baselineHashes.identifiers);
   for (const key of ['translations', 'images']) {
-    const previous = Object.entries(presentation[key]).filter(([id]) => !ids.has(id));
+    const previous = Object.entries(presentation[key]).filter(([id]) => !ids.has(id) && !Object.hasOwn(mattel.images,id));
     assert.equal(hash(Object.fromEntries(previous)), refresh.baselineHashes[key], key);
   }
 });
@@ -67,7 +70,7 @@ test('all December photos match the active and archived evidence for the reviewe
   assert.equal(archive.limit, 42);
   assert.deepEqual(archive.releaseIds, refresh.newReleaseIds);
   assert.deepEqual(batch.batches.find(b => b.id === archive.id).releaseIds, archive.releaseIds);
-  assert.equal(Object.keys(presentation.images).length, 5127);
+  assert.equal(Object.keys(presentation.images).length, 5217);
   const photoHashes = new Set();
   for (const row of added) {
     const photo = catalogPhoto(row.id);

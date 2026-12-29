@@ -1,4 +1,5 @@
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {appendMattel,appendMattelBarcodes} from './mattel-refresh.mjs';
 import {createHash} from 'node:crypto';
 import {appendTomica} from './build-tomica.mjs';
 import{releaseRefresh,appendReviewedTomica,appendDecemberTomica}from'./release-refresh.mjs';
@@ -19,15 +20,18 @@ const sources=[
 ];
 const castings=new Map(),series=new Map(),releases=new Map(),rejected=[];let duplicates=0;
 const positions=new Map(input('hot-wheels-series-numbers').map(x=>[`${x.year}|${x.toyNumber}`,x.seriesNumber]));
-function add(row){
+function add(row, options){
  const name=clean(row.name),year=Number(row.year);if(!name||/^(tba|tbd|unknown|n\/a|none|by year:)/i.test(name)||name.length>200||!Number.isInteger(year)||year<2009||year>2026){rejected.push({reason:'Missing or unsupported release identity',row});return}
  const {brandId,categoryId}=row,castingId=brandId==='matchbox'?row.manNumber?`mb-${row.manNumber.toLowerCase()}`:`mb-unlinked-${digest(name)}`:`hw-${slug(name)}`;
- let casting=castings.get(castingId);if(!casting){casting={id:castingId,brandId,name,aliases:[]};castings.set(castingId,casting)}else if(casting.name!==name&&!casting.aliases.includes(name))casting.aliases.push(name);
+ let casting=castings.get(castingId);if(!casting){casting={id:castingId,brandId,name,aliases:[]};castings.set(castingId,casting)}else if(!options?.reviewed && casting.name!==name&&!casting.aliases.includes(name))casting.aliases.push(name);
  const seriesName=clean(row.seriesName)||'Mainline',seriesId=`${brandId}-${year}-${digest(categoryId+'|'+searchText(seriesName))}`;
  if(!series.has(seriesId))series.set(seriesId,{id:seriesId,brandId,year,categoryId,name:seriesName,family:searchText(seriesName.replace(/\s*\/?\s*New for \d{4}!*/gi,''))});
  const identity=[brandId,castingId,year,row.productCode||row.manNumber,row.collectorNumber,row.variant||'',seriesId,row.color||''].join('|'),id=`${brandId==='matchbox'?'mb':'hw'}-${year}-${digest(identity)}`;
  if(releases.has(id)){const existing=releases.get(id);existing.regions=[...new Set([...existing.regions,...row.regions])];for(const ref of row.sourceRefs)if(!existing.sourceRefs.some(x=>JSON.stringify(x)===JSON.stringify(ref)))existing.sourceRefs.push(ref);duplicates++;return}
- releases.set(id,{id,name,brandId,castingId,seriesId,year,categoryId,productCode:clean(row.productCode),manNumber:clean(row.manNumber),collectorNumber:clean(row.collectorNumber),seriesNumber:clean(row.seriesNumber),color:clean(row.color),variant:clean(row.variant),tags:row.tags||[],regions:row.regions||[],sourceRefs:row.sourceRefs});
+ releases.set(id,{id,name,brandId,castingId,seriesId,year,categoryId,productCode:clean(row.productCode),manNumber:clean(row.manNumber),collectorNumber:clean(row.collectorNumber),seriesNumber:clean(row.seriesNumber),color:clean(row.color),variant:clean(row.variant),tags:row.tags||[],regions:row.regions||[],sourceRefs:row.sourceRefs,
+  ...(options?.reviewed && row.releaseDate ? {releaseDate:row.releaseDate} : {}),
+  ...(options?.reviewed && row.scale ? {scale:row.scale} : {}),
+  ...(options?.reviewed && row.aliases?.length ? {aliases:row.aliases} : {})});
 }
 const categories={'Mainline':'mainline','Premium':'premium','Silver Series':'silver','Fast & Furious':'themed','Neon Speeders':'themed'};
 input('hot-wheels').forEach((x,i)=>{
@@ -43,12 +47,14 @@ const tomica=appendTomica({castings,series,releases,sources});rejected.push(...i
 tomica.identifiers=[...tomica.identifiers,...appendReviewedTomica({castings,series,releases})];
 appendMiniGT({castings,series,releases,sources});
 tomica.identifiers.push(...appendDecemberTomica({castings, series, releases}, tomica.identifiers));
+const releaseDetails = appendMattel({add, releases, series, sources});
 const all=[...releases.values()].sort((a,b)=>a.id.localeCompare(b.id)),identifiers=[];
 for(const x of input('barcodes').identifiers){if(!canonicalGtin(x.value))throw new Error('Invalid curated GTIN');if(x.scope==='release'){
  const matches=all.filter(r=>r.brandId===x.brandId&&r.year===x.year&&(x.curatedId?r.sourceRefs.some(ref=>ref.curatedId===x.curatedId):r.productCode===x.productCode));if(!matches.length)throw new Error('Curated barcode has no release: '+x.productCode);identifiers.push({...x,releaseIds:matches.map(x=>x.id)});
  }else identifiers.push(x)}
 identifiers.push(...tomica.identifiers);
-const coverage=[];for(const brandId of ['hot-wheels','matchbox','tomica','tomica-limited-vintage'])for(let year=brandId==='tomica'?1970:brandId==='tomica-limited-vintage'?2004:2009;year<=2026;year++){const rows=all.filter(x=>x.brandId===brandId&&x.year===year);coverage.push({brandId,year,releases:rows.length,seriesNumbers:rows.filter(x=>x.seriesNumber).length,colorKnown:rows.filter(x=>x.color).length,status:rows.length?'partial':'not-imported'})}
+appendMattelBarcodes(identifiers, releases);
+const coverage=[];for(const brandId of ['hot-wheels','matchbox','tomica','tomica-limited-vintage'])for(let year=brandId==='tomica'?1970:brandId==='tomica-limited-vintage'?2004:2009;year<=2026;year++){const rows=all.filter(x=>x.brandId===brandId&&x.year===year);coverage.push({brandId,year,releases:rows.length,seriesNumbers:rows.filter(x=>x.seriesNumber || releaseDetails[x.id]?.seriesNumber).length,colorKnown:rows.filter(x=>x.color).length,status:rows.length?'partial':'not-imported'})}
 coverage.push({brandId:'mini-gt',year:null,releases:100,seriesNumbers:0,colorKnown:0,status:'partial',details:'Official released products; launch years not recorded. Product-level casting links only.'});
-const data={schema:1,version:'2026.12.29.1',builtAt:'2026-12-29',scope:'Tomica 1970–2026; Hot Wheels/Matchbox 2009–2026; MINI GT: 100 released products with unrecorded launch years; partial reference catalog, not every release or packaging variant',brands:[{id:'hot-wheels',name:'Hot Wheels'},{id:'matchbox',name:'Matchbox'},{id:'tomica',name:'Tomica'},{id:'tomica-limited-vintage',name:'Tomica Limited Vintage'},miniGT.brand],researchGaps:(()=>{const r=input('tomica-fetch-report');return {tomica:{undatedProducts:r.undatedProducts.length,unavailableMonthlyPages:r.unavailableMonthlyPages.length,excludedDateListings:r.futureListingsExcluded.length,notes:['Tomica Limited: identified products lack reviewed release years; not imported yet.','Historic variants, commemoratives, regional packages and exact colors remain incomplete.','Casting links are conservative; official announcement and collector naming differences may remain separate.']}}})(),sources,castings:[...castings.values()].sort((a,b)=>a.id.localeCompare(b.id)),series:[...series.values()].sort((a,b)=>a.id.localeCompare(b.id)),releases:all,identifiers,coverage};
+const data={schema:1,version:'2026.12.29.2',releaseDetails,builtAt:'2026-12-29',scope:'Tomica 1970–2026; Hot Wheels/Matchbox 2009–2026; MINI GT: 100 released products with unrecorded launch years; partial reference catalog, not every release or packaging variant',brands:[{id:'hot-wheels',name:'Hot Wheels'},{id:'matchbox',name:'Matchbox'},{id:'tomica',name:'Tomica'},{id:'tomica-limited-vintage',name:'Tomica Limited Vintage'},miniGT.brand],researchGaps:(()=>{const r=input('tomica-fetch-report');return {tomica:{undatedProducts:r.undatedProducts.length,unavailableMonthlyPages:r.unavailableMonthlyPages.length,excludedDateListings:r.futureListingsExcluded.length,notes:['Tomica Limited: identified products lack reviewed release years; not imported yet.','Historic variants, commemoratives, regional packages and exact colors remain incomplete.','Casting links are conservative; official announcement and collector naming differences may remain separate.']}}})(),sources,castings:[...castings.values()].sort((a,b)=>a.id.localeCompare(b.id)),series:[...series.values()].sort((a,b)=>a.id.localeCompare(b.id)),releases:all,identifiers,coverage};
 createCatalog(data);mkdirSync('web/app/catalog',{recursive:true});const json=JSON.stringify(data);writeFileSync('web/app/catalog/data.js','// Generated by npm run catalog:build. See catalog/README.md for sources and coverage.\nexport default '+json+';\n');writeFileSync('catalog/catalog.json',json+'\n');writeFileSync('catalog/import-report.json',JSON.stringify({version:data.version,total:all.length,castings:castings.size,series:series.size,duplicatesMerged:duplicates,tomicaReferencesMerged:tomica.merged,rejected,coverage},null,2)+'\n');console.log(`Catalog: ${all.length} releases, ${castings.size} castings, ${series.size} yearly series; ${rejected.length} rejected, ${duplicates} duplicate references merged.`);

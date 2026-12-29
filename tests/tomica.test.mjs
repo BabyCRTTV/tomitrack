@@ -1,3 +1,5 @@
+import {mattel} from '../scripts/mattel-refresh.mjs';
+const mattelIds = new Set(mattel.newReleaseIds);
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -12,7 +14,7 @@ const engine=createCatalog(dataset);
 const refresh=JSON.parse(readFileSync('catalog/input/release-refresh-2026-10-28.json'));
 const report=JSON.parse(readFileSync('catalog/input/tomica-fetch-report.json'));
 test('Tomica integration preserves all 13,652 recovered Mattel releases byte for byte',()=>{
- const rows=dataset.releases.filter(r=>['hot-wheels','matchbox'].includes(r.brandId)&&!refresh.newReleaseIds.includes(r.id));
+ const rows=dataset.releases.filter(r=>['hot-wheels','matchbox'].includes(r.brandId)&&!refresh.newReleaseIds.includes(r.id)&&!mattelIds.has(r.id));
  assert.equal(rows.length,13652);
  assert.equal(createHash('sha256').update(JSON.stringify(rows)).digest('hex'),'699ea76a0b957cf24e1b5af58496b0539d2cccbe0b4d666f3ae37dfdd49950d5');
 });

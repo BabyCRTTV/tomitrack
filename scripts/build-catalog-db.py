@@ -23,12 +23,19 @@ for rid, image in december['images'].items():
  media[rid] = image
 for key, value in december['english'].items():
  english.setdefault(key, value)
-batch=json.loads((root/'catalog/input/catalog-image-batch.json').read_text());active_ids=set(batch['releaseIds']);assert batch['schema']==2 and batch['limit']==5127 and len(active_ids)==len(batch['releaseIds'])==5127
-batch_ids=[rid for b in batch['batches']for rid in b['releaseIds']];assert len(batch['batches'])==16 and [b['limit']for b in batch['batches']]==[500,500,500,500,200,250,300,140,425,500,200,846,93,31,100,42] and all(b['limit']==len(b['releaseIds'])for b in batch['batches']);assert batch_ids==batch['releaseIds'] and len(set(batch_ids))==5127
+mattel = json.loads((root/'catalog/input/mattel-refresh-2026-12-29.json').read_text())
+for rid, image in mattel['images'].items():
+ assert rid not in media or (rid in mattel['corrections'] and '/Image_Not_Available.jpg/' in media[rid]['url'])
+ media[rid] = image
+for row in data['releases']:
+ row.update(data['releaseDetails'].get(row['id'], {}))
+total_photos = 5127 + len(mattel['images'])
+batch=json.loads((root/'catalog/input/catalog-image-batch.json').read_text());active_ids=set(batch['releaseIds']);assert batch['schema']==2 and batch['limit']==total_photos and len(active_ids)==len(batch['releaseIds'])==total_photos
+batch_ids=[rid for b in batch['batches']for rid in b['releaseIds']];assert len(batch['batches'])==17 and [b['limit']for b in batch['batches']]==[500,500,500,500,200,250,300,140,425,500,200,846,93,31,100,42,len(mattel['images'])] and all(b['limit']==len(b['releaseIds'])for b in batch['batches']);assert batch_ids==batch['releaseIds'] and len(set(batch_ids))==total_photos
 for b in batch['batches']:
- assert b['id']in ['2026-10-17-001','2026-10-18-002','2026-10-18-003','2026-10-18-004','2026-10-18-005','2026-10-18-006','2026-10-23-007','2026-10-23-008','2026-10-23-009','2026-10-23-010','2026-10-23-011','2026-10-23-012','2026-10-28-013','2026-10-28-014','2026-10-28-015','2026-12-29-016'];assert json.loads((root/'catalog/input/catalog-image-batches'/(b['id']+'.json')).read_text())['releaseIds']==b['releaseIds']
+ assert b['id']in ['2026-10-17-001','2026-10-18-002','2026-10-18-003','2026-10-18-004','2026-10-18-005','2026-10-18-006','2026-10-23-007','2026-10-23-008','2026-10-23-009','2026-10-23-010','2026-10-23-011','2026-10-23-012','2026-10-28-013','2026-10-28-014','2026-10-28-015','2026-12-29-016','2026-12-29-017'];assert json.loads((root/'catalog/input/catalog-image-batches'/(b['id']+'.json')).read_text())['releaseIds']==b['releaseIds']
 rejected=json.loads((root/'catalog/input/catalog-image-rejections.json').read_text())['rejectedHashes'];assert all(batch['verifiedAssets'][media[rid]['url']]['sha256'] not in rejected for rid in active_ids)
-media={k:v for k,v in media.items()if k in active_ids};assert len(media)==5127 and all(batch['verifiedAssets'].get(v['url'],{}).get('ok') for v in media.values())
+media={k:v for k,v in media.items()if k in active_ids};assert len(media)==total_photos and all(batch['verifiedAssets'].get(v['url'],{}).get('ok') for v in media.values())
 release_by_id={r['id']:r for r in data['releases']}
 for rid,image in media.items():
  if rid in december['images']:
@@ -56,7 +63,21 @@ for rid,image in media.items():
   assert image['sourceUrl'].startswith('https://www.matchboyz.com/matchbox-by-year/2026/basic/') and image['sourceUrl'].endswith('_'+str(proof['sourceRecordId'])+'.html')
   assert image['url'].startswith('https://www.matchboyz.com/images/photos/2026/basic-') and image['url'].endswith('_'+str(proof['photoId'])+'_3_'+str(proof['sourceRecordId'])+'.jpg')
   assert v['width']>=500 and v['height']>=300 and 0<=v['thumbnailMeanError']<=8
- if image['kind']=='casting-reference':
+ if rid in mattel['images']:
+  proof, asset, row = mattel['reviews'][rid], batch['verifiedAssets'][image['url']], release_by_id[rid]
+  assert proof['visualReview']=='accepted' and proof['imageSha256']==asset['sha256']
+  assert asset['width']>=500 and asset['height']>=300 and image['credit']
+  assert any(ref.get('url') == proof['sourceUrl'] for ref in row['sourceRefs'])
+  if image['kind']=='casting-reference':
+   ref = release_by_id[image['referenceReleaseId']]
+   assert row['castingId']==ref['castingId'] and ref['productCode']==proof['referenceProductCode']
+   assert any(s['id']=='hw-snapshot' and s['url']==image['sourceUrl'] for s in data['sources'])
+   assert any(s['sourceId']=='hw-snapshot' and s['row']==proof['referenceSourceRow'] for s in ref['sourceRefs'])
+  else:
+   assert image['kind']=='release-reference' and image['sourceUrl']==proof['sourceUrl']
+  if row['brandId']=='matchbox':
+   assert 0<=asset['thumbnailMeanError']<=8 and row['collectorNumber']==proof['observedPackageNumber']
+ elif image['kind']=='casting-reference':
   reference=release_by_id[image['referenceReleaseId']];assert reference['castingId']==release_by_id[rid]['castingId'];assert any(ref.get('url')==image['sourceUrl']for ref in reference['sourceRefs'])
 fd,temp=tempfile.mkstemp(prefix='catalog-',suffix='.sqlite',dir=dest.parent);os.close(fd)
 try:
@@ -93,7 +114,7 @@ try:
  for x in data['releases']:
   db.execute('INSERT INTO releases VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',(x['id'],x['castingId'],x['seriesId'],x['brandId'],x['name'],x['year'],x['categoryId'],x['productCode'],x['manNumber'],x['collectorNumber'],x['seriesNumber'],x['color'],x['variant'],json.dumps(x['regions']),json.dumps(x['tags']),json.dumps(x.get('aliases',[])),x.get('releaseDate',''),x.get('scale','')))
   en={k:english.get(v,{}).get('text',v) for k,v in {'name':x['name'],'color':x['color'],'seriesName':series[x['seriesId']]['name']}.items()}
-  db.execute('INSERT INTO release_search VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',(x['id'],en['name'],brands[x['brandId']],en['seriesName'],str(x['year'])if x['year']is not None else '',x['productCode'],x['collectorNumber'],x['seriesNumber'],x['manNumber'],en['color'],x['variant'],' '.join([x['name'],series[x['seriesId']]['name'],x['color'],*x.get('aliases',[])])))
+  db.execute('INSERT INTO release_search VALUES (?,?,?,?,?,?,?,?,?,?,?,?)',(x['id'],en['name'],brands[x['brandId']],en['seriesName'],str(x['year'])if x['year']is not None else '',x['productCode'],x['collectorNumber'],x['seriesNumber'],x['manNumber'],en['color'],x['variant'],' '.join([x['name'],series[x['seriesId']]['name'],x['color'],*x.get('aliases',[]),*x.get('tags',[])])))
   for ref in x['sourceRefs']:db.execute('INSERT INTO release_sources VALUES (?,?,?)',(x['id'],ref['sourceId'],json.dumps(ref,sort_keys=True)))
  for x in data['releases']:
   if x['brandId'].startswith('tomica'):

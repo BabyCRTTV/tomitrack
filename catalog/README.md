@@ -1,6 +1,17 @@
+# Hot Wheels and Matchbox · 0.4.30 · 2026-12-29
+
+Snapshot `2026.12.29.2` contains 18,178 releases, 7,000 casting or product records, 2,324 active series groups and 5,217 photo references. Four additional historical series records have no remaining releases after five cards received their confirmed series numbers. Keep the original rows unchanged. The browser and SQLite export apply `releaseDetails` to the five affected records by stable ID. The history of private collection entries stays intact.
+
+- [Matchboyz Basic](https://www.matchboyz.com/matchbox-by-year/2026/basic) supplied the 21 additional 2026 Basic package records and the fourth Super Chase. All 125 regular numbers and four separately numbered chases now have entries. Each new image is checked against its source thumbnail and credited to the photographer.
+- [WheelsDex](https://wheelsdex.com/mainline/2026/) and supplementary checklists supply 25 mainline product codes and five collector number corrections. All 250 numbers are represented by 440 separate 2026 product codes. Variants can share a number. Preserve the distinction between the two Firebirds at 249.
+- [Mattel Creations](https://creations.mattel.com/collections/hot-wheels-collectors) supplied 38 collector releases, UPCs, scales and product photographs. Dates use the [Orange Track Diecast calendar](https://orangetrackdiecast.com/upcoming-sales/). The app distinguishes 35 sale dates, two sale months and one shipping month. Shared or uncertain UPCs are excluded.
+- `catalog/input/mattel-refresh-2026-12-29.json` records source links, review evidence, excluded products and preservation hashes. Batch `2026-12-29-017` adds 81 release references and nine labeled same-casting references. Five previously unnumbered entries had inactive placeholders in the research queue. All previously active photos, archives and evidence remain unchanged.
+
+These counts describe the imported lines. Other regional releases, packaging variations and specialty series remain partial. Photos require connectivity. Automatic pricing remains limited to previously reviewed Tomica and TLV products.
+
 # Tomica and Limited Vintage · 0.4.30 · 2026-12-29
 
-The catalog contains 18,093 releases, 6,958 casting or product records, 2,322 series groups and 5,127 photo references. Batch `2026-12-29-016` adds 30 Takara Tomy products and 12 TOMYTEC products with 42 source-hosted photos. Coverage remains partial.
+After batch 016 the catalog contained 18,093 releases, 6,958 casting or product records, 2,322 series groups and 5,127 photo references. Batch `2026-12-29-016` adds 30 Takara Tomy products and 12 TOMYTEC products with 42 source-hosted photos. Coverage remains partial.
 
 The [October](https://www.takaratomy.co.jp/products/tomica/new/2610.htm) and [November](https://www.takaratomy.co.jp/products/tomica/new/2611.htm) announcements identify products and original images. Official store listings confirm 26 JANs and exact dates. Four retail exclusives have published dates but no reviewed JAN. The [October correction](https://www.takaratomy.co.jp/products/tomica/pdf/20261009.pdf) and [November correction](https://www.takaratomy.co.jp/products/tomica/pdf/20261110.pdf) supersede the original release dates. The first special Forester appears in the inset of the manufacturer's image. The red S660 package identifies the launch edition.
 

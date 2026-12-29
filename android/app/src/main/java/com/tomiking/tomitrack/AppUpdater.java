@@ -49,8 +49,12 @@ public final class AppUpdater {
         File dir=new File(activity.getCacheDir(),"updates");File[] files=dir.listFiles();
         if(files!=null)for(File f:files)if(f.isFile()&&System.currentTimeMillis()-f.lastModified()>7L*CHECK_INTERVAL)f.delete();
     }
+    private boolean hasDownload() {
+        Candidate update = candidate;
+        return update != null && UpdatePolicy.hasCachedDownload(readyFile, update.size);
+    }
     public String snapshot(){
-        JSONObject obj=new JSONObject();try{obj.put("status",state);obj.put("message",message);obj.put("progress",progress);obj.put("installedVersion",installedVersion);obj.put("latestVersion",latestVersion);obj.put("available",candidate!=null);obj.put("downloaded",readyFile!=null&&readyFile.isFile());obj.put("autoCheck",prefs.getBoolean("auto-check",true));}catch(Exception ignored){}
+        JSONObject obj=new JSONObject();try{obj.put("status",state);obj.put("message",message);obj.put("progress",progress);obj.put("installedVersion",installedVersion);obj.put("latestVersion",latestVersion);obj.put("available",candidate!=null);obj.put("downloaded",hasDownload());obj.put("autoCheck",prefs.getBoolean("auto-check",true));}catch(Exception ignored){}
         return obj.toString();
     }
     private void emit(String next,String text,int percent){
@@ -67,7 +71,7 @@ public final class AppUpdater {
     public void check(){
         if(destroyed||!busy.compareAndSet(false,true))return;
         executor.execute(()->{
-            candidate=null;readyFile=null;waitingForPermission=false;
+            candidate=null;readyFile=null;waitingForPermission=false;latestVersion="";
             prefs.edit().putLong("last-check",System.currentTimeMillis()).apply();
             emit("checking","Checking the latest TomiTrack release…",0);
             try{
@@ -134,8 +138,19 @@ public final class AppUpdater {
         Signature[] signatures=Build.VERSION.SDK_INT>=28?(info.signingInfo==null?null:info.signingInfo.getApkContentsSigners()):info.signatures;
         Set<String> result=new HashSet<>();if(signatures!=null)for(Signature s:signatures)result.add(hex(MessageDigest.getInstance("SHA-256").digest(s.toByteArray())));return result;
     }
+    private void retryDownload(String reason) {
+        // Retain the release so the next explicit tap can fetch a fresh copy.
+        waitingForPermission = false;
+        readyFile = null;
+        emit("error", reason, 0);
+    }
+    private boolean requireDownload() {
+        if (hasDownload()) return true;
+        retryDownload("The saved update is missing or incomplete. Download it again to continue.");
+        return false;
+    }
     private void installReady(){
-        if(destroyed||readyFile==null||!readyFile.isFile())return;
+        if (destroyed || candidate == null || !requireDownload()) return;
         try{
             if(Build.VERSION.SDK_INT>=26&&!activity.getPackageManager().canRequestPackageInstalls()){
                 waitingForPermission=true;emit("permission","Allow updates from TomiTrack in Android settings, then return here. Your collection stays in place.",100);
@@ -144,14 +159,23 @@ public final class AppUpdater {
             waitingForPermission=false;
             // Revalidate after returning from Android settings before granting temporary read access.
             Candidate update=candidate;if(update==null)throw new IOException("Check for updates again before installing.");
-            verifyPackage(readyFile,update.version);
+            try {
+                verifyPackage(readyFile,update.version);
+            } catch (Exception invalidPackage) {
+                retryDownload(friendly(invalidPackage, "The saved update could not be verified. Download it again."));
+                return;
+            }
             Uri uri=FileProvider.getUriForFile(activity,activity.getPackageName()+".updates",readyFile);
             Intent install=new Intent(Intent.ACTION_VIEW);install.setDataAndType(uri,"application/vnd.android.package-archive");install.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
             emit("installing","Confirm Update in Android. Your collection and settings are kept.",100);
             activity.startActivity(install);
-        }catch(Exception e){emit("error",friendly(e,"Android could not open the installer. Use the official APK download instead."),100);}
+        }catch(Exception e){
+            waitingForPermission=false;
+            emit("error",friendly(e,"Android could not open the installer. Use the official APK download instead."),100);
+        }
     }
     public void onResume(){
+        if (destroyed || (readyFile != null && !requireDownload())) return;
         if("installing".equals(state)&&!waitingForPermission)emit("ready","You can reopen the Android installer when you are ready.",100);
         if(waitingForPermission){waitingForPermission=false;if(Build.VERSION.SDK_INT>=26&&activity.getPackageManager().canRequestPackageInstalls())installReady();else emit("ready","Installation permission was not granted. You can try again or use the official download page.",100);}
     }

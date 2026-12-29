@@ -1,5 +1,6 @@
 package com.tomiking.tomitrack;
 
+import java.io.File;
 import java.net.URI;
 import java.util.regex.Pattern;
 
@@ -24,6 +25,10 @@ public final class UpdatePolicy {
             if(!url.equals("https://github.com/BabyCRTTV/tomitrack/releases/download/v"+v+"/"+name))return false;
             return size>0 && size<=MAX_APK_BYTES && digest!=null && digest.matches("sha256:[0-9a-fA-F]{64}");
         } catch(Exception e){return false;}
+    }
+    /** A cache check only. Package identity and signature still require verification. */
+    public static boolean hasCachedDownload(File apk, long expectedSize) {
+        return apk != null && expectedSize > 0 && apk.isFile() && apk.length() == expectedSize;
     }
     public static boolean downloadHost(String url) {
         try {
