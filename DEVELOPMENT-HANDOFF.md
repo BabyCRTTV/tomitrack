@@ -1,4 +1,11 @@
-# TomiTrack 0.4.31 · 2026-12-29
+# TomiTrack 0.4.31 · published and verified · 2026-12-29
+
+[Release v0.4.31](https://github.com/BabyCRTTV/tomitrack/releases/tag/v0.4.31) and the tag point to [3d5030b](https://github.com/BabyCRTTV/tomitrack/commit/3d5030bc5bc40b522ca6b425957a11f51d253ea6). [Build and release](https://github.com/BabyCRTTV/tomitrack/actions/runs/52582996612), [Pages](https://github.com/BabyCRTTV/tomitrack/actions/runs/52582996353) and [pricing verification](https://github.com/BabyCRTTV/tomitrack/actions/runs/52582996277) passed.
+
+- All 44 production web files matched the release tree. On the live app, Chromium decoded nine samples across the six new photo batches, including four Hot Wheels originals. External hosts can decline some requests. The app uses no-referrer image tags, source links and a fallback. Photo references do not imply offline photo availability.
+- All five published assets passed their GitHub SHA-256 checks. SHA256SUMS and the Android manifest matched. Verified the downloaded APK's permanent signer and 44 bundled files. The build also confirmed com.tomiking.tomitrack, version 0.4.31, versionCode 37.
+- Verified the Windows installer contains the correct package version and 46 web and desktop files after text line-ending normalization. The released SQLite database passed integrity, foreign key and FTS checks, with the release data, sources, prices, identifiers and photos checked against the local build.
+- Rechecked upgrade with HTTP caching enabled. Once the new controller took over, Chromium cached all six release tables and passed offline backup comparison. The installer downloads and packaged contents were verified without physical device installation.
 
 ## Development and release scope
 
